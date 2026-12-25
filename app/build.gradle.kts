@@ -82,6 +82,9 @@ val fixLottieOrder = tasks.register("fixLottieOrder") {
 }
 tasks.named("preBuild") { dependsOn(fixLottieOrder) }
 
+// The tests read the animation files directly, so a new export alone must run them again.
+tasks.withType<Test>().configureEach { inputs.dir("src/main/assets") }
+
 dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)
