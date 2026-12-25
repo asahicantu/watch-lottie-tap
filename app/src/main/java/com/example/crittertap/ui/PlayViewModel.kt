@@ -7,7 +7,6 @@ import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import com.example.crittertap.data.Critter
-import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.CritterShuffler
 import com.example.crittertap.data.CritterText
 import com.example.crittertap.data.CritterTexts
@@ -25,7 +24,7 @@ import kotlinx.coroutines.flow.update
  * @property text The localized description and noise for the critter.
  * @property interactions How many times the user has poked a critter in this session.
  * Used to trigger animations and track progress through hints.
- * @property index The current critter's position in the catalog.
+ * @property index The current critter's position in the deck.
  */
 data class PlayUiState(
     val critter: Critter,
@@ -38,18 +37,16 @@ private const val KEY_SHUFFLER_STATE = "shuffler_state"
 private const val KEY_INTERACTIONS = "interactions"
 
 /**
- * ViewModel for the Play Screen, managing the critter catalog, shuffling,
+ * ViewModel for the Play Screen, managing the deck of critters, shuffling,
  * and current interaction state.
  *
  * This survives configuration changes and, via [SavedStateHandle], process death.
  */
 class PlayViewModel(
     private val savedStateHandle: SavedStateHandle,
-    catalogSize: Int = CritterCatalog.all.size,
+    private val critters: List<Critter>,
     shufflingMode: ShufflingMode = ShufflingMode.Random,
 ) : ViewModel() {
-
-    private val critters = CritterCatalog.all.take(catalogSize)
 
     private val shuffler = CritterShuffler(
         size = critters.size,
@@ -125,10 +122,10 @@ class PlayViewModel(
 
     companion object {
         /** Creates a factory that injects the current settings. */
-        fun factory(catalogSize: Int, shufflingMode: ShufflingMode) = viewModelFactory {
+        fun factory(critters: List<Critter>, shufflingMode: ShufflingMode) = viewModelFactory {
             initializer {
                 val savedStateHandle = createSavedStateHandle()
-                PlayViewModel(savedStateHandle, catalogSize, shufflingMode)
+                PlayViewModel(savedStateHandle, critters, shufflingMode)
             }
         }
     }

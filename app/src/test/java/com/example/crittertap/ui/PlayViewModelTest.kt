@@ -1,6 +1,7 @@
 package com.example.crittertap.ui
 
 import androidx.lifecycle.SavedStateHandle
+import com.example.crittertap.data.Category
 import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.Language
 import com.example.crittertap.settings.ShufflingMode
@@ -11,12 +12,12 @@ import org.junit.Test
 
 class PlayViewModelTest {
 
-    private val critters = CritterCatalog.all
+    private val critters = CritterCatalog.of(Category.Animals)
 
     @Test
     fun `initial state shows the first critter from the shuffler`() {
         val savedStateHandle = SavedStateHandle()
-        val viewModel = PlayViewModel(savedStateHandle, critters.size)
+        val viewModel = PlayViewModel(savedStateHandle, critters)
         
         val state = viewModel.uiState.value
         assertEquals(critters[state.index], state.critter)
@@ -25,7 +26,7 @@ class PlayViewModelTest {
 
     @Test
     fun `onSpeakTriggered increments interactions`() {
-        val viewModel = PlayViewModel(SavedStateHandle(), critters.size)
+        val viewModel = PlayViewModel(SavedStateHandle(), critters)
         var spoken = false
         
         viewModel.onSpeakTriggered { _, _ -> spoken = true }
@@ -36,7 +37,7 @@ class PlayViewModelTest {
 
     @Test
     fun `onNextCritterTriggered moves to next critter and increments interactions`() {
-        val viewModel = PlayViewModel(SavedStateHandle(), critters.size)
+        val viewModel = PlayViewModel(SavedStateHandle(), critters)
         val initialIndex = viewModel.uiState.value.index
         
         viewModel.onNextCritterTriggered { _, _ -> }
@@ -48,7 +49,7 @@ class PlayViewModelTest {
 
     @Test
     fun `onRotaryScroll moves by steps and increments interactions`() {
-        val viewModel = PlayViewModel(SavedStateHandle(), critters.size)
+        val viewModel = PlayViewModel(SavedStateHandle(), critters)
         val initialIndex = viewModel.uiState.value.index
         
         // Use a step that is guaranteed to change the index if size > 1
@@ -61,7 +62,7 @@ class PlayViewModelTest {
 
     @Test
     fun `onLanguageChanged updates text`() {
-        val viewModel = PlayViewModel(SavedStateHandle(), critters.size)
+        val viewModel = PlayViewModel(SavedStateHandle(), critters)
         val englishText = viewModel.uiState.value.text
         
         viewModel.onLanguageChanged(Language.ENGLISH)
@@ -74,13 +75,13 @@ class PlayViewModelTest {
     @Test
     fun `state survives restoration via SavedStateHandle`() {
         val savedStateHandle = SavedStateHandle()
-        val viewModel1 = PlayViewModel(savedStateHandle, critters.size)
+        val viewModel1 = PlayViewModel(savedStateHandle, critters)
         viewModel1.onNextCritterTriggered { _, _ -> }
         val indexAfterNext = viewModel1.uiState.value.index
         val interactionsAfterNext = viewModel1.uiState.value.interactions
 
         // Create a new ViewModel with the same SavedStateHandle
-        val viewModel2 = PlayViewModel(savedStateHandle, critters.size)
+        val viewModel2 = PlayViewModel(savedStateHandle, critters)
         assertEquals(indexAfterNext, viewModel2.uiState.value.index)
         assertEquals(interactionsAfterNext, viewModel2.uiState.value.interactions)
     }
@@ -89,7 +90,7 @@ class PlayViewModelTest {
     fun `sequential mode follows catalog order`() {
         val viewModel = PlayViewModel(
             SavedStateHandle(), 
-            catalogSize = 10, 
+            critters.take(10), 
             shufflingMode = ShufflingMode.Sequential
         )
         
@@ -98,5 +99,38 @@ class PlayViewModelTest {
             assertEquals(i, viewModel.uiState.value.index)
             viewModel.onNextCritterTriggered { _, _ -> }
         }
+    }
+
+    @Test
+    fun `it plays only the list it was given`() {
+        val few = critters.take(3)
+        val viewModel = PlayViewModel(SavedStateHandle(), few)
+        val seen = mutableSetOf(viewModel.uiState.value.critter)
+        repeat(8) { viewModel.onNextCritterTriggered { critter, _ -> seen += critter } }
+        assertEquals(few.toSet(), seen)
+    }
+
+    @Test
+    fun `sequential play and the bezel follow the given order`() {
+        val deck = CritterCatalog.deck(Category.Things, 5, Language.SPANISH, critters.take(5))
+        val viewModel = PlayViewModel(SavedStateHandle(), deck, ShufflingMode.Sequential)
+        assertEquals(deck[0], viewModel.uiState.value.critter)
+        viewModel.onNextCritterTriggered { _, _ -> }
+        assertEquals(deck[1], viewModel.uiState.value.critter)
+        viewModel.onRotaryScroll(1) { _, _ -> }
+        assertEquals(deck[2], viewModel.uiState.value.critter)
+    }
+
+    @Test
+    fun `a category with a single item survives double taps and the bezel`() {
+        val viewModel = PlayViewModel(SavedStateHandle(), critters.take(1))
+        viewModel.onNextCritterTriggered { _, _ -> }
+        viewModel.onRotaryScroll(-1) { _, _ -> }
+        assertEquals(critters[0], viewModel.uiState.value.critter)
+    }
+
+    @Test
+    fun `the play route carries the category`() {
+        assertEquals(Routes.PLAY.replace("{category}", "Feelings"), Routes.play(Category.Feelings))
     }
 }

@@ -14,13 +14,17 @@ import com.example.crittertap.audio.AndroidSoundPlayer
 import com.example.crittertap.audio.AndroidSpeechEngine
 import com.example.crittertap.audio.CritterVoice
 import com.example.crittertap.data.Category
+import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.UiText
 import com.example.crittertap.settings.SettingsRepository
 
 object Routes {
     const val MENU = "menu"
-    const val PLAY = "play"
+    const val PLAY = "play/{category}"
     const val SETTINGS = "settings"
+
+    /** The address of [PLAY] for one category. */
+    fun play(category: Category): String = "play/${category.name}"
 }
 
 /**
@@ -60,14 +64,20 @@ fun CritterApp() {
         composable(Routes.MENU) {
             MenuScreen(
                 strings = UiText.of(settings.language),
-                onPlay = { navController.navigate(Routes.PLAY) },
+                categories = CritterCatalog.available,
+                onPlay = { navController.navigate(Routes.play(it)) },
                 onSettings = { navController.navigate(Routes.SETTINGS) },
             )
         }
-        composable(Routes.PLAY) {
+        composable(Routes.PLAY) { entry ->
+            val category = Category.valueOf(entry.arguments?.getString("category")!!)
             val playViewModel: PlayViewModel = viewModel(
                 factory = PlayViewModel.factory(
-                    settings.itemCounts.getValue(Category.Animals),
+                    CritterCatalog.deck(
+                        category,
+                        settings.itemCounts.getValue(category),
+                        settings.language,
+                    ),
                     settings.shufflingMode,
                 )
             )

@@ -77,7 +77,7 @@ class CritterTextTest {
         Language.entries.forEach { language ->
             val strings = UiText.of(language)
             listOf(
-                strings.appTitle, strings.play, strings.settings, strings.volume,
+                strings.appTitle, strings.settings, strings.volume,
                 strings.language, strings.muted, strings.tapHint,
                 strings.doubleTapHint, strings.noVoice, strings.voiceMissing,
                 *Category.entries.map { strings.nameOf(it) }.toTypedArray(),

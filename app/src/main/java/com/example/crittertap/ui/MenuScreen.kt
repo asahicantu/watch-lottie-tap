@@ -27,14 +27,16 @@ import com.airbnb.lottie.compose.LottieCompositionSpec
 import com.airbnb.lottie.compose.LottieConstants
 import com.airbnb.lottie.compose.animateLottieCompositionAsState
 import com.airbnb.lottie.compose.rememberLottieComposition
+import com.example.crittertap.data.Category
 import com.example.crittertap.data.Language
 import com.example.crittertap.data.UiStrings
 import com.example.crittertap.data.UiText
+import com.example.crittertap.data.nameOf
 import com.example.crittertap.ui.theme.CritterColors
 import com.example.crittertap.ui.theme.CritterTapTheme
 
 /**
- * The landing screen: play, or go and change the settings.
+ * The landing screen: pick a category to play, or go and change the settings.
  *
  * A scaling list rather than a plain column, so the round screen keeps the
  * buttons off the curved edges and the whole thing still works if a longer
@@ -43,7 +45,8 @@ import com.example.crittertap.ui.theme.CritterTapTheme
 @Composable
 fun MenuScreen(
     strings: UiStrings,
-    onPlay: () -> Unit,
+    categories: List<Category>,
+    onPlay: (Category) -> Unit,
     onSettings: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -66,12 +69,13 @@ fun MenuScreen(
                 modifier = Modifier.padding(bottom = 4.dp),
             )
         }
-        item {
+        items(categories.size) { index ->
+            val category = categories[index]
             MenuButton(
-                label = strings.play,
+                label = strings.nameOf(category),
                 container = CritterColors.SelectedContainer,
                 content = Color.White,
-                onClick = onPlay,
+                onClick = { onPlay(category) },
             )
         }
         item {
@@ -129,6 +133,6 @@ private fun MenuMascot() {
 @Composable
 private fun MenuScreenPreview() {
     CritterTapTheme {
-        MenuScreen(UiText.of(Language.ENGLISH), onPlay = {}, onSettings = {})
+        MenuScreen(UiText.of(Language.ENGLISH), Category.entries, onPlay = {}, onSettings = {})
     }
 }

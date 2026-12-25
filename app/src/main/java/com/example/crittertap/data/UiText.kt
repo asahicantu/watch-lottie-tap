@@ -11,7 +11,6 @@ package com.example.crittertap.data
  */
 data class UiStrings(
     val appTitle: String,
-    val play: String,
     val settings: String,
     val volume: String,
     val language: String,
@@ -45,7 +44,6 @@ object UiText {
 
     private val english = UiStrings(
         appTitle = "Tap a Critter",
-        play = "Play",
         settings = "Settings",
         volume = "Volume",
         language = "Language",
@@ -70,7 +68,6 @@ object UiText {
 
     private val spanish = UiStrings(
         appTitle = "Toca un Animal",
-        play = "Jugar",
         settings = "Ajustes",
         volume = "Volumen",
         language = "Idioma",

@@ -8,6 +8,7 @@ import androidx.compose.ui.test.click
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.example.crittertap.data.Category
 import com.example.crittertap.data.Critter
 import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.CritterText
@@ -41,7 +42,7 @@ class PlayScreenTest {
         poked.clear()
         rule.setContent {
             val playViewModel: PlayViewModel = viewModel(
-                factory = PlayViewModel.factory(CritterCatalog.all.size, ShufflingMode.Random)
+                factory = PlayViewModel.factory(CritterCatalog.of(Category.Animals), ShufflingMode.Random)
             )
             CritterTapTheme {
                 PlayScreen(
@@ -115,7 +116,7 @@ class PlayScreenTest {
     @Test
     fun oneRoundOfDoubleTapsShowsEveryCritterExactlyOnce() {
         start()
-        val catalog = CritterCatalog.all.map { it.id }
+        val catalog = CritterCatalog.of(Category.Animals).map { it.id }
         // the screen arrives showing one already, so a round is size - 1 more
         repeat(catalog.size - 1) { tapTwice() }
 
