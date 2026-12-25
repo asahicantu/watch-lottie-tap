@@ -1,3 +1,6 @@
+import groovy.json.JsonGenerator
+import groovy.json.JsonSlurper
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
@@ -53,6 +56,31 @@ android {
         }
     }
 }
+
+// The watch's Lottie player skips every key before a shape's "ty", and AniCraft writes "ty" last.
+val fixLottieOrder = tasks.register("fixLottieOrder") {
+    description = "Puts each shape's \"ty\" key first in the animations of the new categories."
+    val animations = fileTree("src/main/assets/animations") { include("*/**/*.json") }
+    doLast {
+        fun typeFirst(node: Any?): Any? = when (node) {
+            is Map<*, *> -> {
+                val type = node["ty"]
+                val first = if (type is String) mapOf("ty" to type) else emptyMap()
+                (first + node).mapValues { typeFirst(it.value) }
+            }
+            is List<*> -> node.map { typeFirst(it) }
+            else -> node
+        }
+
+        val json = JsonGenerator.Options().disableUnicodeEscaping().build()
+        animations.forEach { file ->
+            val before = file.readText()
+            val after = json.toJson(typeFirst(JsonSlurper().parseText(before)))
+            if (after != before) file.writeText(after)
+        }
+    }
+}
+tasks.named("preBuild") { dependsOn(fixLottieOrder) }
 
 dependencies {
     implementation(libs.androidx.core.ktx)

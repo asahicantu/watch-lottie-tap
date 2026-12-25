@@ -64,6 +64,7 @@ import com.example.crittertap.data.UiStrings
 import com.example.crittertap.data.UiText
 import com.example.crittertap.settings.ShufflingMode
 import com.example.crittertap.ui.theme.CritterTapTheme
+import kotlin.math.floor
 import kotlin.math.roundToInt
 
 private const val ROTARY_STEP_PIXELS = 90f
@@ -289,7 +290,10 @@ private fun CritterStage(
 
         LottieAnimation(
             composition = composition,
-            progress = { progress },
+            progress = {
+                val frames = composition?.durationFrames
+                if (frames != null && '/' in critter.id) wholeFrame(progress, frames) else progress
+            },
             modifier = Modifier
                 .fillMaxWidth(ANIMATION_FRACTION)
                 .aspectRatio(1f)
@@ -321,6 +325,15 @@ private fun CritterStage(
         }
     }
 }
+
+/**
+ * [progress] moved back to just after the start of the frame it is in. Children mix
+ * parts that jump on whole frames with parts that turn smoothly, so in between
+ * frames their arms come apart.
+ */
+internal fun wholeFrame(progress: Float, durationFrames: Float): Float =
+    // The 0.01 keeps rounding from landing just before the frame.
+    ((floor(progress * durationFrames) + 0.01f) / durationFrames).coerceAtMost(1f)
 
 /** One reserved line that fades its text in and out without changing height. */
 @Composable

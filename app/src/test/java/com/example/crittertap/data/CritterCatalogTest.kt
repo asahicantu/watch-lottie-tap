@@ -54,11 +54,20 @@ class CritterCatalogTest {
     }
 
     @Test
-    fun `every item has its animation file and new ones stay under 150 kB`() {
+    fun `every item has its animation file and new ones stay under 300 kB`() {
         CritterCatalog.all.forEach { item ->
             val file = File("src/main/assets/${item.assetPath}")
             assertTrue("missing $file", file.isFile)
-            if ('/' in item.id) assertTrue("$file is ${file.length()} bytes", file.length() <= 150_000)
+            if ('/' in item.id) assertTrue("$file is ${file.length()} bytes", file.length() <= 300_000)
+        }
+    }
+
+    @Test
+    fun `new animations name each shape's type first, or the watch draws nothing`() {
+        CritterCatalog.all.filter { '/' in it.id }.forEach { item ->
+            // Shape types are strings; layer types are numbers and may sit anywhere.
+            val late = Regex(""",\s*"ty"\s*:\s*"""").findAll(File("src/main/assets/${item.assetPath}").readText())
+            assertEquals("shapes in ${item.id} with a late type", 0, late.count())
         }
     }
 

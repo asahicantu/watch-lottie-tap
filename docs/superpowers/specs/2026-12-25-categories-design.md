@@ -88,6 +88,8 @@ between parented layers and bones for the child.
 
 **Export.** Done with the AniCraft export command, one scene at a time, to
 `app/src/main/assets/animations/<item id>.json`. Animal files stay where they are.
+The build then puts one key, each shape's `ty`, first in the new files, because the watch player skips
+everything before it and would draw nothing. The content is unchanged, and nobody has to remember the step.
 
 ## App
 
@@ -176,9 +178,11 @@ Some words share a family (coat and jacket; boot and shoe). Each needs its own s
 
 An item joins the catalog only once its animation exists, so the app can be built and used at every step.
 
-**Pilot limits (call).** Each exported child file is at most 150 kB, and it plays without visible stutter on
-the owner's watch. Rig, animate, export and measure one child first, before drawing the other pilot scenes:
-by a rough estimate the limit allows about 21 moving layers. If it fails, simplify the rig.
+**Pilot limits (call).** Each exported child file is at most 300,000 bytes, and it plays without visible stutter on
+the owner's watch. Rig, animate, export and measure one child first, before drawing the other pilot scenes.
+If it fails, simplify the rig. The limit was first 150 kB, a guess. Measured on the virtual watch, file size
+drives how long an animation takes to load, not how smoothly it plays. The new limit is provisional until the
+owner tries a real watch.
 
 ## Checks
 

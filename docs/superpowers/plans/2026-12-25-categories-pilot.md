@@ -34,7 +34,7 @@
 - `"confirm": true` is allowed only to replace `tools/anicraft/shared/children.anicraft`, the eight pilot JSON files, and files under `build/rig-trial/`.
 - Frames are 0-based. Canvas 300 x 300, 30 fps, 90 frames (0 to 89), looping, exported with a transparent background. Frame 89 shows the same pose as frame 0.
 - Keep every part inside the canvas and within 175 px of its centre (150, 150). The round watch cuts off the corners.
-- Each exported child file is at most 150,000 bytes.
+- Each exported child file is at most 300,000 bytes. Provisional until the owner tries a real watch: file size drives how long an animation takes to load, not how smoothly it plays.
 - No motion inside a moving symbol: it is written out frame by frame and the file explodes. All motion sits on layers of the scene itself. Still symbols inside a symbol are fine.
 - Anything dark at the silhouette (hair, shoes) gets a 3 px pale contour, `#FFE9CF`, so it shows on black.
 - Pilot children, from each word's place in the spec's full list (odd = girl, even = boy): happy 1 girl, sad 2 boy, angry 3 girl, scared 4 boy, surprised 5 girl, shy 8 boy; cry 11 girl, smile 12 boy.
@@ -45,7 +45,7 @@
 - **P2 Make the scene.** `scene.select` the child's master (`rig/girl` or `rig/boy`), `scene.duplicate`, `scene.rename` to the item id, then `scene.move_down` until it is last. Never animate the master scene.
 - **P3 Draw and animate.** New face parts become symbols in the Library folder `Shared` > `Face`, parts of one child in `Girl` or `Boy`, all with plain names ("Mouth wail"). Change a mouth by keyframes on the Mouth layer plus `element.swap_symbol`. Move parts with `timeline.create_motion_tween`, then `motion.set_key` (one property per call) and `motion.set_ease`. `file.save` after each stage.
 - **P4 Look at the scene.** `anicraft_render` at frames 0, 15, 30, 45, 60, 75, 89 with `scale` 1. The stage is black, so this is how the watch shows it. Compare each picture with the task's beats and its "must read as" line. Check: no gaps at the joints, nothing cut off, hair visible on black, 0 and 89 alike. Fix and repeat until all hold.
-- **P5 Export.** Run `mkdir -p app/src/main/assets/animations/feelings app/src/main/assets/animations/actions`. From `anicraft_document`, `from` = the sum of `frames` of all scenes before this one, `to` = `from` + 89. Run `file.export_lottie` with the absolute path, `from` and `to`. Then `file.save`.
+- **P5 Export.** Run `mkdir -p app/src/main/assets/animations/feelings app/src/main/assets/animations/actions`. From `anicraft_document`, `from` = the sum of `frames` of all scenes before this one, `to` = `from` + 89. Run `file.export_lottie` with the absolute path, `from` and `to`. Then `file.save`, then run `./gradlew.bat :app:fixLottieOrder` from the root: the watch draws nothing until each shape's `ty` key comes first. Builds and unit tests run it too.
 - **P6 Look at the exported file.** If nothing answers on `http://127.0.0.1:8099/`, start `python -m http.server 8099 --bind 127.0.0.1` from the root in the background. With the Playwright tools open `http://127.0.0.1:8099/tools/preview/index.html`, run this with `browser_evaluate` (set `ids`), then `browser_take_screenshot` with `fullPage`:
 
   ```js
@@ -72,7 +72,9 @@
   }
   ```
 
-  Required: `ip` 0, `op` 90, `fr` 30, `w` and `h` 300, `bytes` at most 150000, and the row matches the P4 renders. If `op` - `ip` is not 90, the `to` frame is off: correct it and export again. If it is over size, apply the size ladder in "Rig record".
+  Then set `frames` to the half frames `[15.9, 24.5, 33.5, 47.5].map(f => Math.floor(f) + 0.01)` and look at that row too. The app rounds a child down to a whole frame, so this is what the watch shows there. No gaps at the joints.
+
+  Required: `ip` 0, `op` 90, `fr` 30, `w` and `h` 300, `bytes` at most 300000, and the row matches the P4 renders. If `op` - `ip` is not 90, the `to` frame is off: correct it and export again. If it is over size, apply the size ladder in "Rig record".
 - **P7 Leave it clean.** `file.save`, confirm `dirty` is false. Close the browser, stop the server only if you started it, and delete the `.playwright-mcp` files you created.
 - If AniCraft or Playwright tools are missing, or a command refuses something this plan does not cover, stop and report. Do not switch to scripts.
 
@@ -186,11 +188,11 @@ fun `only categories with items are available`() {
 }
 
 @Test
-fun `every item has its animation file and new ones stay under 150 kB`() {
+fun `every item has its animation file and new ones stay under 300 kB`() {
     CritterCatalog.all.forEach { item ->
         val file = File("src/main/assets/${item.assetPath}")
         assertTrue("missing $file", file.isFile)
-        if ('/' in item.id) assertTrue("$file is ${file.length()} bytes", file.length() <= 150_000)
+        if ('/' in item.id) assertTrue("$file is ${file.length()} bytes", file.length() <= 300_000)
     }
 }
 
@@ -410,8 +412,8 @@ That is 15 layers. A scene may add at most 2 more, for tears, sweat or blush. Op
   Must read as: joy with the whole body, sound off. Must not look like: a calm smile, or surprise (which has a round mouth and wide eyes).
 - [ ] **Step 5: Check, export and measure** with P4, P5 and P6. This is the parented result.
 - [ ] **Step 6: Try bones on a copy.** With `children.anicraft` saved, `file.save_as` to `build/rig-trial/bones.anicraft`. In its `feelings/happy`, remove the parents of torso, head and arms and connect those six parts with `bone.add` instead (hips to torso to head; torso to each upper arm to forearm). Key the same beats with `bone.pose`. Face layers follow the armature if `layer.set_parent` lets it lead with the head; if not, note that and measure the body alone. Export to `build/rig-trial/bones.json` and render frames 0, 30 and 60. Stop after one honest attempt: this is a measurement, not a second finished animation. Then `file.save` the copy and `file.open` `children.anicraft` again.
-- [ ] **Step 7: Decide and record** in "Rig record". Keep parented layers if the file is at most 150,000 bytes and looks right, because every part stays a plainly named layer the owner can move by hand. Choose bones only if parented layers fail either point, bones pass both, **and** the face follows the head. In that case rebuild `rig/girl` and `feelings/happy` with bones in `children.anicraft` and repeat Step 5.
-- [ ] **Step 8: If the chosen rig is over 150,000 bytes,** apply the size ladder in "Rig record" one rung at a time, exporting and measuring after each. If it is still over after the last rung, stop: save, record the numbers, add no catalog entry, and report. Tasks 6 to 12 must not start until the coordinator has a decision from the owner.
+- [ ] **Step 7: Decide and record** in "Rig record". Keep parented layers if the file is at most 300,000 bytes and looks right, because every part stays a plainly named layer the owner can move by hand. Choose bones only if parented layers fail either point, bones pass both, **and** the face follows the head. In that case rebuild `rig/girl` and `feelings/happy` with bones in `children.anicraft` and repeat Step 5.
+- [ ] **Step 8: If the chosen rig is over 300,000 bytes,** apply the size ladder in "Rig record" one rung at a time, exporting and measuring after each. If it is still over after the last rung, stop: save, record the numbers, add no catalog entry, and report. Tasks 6 to 12 must not start until the coordinator has a decision from the owner.
 - [ ] **Step 9: Add the item.** In `CritterCatalog.feelings`:
 
 ```kotlin
@@ -722,9 +724,9 @@ critter("actions/smile", 0xFFAED581),
   - An id outside Animals carries its category (`feelings/happy`), and its file is `app/src/main/assets/animations/<id>.json`. An empty noise means nothing is said after the words.
   - To edit a word: open `tools/anicraft/shared/children.anicraft` in AniCraft and pick the scene named after its id. To change a child everywhere, edit its symbols in the Library folders `Girl`, `Boy` or `Shared` > `Face`. The `rig/…` scenes are the resting poses that new scenes are copied from.
   - To export a word: export Lottie over that scene's frames only (`from` = the frames of all scenes before it, `to` = `from` + 89), transparent background, to its app file. Never edit the JSON by hand, because the next export would lose it.
-  - Limits: 300 x 300, 30 fps, 90 frames, at most 150 kB, no motion inside a moving symbol. Include the rig that was chosen.
-- [ ] **Step 2: Check all eight together** with P6, with every pilot id in `ids`. Each row is distinct, and every size is at most 150000. Then P7.
-- [ ] **Step 3: Full run.** `.\gradlew.bat :app:testDebugUnitTest :app:compileDebugAndroidTestKotlin :app:assembleDebug`. Expected: BUILD SUCCESSFUL, 68 unit tests, 0 failures, and `app/build/outputs/apk/debug/app-debug.apk` exists.
+  - Limits: 300 x 300, 30 fps, 90 frames, at most 300 kB, no motion inside a moving symbol. Include the rig that was chosen.
+- [ ] **Step 2: Check all eight together** with P6, with every pilot id in `ids`. Each row is distinct, and every size is at most 300000. Then P7.
+- [ ] **Step 3: Full run.** `.\gradlew.bat :app:testDebugUnitTest :app:compileDebugAndroidTestKotlin :app:assembleDebug`. Expected: BUILD SUCCESSFUL, 71 unit tests, 0 failures, and `app/build/outputs/apk/debug/app-debug.apk` exists.
 - [ ] **Step 4: Check the owner's work is intact.** `git diff --stat -- gradle/libs.versions.toml tools` shows the same five files as before the plan: `libs.versions.toml` 2, `critters/__init__.py` 4, `gen_critters.py` 15, `live_preview.py` 12, `animations_data.js` 2 changed lines. If the owner changed them meanwhile, report it and touch nothing. `git diff README.md` still holds their `taskfile.yaml` and `gen_anicraft.py` additions. `git diff --cached` is empty.
 - [ ] **Step 5: Record changed files:** `README.md`, plus the full list for the whole plan from `git status --short`. Report the eight sizes.
 
@@ -756,7 +758,7 @@ critter("actions/smile", 0xFFAED581),
 - **Anything a later scene must know:**
   - "/" works in scene names. `rig/girl` is frames 0-89 of the export range, `feelings/happy` is 90-179.
   - **`scene.duplicate` drops every layer parent,** and the parts fly to a corner. Right after duplicating, set them again with `layer.set_parent` and `"keep": false`: Head and both upper arms to Torso; each forearm to its upper arm; brows, lids, pupils, mouth, Hair back (and Blush) to Head. Frame 0 must then look like `rig/girl`.
-  - **What makes the file big.** Every shape becomes its own exported layer, about 0.6-1 KB when still. Moving a part by x and y only is cheap (about 1 KB a shape). Turning a parent writes the position of every shape under it frame by frame (3-5 KB a shape), so do not turn Torso or Head for long; there are about 4 KB to spare. Scaling anything with an outline is the worst (10-37 KB a shape): never scale Torso, Head, Hair back, legs, brows or lids.
+  - **What makes the file big.** Every shape becomes its own exported layer, about 0.6-1 KB when still. Moving a part by x and y only is cheap (about 1 KB a shape). Turning a parent writes the position of every shape under it frame by frame (3-5 KB a shape), so spend it where it shows: turning Torso or Head is allowed within the 300,000 byte limit. Scaling anything with an outline is the worst (10-37 KB a shape): never scale Torso, Head, Hair back, legs, brows or lids.
   - Give a child and its parent keys on the same frames with the same ease, or keep one of them still. Otherwise the motion is written frame by frame.
   - Crouch and squash: lower Torso over planted legs (10-14 px). The dress hides the overlap, nothing is scaled.
   - Several outlines of the same fill and stroke in one `draw.path` count as one shape.
@@ -765,7 +767,7 @@ critter("actions/smile", 0xFFAED581),
   - `Lower lids` is the resting pair and is nearly invisible. Swap to `Lower lids raised` to push the eyes up into a laugh.
   - `element.set_stroke` with only `cap` adds an outline to a shape that has none.
 
-**Size ladder.** Use it only when a file is over 150,000 bytes. One rung at a time, exporting and measuring after each, and look again (P4) after each.
+**Size ladder.** Use it only when a file is over 300,000 bytes. One rung at a time, exporting and measuring after each, and look again (P4) after each.
 1. Remove the parent from any layer that does not need to move in this scene, and remove keys that change nothing.
 2. Join layers that move as one in this scene: both brows into one symbol, or forearm and upper arm into one bent arm symbol.
 3. Replace lid and brow movement with two or three swapped symbols on keyframes.
