@@ -748,8 +748,8 @@ critter("actions/smile", 0xFFAED581),
 
 | | Parented layers | Bones |
 | --- | --- | --- |
-| Size of `feelings/happy` (bytes) | first version 1,309,372; after the ladder **145,879** | 416,742 (one trial, before the drawing was simplified) |
-| Layers in the exported file | 101, then 69 | 91 |
+| Size of `feelings/happy` (bytes) | first version 1,309,372; after the ladder 145,879; after the first review **195,814 without** head tilt and body lean, **289,345 with** them | 416,742 (one trial, before the drawing was simplified) |
+| Layers in the exported file | 101, then 69, now 71 | 91 |
 | Face follows the head | yes | no: it follows the torso, and slides off the head when the head tilts |
 | Looks right at frames 0, 30, 60 | yes | yes, but wrong at frame 50 (the face slides) |
 
@@ -758,13 +758,15 @@ critter("actions/smile", 0xFFAED581),
 - **Anything a later scene must know:**
   - "/" works in scene names. `rig/girl` is frames 0-89 of the export range, `feelings/happy` is 90-179.
   - **`scene.duplicate` drops every layer parent,** and the parts fly to a corner. Right after duplicating, set them again with `layer.set_parent` and `"keep": false`: Head and both upper arms to Torso; each forearm to its upper arm; brows, lids, pupils, mouth, Hair back (and Blush) to Head. Frame 0 must then look like `rig/girl`.
-  - **What makes the file big.** Every shape becomes its own exported layer, about 0.6-1 KB when still. Moving a part by x and y only is cheap (about 1 KB a shape). Turning a parent writes the position of every shape under it frame by frame (3-5 KB a shape), so spend it where it shows: turning Torso or Head is allowed within the 300,000 byte limit. Scaling anything with an outline is the worst (10-37 KB a shape): never scale Torso, Head, Hair back, legs, brows or lids.
+  - **What makes the file big.** Every shape becomes its own exported layer, about 0.6-1 KB when still. Moving a part by x and y only is cheap (about 1 KB a shape). Turning a parent writes the position of every shape under it frame by frame (3-6 KB a shape). Turning is allowed, but the full set in `happy` (Head and Torso turning for most of the scene) cost about 94,000 bytes and leaves about 10,000 spare. A scene that also needs tears or sweat should turn less: keep Head and Torso still for part of the scene, or turn one of them only. Turning Torso also writes out everything on Head. Scaling anything with an outline is the worst (10-37 KB a shape): never scale Torso, Head, Hair back, legs, brows or lids.
   - Give a child and its parent keys on the same frames with the same ease, or keep one of them still. Otherwise the motion is written frame by frame.
-  - Crouch and squash: lower Torso over planted legs (10-14 px). The dress hides the overlap, nothing is scaled.
+  - After every export look for shapes with separate x and y positions (`"s":true` inside `"p"`). The browser preview then shows an empty picture. It happens when x and y, or a turn and x, end on different frames. Let the last keys of x, y and rotation on Torso and Head fall on the same frame, and put rotation keys a frame after the x keys.
+  - Keep the whole drawing at y 12 or lower down, or it covers the hint above it on the watch. From the resting pose there are 16 px of room for a jump: make it feel higher with a deeper crouch first, and by pulling the legs up 5 px more than Torso.
+  - Crouch and squash: lower Torso over planted legs (10-18 px). The dress hides the overlap, nothing is scaled.
   - Several outlines of the same fill and stroke in one `draw.path` count as one shape.
   - For a new version of a part use `library.duplicate` and redraw inside it, so the joint stays put; then `timeline.goto`, `layer.select` with `"select": true`, `element.swap_symbol`. The swap changes only the keyframe under the playhead.
   - Coordinates inside a symbol start at its own registration point, not at the stage corner.
-  - `Lower lids` is the resting pair and is nearly invisible. Swap to `Lower lids raised` to push the eyes up into a laugh.
+  - `Lower lids` is the resting pair and is nearly invisible. `Lower lids half` (at y 16.6) covers the bottom third of the eye; use it for 2 frames on the way in and out. `Lower lids raised` pushes the eyes up into a laugh: rest it at y 16.6 and never lower than y 20, or its skin colour reaches the cheeks.
   - `element.set_stroke` with only `cap` adds an outline to a shape that has none.
 
 **Size ladder.** Use it only when a file is over 300,000 bytes. One rung at a time, exporting and measuring after each, and look again (P4) after each.
