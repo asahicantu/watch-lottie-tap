@@ -25,10 +25,12 @@ import androidx.wear.compose.material3.ButtonDefaults
 import androidx.wear.compose.material3.MaterialTheme
 import androidx.wear.compose.material3.Text
 import androidx.wear.tooling.preview.devices.WearDevices
+import com.example.crittertap.data.Category
 import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.Language
 import com.example.crittertap.data.UiStrings
 import com.example.crittertap.data.UiText
+import com.example.crittertap.data.nameOf
 import com.example.crittertap.settings.SettingsRepository
 import com.example.crittertap.settings.ShufflingMode
 import com.example.crittertap.ui.theme.CritterColors
@@ -45,12 +47,12 @@ fun SettingsScreen(
     strings: UiStrings,
     language: Language,
     volume: Float,
-    catalogSize: Int,
+    itemCounts: Map<Category, Int>,
     shufflingMode: ShufflingMode,
     speakLabelOnly: Boolean,
     onLanguage: (Language) -> Unit,
     onVolume: (Float) -> Unit,
-    onCatalogSize: (Int) -> Unit,
+    onItemCount: (Category, Int) -> Unit,
     onShufflingMode: (ShufflingMode) -> Unit,
     onSpeakLabelOnly: (Boolean) -> Unit,
     modifier: Modifier = Modifier,
@@ -83,11 +85,15 @@ fun SettingsScreen(
         }
 
         item { SectionLabel(strings.catalogSize) }
-        item {
-            CatalogSizeRow(
-                size = catalogSize,
-                onSize = onCatalogSize,
-            )
+        CritterCatalog.available.forEach { category ->
+            item { SectionLabel(strings.nameOf(category)) }
+            item {
+                CatalogSizeRow(
+                    size = itemCounts.getValue(category),
+                    max = CritterCatalog.of(category).size,
+                    onSize = { onItemCount(category, it) },
+                )
+            }
         }
 
         item { SectionLabel(strings.order) }
@@ -170,15 +176,14 @@ private fun SectionLabel(text: String) {
 }
 
 @Composable
-private fun CatalogSizeRow(size: Int, onSize: (Int) -> Unit) {
+private fun CatalogSizeRow(size: Int, max: Int, onSize: (Int) -> Unit) {
     val step = 10
-    val max = CritterCatalog.all.size
     Row(
         modifier = Modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        StepButton("–", enabled = size > SettingsRepository.MIN_CATALOG_SIZE) { 
+        StepButton("–", enabled = size > SettingsRepository.clampCount(0, max)) { 
             onSize(size - step) 
         }
         Text(
@@ -259,12 +264,12 @@ private fun SettingsScreenPreview() {
             strings = UiText.of(Language.ENGLISH),
             language = Language.ENGLISH,
             volume = 0.7f,
-            catalogSize = 30,
+            itemCounts = Category.entries.associateWith { 30 },
             shufflingMode = ShufflingMode.Random,
             speakLabelOnly = false,
             onLanguage = {},
             onVolume = {},
-            onCatalogSize = {},
+            onItemCount = { _, _ -> },
             onShufflingMode = {},
             onSpeakLabelOnly = {},
         )

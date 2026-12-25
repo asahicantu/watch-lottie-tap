@@ -13,6 +13,7 @@ import androidx.wear.compose.navigation.rememberSwipeDismissableNavController
 import com.example.crittertap.audio.AndroidSoundPlayer
 import com.example.crittertap.audio.AndroidSpeechEngine
 import com.example.crittertap.audio.CritterVoice
+import com.example.crittertap.data.Category
 import com.example.crittertap.data.UiText
 import com.example.crittertap.settings.SettingsRepository
 
@@ -65,7 +66,10 @@ fun CritterApp() {
         }
         composable(Routes.PLAY) {
             val playViewModel: PlayViewModel = viewModel(
-                factory = PlayViewModel.factory(settings.catalogSize, settings.shufflingMode)
+                factory = PlayViewModel.factory(
+                    settings.itemCounts.getValue(Category.Animals),
+                    settings.shufflingMode,
+                )
             )
             PlayScreen(
                 language = settings.language,
@@ -81,13 +85,13 @@ fun CritterApp() {
                 strings = UiText.of(settings.language),
                 language = settings.language,
                 volume = settings.volume,
-                catalogSize = settings.catalogSize,
+                itemCounts = settings.itemCounts,
                 shufflingMode = settings.shufflingMode,
                 speakLabelOnly = settings.speakLabelOnly,
                 missingVoiceFor = voice.missingVoiceFor,
                 onLanguage = settings::updateLanguage,
                 onVolume = settings::updateVolume,
-                onCatalogSize = settings::updateCatalogSize,
+                onItemCount = settings::updateItemCount,
                 onShufflingMode = settings::updateShufflingMode,
                 onSpeakLabelOnly = settings::updateSpeakLabelOnly,
             )

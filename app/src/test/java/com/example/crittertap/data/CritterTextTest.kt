@@ -80,6 +80,7 @@ class CritterTextTest {
                 strings.appTitle, strings.play, strings.settings, strings.volume,
                 strings.language, strings.muted, strings.tapHint,
                 strings.doubleTapHint, strings.noVoice, strings.voiceMissing,
+                *Category.entries.map { strings.nameOf(it) }.toTypedArray(),
             ).forEach { assertTrue("blank string for ${language.tag}", it.isNotBlank()) }
         }
     }

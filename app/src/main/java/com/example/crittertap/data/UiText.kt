@@ -28,7 +28,18 @@ data class UiStrings(
     val voiceDetail: String,
     val labelOnly: String,
     val fullDescription: String,
+    val animals: String,
+    val feelings: String,
+    val things: String,
+    val actions: String,
 )
+
+fun UiStrings.nameOf(category: Category): String = when (category) {
+    Category.Animals -> animals
+    Category.Feelings -> feelings
+    Category.Things -> things
+    Category.Actions -> actions
+}
 
 object UiText {
 
@@ -51,6 +62,10 @@ object UiText {
         voiceDetail = "Voice Detail",
         labelOnly = "Label",
         fullDescription = "Full",
+        animals = "Animals",
+        feelings = "Feelings",
+        things = "Things",
+        actions = "Actions",
     )
 
     private val spanish = UiStrings(
@@ -72,6 +87,10 @@ object UiText {
         voiceDetail = "Detalle de voz",
         labelOnly = "Etiqueta",
         fullDescription = "Completo",
+        animals = "Animales",
+        feelings = "Emociones",
+        things = "Cosas",
+        actions = "Acciones",
     )
 
     fun of(language: Language): UiStrings = when (language) {

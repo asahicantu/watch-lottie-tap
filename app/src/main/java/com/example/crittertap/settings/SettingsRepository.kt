@@ -1,11 +1,12 @@
 package com.example.crittertap.settings
 
 import android.content.Context
+import android.content.SharedPreferences
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.setValue
+import com.example.crittertap.data.Category
 import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.Language
 
@@ -20,10 +21,11 @@ enum class ShufflingMode { Sequential, Random }
  * Backed by Compose state, so a screen reading [language] or [volume]
  * recomposes as soon as the settings screen changes it.
  */
-class SettingsRepository(context: Context) {
+class SettingsRepository(private val prefs: SharedPreferences) {
 
-    private val prefs = context.applicationContext
-        .getSharedPreferences(FILE, Context.MODE_PRIVATE)
+    constructor(context: Context) : this(
+        context.applicationContext.getSharedPreferences(FILE, Context.MODE_PRIVATE)
+    )
 
     var language by mutableStateOf(Language.fromTag(prefs.getString(KEY_LANGUAGE, null)))
         private set
@@ -32,7 +34,8 @@ class SettingsRepository(context: Context) {
     var volume by mutableFloatStateOf(prefs.getFloat(KEY_VOLUME, DEFAULT_VOLUME))
         private set
 
-    var catalogSize by mutableIntStateOf(prefs.getInt(KEY_CATALOG_SIZE, CritterCatalog.all.size))
+    /** How many items each category plays. */
+    var itemCounts by mutableStateOf(Category.entries.associateWith(::readItemCount))
         private set
 
     var shufflingMode by mutableStateOf(
@@ -54,10 +57,10 @@ class SettingsRepository(context: Context) {
         prefs.edit().putFloat(KEY_VOLUME, clamped).apply()
     }
 
-    fun updateCatalogSize(value: Int) {
-        val clamped = value.coerceIn(MIN_CATALOG_SIZE, CritterCatalog.all.size)
-        catalogSize = clamped
-        prefs.edit().putInt(KEY_CATALOG_SIZE, clamped).apply()
+    fun updateItemCount(category: Category, value: Int) {
+        val clamped = clampCount(value, CritterCatalog.of(category).size)
+        itemCounts = itemCounts + (category to clamped)
+        prefs.edit().putInt(keyFor(category), clamped).apply()
     }
 
     fun updateShufflingMode(value: ShufflingMode) {
@@ -72,9 +75,24 @@ class SettingsRepository(context: Context) {
 
     fun nudgeVolume(delta: Float) = updateVolume(volume + delta)
 
+    private fun readItemCount(category: Category): Int {
+        val available = CritterCatalog.of(category).size
+        return clampCount(prefs.getInt(keyFor(category), available), available)
+    }
+
+    // Animals keeps the key from before categories, so the saved number carries over.
+    private fun keyFor(category: Category) =
+        if (category == Category.Animals) KEY_CATALOG_SIZE
+        else "${KEY_CATALOG_SIZE}_${category.name.lowercase()}"
+
     companion object {
         const val VOLUME_STEP = 0.1f
         const val MIN_CATALOG_SIZE = 10
+
+        /** At least [MIN_CATALOG_SIZE], or everything when a category has fewer. */
+        fun clampCount(value: Int, available: Int): Int =
+            value.coerceIn(minOf(MIN_CATALOG_SIZE, available), available)
+
         private const val FILE = "critter_settings"
         private const val KEY_LANGUAGE = "language"
         private const val KEY_VOLUME = "volume"
