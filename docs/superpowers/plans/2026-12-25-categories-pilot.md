@@ -756,7 +756,7 @@ critter("actions/smile", 0xFFAED581),
 - **Chosen rig:** parented layers. The bones trial failed both the size and the face. It was not measured again with the simplified drawing, because the face alone rules it out.
 - **Rungs of the size ladder used:** 1 (keys that change nothing, and all scaling and turning of torso, head and hair, removed; no parent had to go): 228,729 bytes. Then 5, taken before 2 to 4 because it costs the owner no movable part (shapes of one style joined into one path, two finger outlines simplified): 154,657 bytes. Then part of 3 (resting and raised lower lids are two swapped symbols, not one stretched symbol) and fewer upper-arm keys: 145,879 bytes. Rungs 2 and 4 were not needed.
 - **Anything a later scene must know:**
-  - "/" works in scene names. `rig/girl` is frames 0-89 of the export range, `feelings/happy` is 90-179.
+  - "/" works in scene names. Export ranges since Task 6: `rig/girl` 0-89, `rig/boy` 90-179, `feelings/happy` 180-269, `feelings/sad` 270-359. New scenes go last.
   - **`scene.duplicate` drops every layer parent,** and the parts fly to a corner. Right after duplicating, set them again with `layer.set_parent` and `"keep": false`: Head and both upper arms to Torso; each forearm to its upper arm; brows, lids, pupils, mouth, Hair back (and Blush) to Head. Frame 0 must then look like `rig/girl`.
   - **What makes the file big.** Every shape becomes its own exported layer, about 0.6-1 KB when still. Moving a part by x and y only is cheap (about 1 KB a shape). Turning a parent writes the position of every shape under it frame by frame (3-6 KB a shape). Turning is allowed, but the full set in `happy` (Head and Torso turning for most of the scene) cost about 94,000 bytes and leaves about 10,000 spare. A scene that also needs tears or sweat should turn less: keep Head and Torso still for part of the scene, or turn one of them only. Turning Torso also writes out everything on Head. Scaling anything with an outline is the worst (10-37 KB a shape): never scale Torso, Head, Hair back, legs, brows or lids.
   - Give a child and its parent keys on the same frames with the same ease, or keep one of them still. Otherwise the motion is written frame by frame.
@@ -768,6 +768,19 @@ critter("actions/smile", 0xFFAED581),
   - Coordinates inside a symbol start at its own registration point, not at the stage corner.
   - `Lower lids` is the resting pair and is nearly invisible. `Lower lids half` (at y 16.6) covers the bottom third of the eye; use it for 2 frames on the way in and out. `Lower lids raised` pushes the eyes up into a laugh: rest it at y 16.6 and never lower than y 20, or its skin colour reaches the cheeks.
   - `element.set_stroke` with only `cap` adds an outline to a shape that has none.
+
+*Added by Task 6 (the boy, "sad"):*
+
+- **Sizes:** `feelings/sad` is **102,121 bytes** (57 exported layers). Joining the two eye whites and the two cheeks took `feelings/happy` from 289,345 to **277,740 bytes** (69 layers) with no visible change. The symbols are now `Eye whites` and `Cheeks`, one instance of each inside the head.
+- **Holding a tilt is cheap, changing it is not:** tilt, hold, tilt back. `sad` holds Torso at 2 degrees for the whole scene and Head at 7, turns Head only at 40-48 and 60-70, and does the sigh with y only. That version was 93,503 bytes. Letting both upper arms turn 3-4 degrees with the sigh added about 8,500.
+- **The boy:** `rig/boy` has the girl's layer names, joints and resting places. His own symbols are in `Boy`, including `Boy cheeks`, brows, upper lids and lower lids, because those carry skin or hair colour. Eye whites, pupils and mouths are the shared ones. Skin `#B97A4B` with outline `#7A4A2A`; neck `#A4683C`; nose and ear lines `#8A5330`; hair `#3A2A22` with outline `#1D1310` and highlights `#7A5642`; shirt outline `#17776B`; brows `#2A1C16`; lashes `#2A1A12`.
+- He has no open hands, closed lids, or raised or half lower lids yet. The shared or girl's ones have her skin colour: duplicate them into `Boy` and recolour before use. `Boy upper lids half` is the heavy, outward-sloping lid of `sad`; it can move by y from -14.4 to -4.8 without showing the top of the eye.
+- For the opposite child, a face symbol without skin or hair colour (a mouth) goes in `Shared` > `Face`. Lids and brows do not.
+- `draw.path` without `"stroke": null` draws the tool's own dark outline. Always give both `fill` and `stroke`.
+- `motion.set_ease` changes only the segment that holds `frame` (or the playhead), not the whole track. Call it once per segment, with a frame inside it.
+- `Lower lids` lower than about y 26 cut into the top of the cheeks.
+- Pupils high under a half lid look like an eye-roll. For a pleading look up, raise the lids as well, so the big glint stays visible.
+- A swap of two mouths must change the shape of the line, not only move the lip by a pixel. The first tremble changed only about 27 pixels at 300 x 300 and could not be seen.
 
 **Size ladder.** Use it only when a file is over 300,000 bytes. One rung at a time, exporting and measuring after each, and look again (P4) after each.
 1. Remove the parent from any layer that does not need to move in this scene, and remove keys that change nothing.
