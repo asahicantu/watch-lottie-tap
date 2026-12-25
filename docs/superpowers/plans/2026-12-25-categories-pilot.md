@@ -746,14 +746,24 @@ critter("actions/smile", 0xFFAED581),
 
 | | Parented layers | Bones |
 | --- | --- | --- |
-| Size of `feelings/happy` (bytes) | | |
-| Layers in the exported file | | |
-| Face follows the head | | |
-| Looks right at frames 0, 30, 60 | | |
+| Size of `feelings/happy` (bytes) | first version 1,309,372; after the ladder **145,879** | 416,742 (one trial, before the drawing was simplified) |
+| Layers in the exported file | 101, then 69 | 91 |
+| Face follows the head | yes | no: it follows the torso, and slides off the head when the head tilts |
+| Looks right at frames 0, 30, 60 | yes | yes, but wrong at frame 50 (the face slides) |
 
-- **Chosen rig:**
-- **Rungs of the size ladder used:**
-- **Anything a later scene must know** (scene naming, commands that behaved unexpectedly):
+- **Chosen rig:** parented layers. The bones trial failed both the size and the face. It was not measured again with the simplified drawing, because the face alone rules it out.
+- **Rungs of the size ladder used:** 1 (keys that change nothing, and all scaling and turning of torso, head and hair, removed; no parent had to go): 228,729 bytes. Then 5, taken before 2 to 4 because it costs the owner no movable part (shapes of one style joined into one path, two finger outlines simplified): 154,657 bytes. Then part of 3 (resting and raised lower lids are two swapped symbols, not one stretched symbol) and fewer upper-arm keys: 145,879 bytes. Rungs 2 and 4 were not needed.
+- **Anything a later scene must know:**
+  - "/" works in scene names. `rig/girl` is frames 0-89 of the export range, `feelings/happy` is 90-179.
+  - **`scene.duplicate` drops every layer parent,** and the parts fly to a corner. Right after duplicating, set them again with `layer.set_parent` and `"keep": false`: Head and both upper arms to Torso; each forearm to its upper arm; brows, lids, pupils, mouth, Hair back (and Blush) to Head. Frame 0 must then look like `rig/girl`.
+  - **What makes the file big.** Every shape becomes its own exported layer, about 0.6-1 KB when still. Moving a part by x and y only is cheap (about 1 KB a shape). Turning a parent writes the position of every shape under it frame by frame (3-5 KB a shape), so do not turn Torso or Head for long; there are about 4 KB to spare. Scaling anything with an outline is the worst (10-37 KB a shape): never scale Torso, Head, Hair back, legs, brows or lids.
+  - Give a child and its parent keys on the same frames with the same ease, or keep one of them still. Otherwise the motion is written frame by frame.
+  - Crouch and squash: lower Torso over planted legs (10-14 px). The dress hides the overlap, nothing is scaled.
+  - Several outlines of the same fill and stroke in one `draw.path` count as one shape.
+  - For a new version of a part use `library.duplicate` and redraw inside it, so the joint stays put; then `timeline.goto`, `layer.select` with `"select": true`, `element.swap_symbol`. The swap changes only the keyframe under the playhead.
+  - Coordinates inside a symbol start at its own registration point, not at the stage corner.
+  - `Lower lids` is the resting pair and is nearly invisible. Swap to `Lower lids raised` to push the eyes up into a laugh.
+  - `element.set_stroke` with only `cap` adds an outline to a shape that has none.
 
 **Size ladder.** Use it only when a file is over 150,000 bytes. One rung at a time, exporting and measuring after each, and look again (P4) after each.
 1. Remove the parent from any layer that does not need to move in this scene, and remove keys that change nothing.
