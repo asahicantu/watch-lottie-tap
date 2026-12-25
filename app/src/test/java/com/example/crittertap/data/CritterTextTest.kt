@@ -31,7 +31,10 @@ class CritterTextTest {
                 val text = CritterTexts.of(id, language)
                 assertTrue("$id/$language label", text.label.isNotBlank())
                 assertTrue("$id/$language description", text.description.isNotBlank())
-                assertTrue("$id/$language noise", text.noise.isNotBlank())
+            }
+            CritterCatalog.of(Category.Animals).forEach {
+                val noise = CritterTexts.of(it.id, language).noise
+                assertTrue("${it.id}/$language noise", noise.isNotBlank())
             }
         }
     }
@@ -46,10 +49,12 @@ class CritterTextTest {
     }
 
     @Test
-    fun `labels are unique within a language`() {
+    fun `labels are unique within a category`() {
         Language.entries.forEach { language ->
-            val labels = ids.map { CritterTexts.of(it, language).label }
-            assertEquals("duplicate labels in ${language.tag}", labels.size, labels.toSet().size)
+            Category.entries.forEach { category ->
+                val labels = CritterCatalog.of(category).map { CritterTexts.of(it.id, language).label }
+                assertEquals("duplicate labels in ${language.tag} $category", labels.size, labels.toSet().size)
+            }
         }
     }
 

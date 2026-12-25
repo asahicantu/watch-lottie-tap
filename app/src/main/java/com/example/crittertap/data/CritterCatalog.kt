@@ -3,17 +3,20 @@ package com.example.crittertap.data
 import androidx.annotation.RawRes
 import androidx.compose.ui.graphics.Color
 import com.example.crittertap.R
+import java.text.Collator
 import kotlin.random.Random
 
 /**
- * The array of critters the play screen picks from.
+ * The items the play screen picks from, one list per [Category].
  *
  * To add one: drop `<id>.json` into `app/src/main/assets/animations/`, add a
- * line here, and add the wording to [CritterTexts] for every language.
+ * line to its category here, and add the wording to [CritterTexts] for every
+ * language. Outside animals the id carries the category (`feelings/happy`), so
+ * the file is `animations/<id>.json`.
  */
 object CritterCatalog {
 
-    val all: List<Critter> = listOf(
+    private val animals: List<Critter> = listOf(
         critter("cat", 0xFFF0A04B, soundRes = R.raw.cat),
         critter("dog", 0xFFC98A4B, soundRes = R.raw.dog),
         critter("cow", 0xFFF2AAB4, soundRes = R.raw.cow),
@@ -136,7 +139,39 @@ object CritterCatalog {
         critter("okapi", 0xFF3E2723),
     )
 
+    private val feelings: List<Critter> = listOf()
+    private val things: List<Critter> = listOf()
+    private val actions: List<Critter> = listOf()
+
+    // Below the four lists: an object initialises top to bottom.
+
+    /** Every item of every category. */
+    val all: List<Critter> = animals + feelings + things + actions
+
+    /** The categories that have something to show, in menu order. */
+    val available: List<Category> = Category.entries.filter { of(it).isNotEmpty() }
+
     private val byId = all.associateBy { it.id }
+
+    fun of(category: Category): List<Critter> = when (category) {
+        Category.Animals -> animals
+        Category.Feelings -> feelings
+        Category.Things -> things
+        Category.Actions -> actions
+    }
+
+    /** The first [count] of [items]. Things then run A to Z by their name in [language]. */
+    fun deck(
+        category: Category,
+        count: Int,
+        language: Language,
+        items: List<Critter> = of(category),
+    ): List<Critter> {
+        val kept = items.take(count)
+        if (category != Category.Things) return kept
+        val collator = Collator.getInstance(language.locale).apply { strength = Collator.PRIMARY }
+        return kept.sortedWith(compareBy(collator) { CritterTexts.of(it.id, language).label })
+    }
 
     operator fun get(id: String): Critter = byId.getValue(id)
 
