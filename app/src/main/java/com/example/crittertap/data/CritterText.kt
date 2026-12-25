@@ -5,6 +5,7 @@ package com.example.crittertap.data
  *
  * A single tap speaks [description] and then [noise] — first the words that
  * describe the animal, then the sound the animal makes.
+ * An empty [noise] means nothing follows the words.
  */
 data class CritterText(
     val label: String,

@@ -317,4 +317,43 @@ class CritterVoiceTest {
         v.say(cat, text)
         assertEquals(listOf(text.description, text.noise), engine.spoken)
     }
+
+    private val quiet = text.copy(noise = "")
+
+    private fun queued(engine: FakeSpeechEngine) =
+        engine.calls.filter { it !is FakeSpeechEngine.Call.Stop }
+
+    @Test
+    fun `an empty noise queues only the description`() {
+        val (v, engine, _) = voice()
+        v.say(cat, quiet)
+        assertEquals(listOf(quiet.description), engine.spoken)
+        assertEquals("no trailing pause", 1, queued(engine).size)
+    }
+
+    @Test
+    fun `an empty noise queues only the name on replay`() {
+        val (v, engine, _) = voice()
+        v.replay(cat, quiet)
+        assertEquals(listOf(quiet.label), engine.spoken)
+        assertEquals("no trailing pause", 1, queued(engine).size)
+    }
+
+    @Test
+    fun `an empty noise stays silent when the tap came before the engine was ready`() {
+        val engine = FakeSpeechEngine()
+        val v = CritterVoice(engine, FakeSoundPlayer())
+        v.say(cat, quiet)
+        engine.becomeReady()
+        assertEquals(listOf(quiet.description), engine.spoken)
+        assertEquals(1, queued(engine).size)
+    }
+
+    @Test
+    fun `a recording still plays when the noise is empty`() {
+        val (v, engine, player) = voice()
+        v.say(cat.copy(soundRes = 7), quiet)
+        engine.finish("cat${CritterVoice.DESCRIBE_SUFFIX}")
+        assertEquals(listOf(7 to 1f), player.played)
+    }
 }

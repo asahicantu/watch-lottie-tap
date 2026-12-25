@@ -82,7 +82,7 @@ class CritterVoice(
                 queuedRecording = critter.soundRes
                 val introText = if (speakLabelOnly) text.label else text.description
                 engine.speak(introText, volume, describeId(critter), flush = true)
-                if (critter.soundRes == null) {
+                if (critter.soundRes == null && text.noise.isNotEmpty()) {
                     engine.silence(GAP_MILLIS, gapId(critter))
                     engine.speak(text.noise, volume, noiseId(critter), flush = false)
                 }
@@ -109,7 +109,7 @@ class CritterVoice(
             Status.Ready -> {
                 queuedRecording = critter.soundRes
                 engine.speak(text.label, volume, nameId(critter), flush = true)
-                if (critter.soundRes == null) {
+                if (critter.soundRes == null && text.noise.isNotEmpty()) {
                     engine.silence(GAP_MILLIS, gapId(critter))
                     engine.speak(text.noise, volume, noiseId(critter), flush = false)
                 }
