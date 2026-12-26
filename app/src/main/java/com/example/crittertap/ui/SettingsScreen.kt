@@ -22,6 +22,8 @@ import androidx.wear.compose.foundation.lazy.items
 import androidx.wear.compose.foundation.lazy.rememberScalingLazyListState
 import androidx.wear.compose.material3.Button
 import androidx.wear.compose.material3.ButtonDefaults
+import androidx.wear.compose.material3.LocalContentColor
+import androidx.wear.compose.material3.LocalTextStyle
 import androidx.wear.compose.material3.MaterialTheme
 import androidx.wear.compose.material3.Text
 import androidx.wear.tooling.preview.devices.WearDevices
@@ -255,9 +257,9 @@ private fun ChoiceButton(label: String, selected: Boolean, onClick: () -> Unit) 
         ),
     ) {
         Box(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-            Text(
+            FittedText(
                 text = if (selected) "• $label" else label,
-                textAlign = TextAlign.Center,
+                style = LocalTextStyle.current.copy(color = LocalContentColor.current, textAlign = TextAlign.Center),
             )
         }
     }

@@ -13,8 +13,9 @@ internal fun FittedText(text: String, style: TextStyle, modifier: Modifier = Mod
     BasicText(
         text = text,
         style = style,
+        softWrap = false,
         maxLines = 1,
-        autoSize = TextAutoSize.StepBased(minFontSize = 8.sp, maxFontSize = style.fontSize, stepSize = 0.5.sp),
+        autoSize = TextAutoSize.StepBased(minFontSize = 6.sp, maxFontSize = style.fontSize, stepSize = 0.5.sp),
         modifier = modifier,
     )
 }
