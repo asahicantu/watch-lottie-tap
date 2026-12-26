@@ -217,12 +217,18 @@ object CritterCatalog {
         critter("things/soap", 0xFFB2EBF2),
         critter("things/cookie", 0xFFD99A5B),
         critter("things/bathtub", 0xFF81D4FA),
+        critter("things/boat", 0xFF4FC3F7),
         critter("things/cake", 0xFFF8A5C2),
         critter("things/egg", 0xFFFFF3D6),
         critter("things/window", 0xFFA7D8F0),
         critter("things/orange", 0xFFFFA726),
+        critter("things/truck", 0xFFFF7043),
         critter("things/television", 0xFF9FA8DA),
         critter("things/towel", 0xFF4DB6AC),
+        critter("things/tractor", 0xFF8BC34A),
+        critter("things/rocket", 0xFFFF7961),
+        critter("things/ambulance", 0xFFFF8A80),
+        critter("things/fire_truck", 0xFFFF5A4F),
     )
     private val actions: List<Critter> = listOf(
         critter("actions/run", 0xFFFF8A65),
