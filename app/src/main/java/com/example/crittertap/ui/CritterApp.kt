@@ -57,6 +57,11 @@ fun CritterApp() {
         onDispose { navController.removeOnDestinationChangedListener(listener) }
     }
 
+    // Two fingers, or a double press, can press twice before the menu is gone.
+    fun leaveMenuFor(route: String) {
+        if (navController.currentDestination?.route == Routes.MENU) navController.navigate(route)
+    }
+
     SwipeDismissableNavHost(
         navController = navController,
         startDestination = Routes.MENU,
@@ -65,13 +70,8 @@ fun CritterApp() {
             MenuScreen(
                 strings = UiText.of(settings.language),
                 categories = CritterCatalog.available,
-                onPlay = {
-                    // Two fingers can press two buttons before the menu is gone.
-                    if (navController.currentDestination?.route == Routes.MENU) {
-                        navController.navigate(Routes.play(it))
-                    }
-                },
-                onSettings = { navController.navigate(Routes.SETTINGS) },
+                onPlay = { leaveMenuFor(Routes.play(it)) },
+                onSettings = { leaveMenuFor(Routes.SETTINGS) },
             )
         }
         composable(Routes.PLAY) { entry ->
