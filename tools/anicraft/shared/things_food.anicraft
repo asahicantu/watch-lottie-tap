@@ -2227,6 +2227,56 @@
                         ]
                       },
                       {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 25.0
+                          },
+                          {
+                            "frame": 14,
+                            "value": 25.0
+                          },
+                          {
+                            "frame": 19,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 55,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 61,
+                            "value": 20.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 25.0
+                          },
+                          {
+                            "frame": 14,
+                            "value": 25.0
+                          },
+                          {
+                            "frame": 19,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 55,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 61,
+                            "value": 20.0
+                          }
+                        ]
+                      },
+                      {
                         "property": "alpha",
                         "keys": [
                           {
@@ -2242,11 +2292,11 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 63,
+                            "frame": 61,
                             "value": 100.0
                           },
                           {
-                            "frame": 64,
+                            "frame": 62,
                             "value": 0.0
                           }
                         ]
@@ -2400,11 +2450,11 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 63,
+                            "frame": 61,
                             "value": 100.0
                           },
                           {
-                            "frame": 64,
+                            "frame": 62,
                             "value": 0.0
                           }
                         ]
@@ -2558,11 +2608,11 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 63,
+                            "frame": 61,
                             "value": 100.0
                           },
                           {
-                            "frame": 64,
+                            "frame": 62,
                             "value": 0.0
                           }
                         ]
@@ -2716,11 +2766,11 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 63,
+                            "frame": 61,
                             "value": 100.0
                           },
                           {
-                            "frame": 64,
+                            "frame": 62,
                             "value": 0.0
                           }
                         ]
@@ -2878,8 +2928,12 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 63,
+                            "frame": 61,
                             "value": 100.0
+                          },
+                          {
+                            "frame": 62,
+                            "value": 120.0
                           },
                           {
                             "frame": 66,
@@ -2887,11 +2941,11 @@
                           },
                           {
                             "frame": 70,
-                            "value": 107.0
+                            "value": 106.0
                           },
                           {
                             "frame": 74,
-                            "value": 97.0
+                            "value": 100.0
                           },
                           {
                             "frame": 78,
@@ -2907,20 +2961,24 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 63,
+                            "frame": 61,
                             "value": 100.0
                           },
                           {
+                            "frame": 62,
+                            "value": 60.0
+                          },
+                          {
                             "frame": 66,
-                            "value": 90.0
+                            "value": 108.0
                           },
                           {
                             "frame": 70,
-                            "value": 107.0
+                            "value": 94.0
                           },
                           {
                             "frame": 74,
-                            "value": 97.0
+                            "value": 100.0
                           },
                           {
                             "frame": 78,
