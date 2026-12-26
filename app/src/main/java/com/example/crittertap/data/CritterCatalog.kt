@@ -150,6 +150,7 @@ object CritterCatalog {
     private val things: List<Critter> = listOf()
     private val actions: List<Critter> = listOf(
         critter("actions/cry", 0xFF4FC3F7),
+        critter("actions/smile", 0xFFAED581),
     )
 
     // Below the four lists: an object initialises top to bottom.
