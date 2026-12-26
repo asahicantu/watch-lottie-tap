@@ -2,6 +2,7 @@ package com.example.crittertap.ui
 
 import android.content.Intent
 import android.provider.Settings
+import android.view.ViewConfiguration
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Spring
@@ -16,19 +17,22 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
-import androidx.compose.runtime.mutableFloatStateOf
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
@@ -38,6 +42,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.rotary.onRotaryScrollEvent
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
@@ -64,19 +69,18 @@ import com.example.crittertap.data.Language
 import com.example.crittertap.data.UiStrings
 import com.example.crittertap.data.UiText
 import com.example.crittertap.settings.ShufflingMode
+import com.example.crittertap.ui.theme.CritterColors
 import com.example.crittertap.ui.theme.CritterTapTheme
 import kotlin.math.floor
 import kotlin.math.roundToInt
+import kotlin.math.sqrt
 
-private const val ROTARY_STEP_PIXELS = 90f
+private val NAME_BOTTOM = 12.dp
 
-/**
- * Width of the animation as a fraction of the screen. Sized so that, centred, it
- * still clears the name underneath on the smallest round Wear screen (396 px)
- * as well as the 454 px one.
- */
-private const val ANIMATION_FRACTION = 0.82f
-private val HINT_LINE_HEIGHT = 22.dp
+/** Where drawings may reach on their 300 unit canvas, measured from its centre. */
+private const val DRAWING_TOP = 138f
+private const val DRAWING_BOTTOM = 128f
+private const val DRAWING_EDGE = 175f
 
 /**
  * The main play screen of the toy.
@@ -141,7 +145,10 @@ fun PlayScreen(
     val context = LocalContext.current
     val haptics = remember(context) { CritterHaptics(context) }
     val focusRequester = remember { FocusRequester() }
-    var rotaryAccumulator by remember { mutableFloatStateOf(0f) }
+    // One click of a bezel scrolls by exactly this much; it differs with the screen's density.
+    val rotarySteps = remember(context) {
+        RotarySteps(ViewConfiguration.get(context).scaledVerticalScrollFactor)
+    }
 
     LaunchedEffect(Unit) {
         runCatching { focusRequester.requestFocus() }
@@ -155,7 +162,8 @@ fun PlayScreen(
         }
         intent?.let {
             it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-            context.startActivity(it)
+            // Not every watch has these settings screens.
+            runCatching { context.startActivity(it) }
         }
     }
 
@@ -174,10 +182,8 @@ fun PlayScreen(
             .fillMaxSize()
             .background(Color.Black)
             .onRotaryScrollEvent { event ->
-                rotaryAccumulator += event.verticalScrollPixels
-                val steps = (rotaryAccumulator / ROTARY_STEP_PIXELS).roundToInt()
+                val steps = rotarySteps.add(event.verticalScrollPixels)
                 if (steps != 0) {
-                    rotaryAccumulator -= steps * ROTARY_STEP_PIXELS
                     haptics.arrive()
                     onRotaryScroll(steps)
                 }
@@ -197,11 +203,6 @@ fun PlayScreen(
             critter = uiState.critter,
             text = uiState.text,
             reaction = uiState.interactions,
-            hint = when (uiState.interactions) {
-                0 -> strings.tapHint
-                1 -> strings.doubleTapHint
-                else -> null
-            },
         )
 
         // A watch with no text-to-speech engine or audio output would otherwise
@@ -212,11 +213,12 @@ fun PlayScreen(
             exit = fadeOut(tween(200)),
             modifier = Modifier
                 .align(Alignment.TopCenter)
-                .padding(top = 8.dp)
+                .heightIn(min = 60.dp)
                 .clickable(enabled = voiceStatus != CritterVoice.Status.Starting) {
                     openAudioSettings()
                 },
         ) {
+            // It lies over the animation, so it brings its own background.
             Text(
                 text = when (voiceStatus) {
                     CritterVoice.Status.NoEngine -> strings.noVoice
@@ -224,8 +226,13 @@ fun PlayScreen(
                     else -> ""
                 },
                 style = MaterialTheme.typography.labelSmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                color = CritterColors.UnselectedContent,
                 textAlign = TextAlign.Center,
+                modifier = Modifier
+                    .padding(top = 12.dp)
+                    .widthIn(max = 128.dp)
+                    .background(CritterColors.Container, RoundedCornerShape(12.dp))
+                    .padding(horizontal = 8.dp, vertical = 2.dp),
             )
         }
 
@@ -235,14 +242,12 @@ fun PlayScreen(
 /**
  * The stage where the critter animation and its label are displayed.
  *
- * The animation sits dead centre of the watch face; the name and the gesture
- * hint hang off the bottom.
+ * The animation is as large as the round screen and the name below it allow.
  */
 @Composable
 private fun CritterStage(
     critter: Critter,
     text: CritterText,
-    hint: String?,
     reaction: Int,
 ) {
     val composition by rememberLottieComposition(
@@ -281,16 +286,11 @@ private fun CritterStage(
 
     val contentDescription = "${text.label}: ${text.description}"
 
-    Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-        Box(
-            modifier = Modifier
-                .align(Alignment.TopCenter)
-                .fillMaxWidth()
-                .padding(start = 26.dp, end = 26.dp, top = 16.dp),
-            contentAlignment = Alignment.Center,
-        ) {
-            HintLine(hint)
-        }
+    BoxWithConstraints(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+        val radius = maxWidth.value / 2
+        val nameStyle = MaterialTheme.typography.titleMedium
+        val nameHeight = with(LocalDensity.current) { nameStyle.lineHeight.toDp() }
+        val (size, lift) = stageFit(radius, nameTop = radius - (NAME_BOTTOM + nameHeight).value)
 
         LottieAnimation(
             composition = composition,
@@ -299,8 +299,8 @@ private fun CritterStage(
                 if (frames != null && '/' in critter.id) wholeFrame(progress, frames) else progress
             },
             modifier = Modifier
-                .fillMaxWidth(ANIMATION_FRACTION)
-                .aspectRatio(1f)
+                .offset(y = -lift.dp)
+                .size(size.dp)
                 .scale(squash.value)
                 .semantics { this.contentDescription = contentDescription },
         )
@@ -308,25 +308,57 @@ private fun CritterStage(
             trigger = reaction,
             color = critter.accent,
             modifier = Modifier
-                .fillMaxWidth((ANIMATION_FRACTION * 1.3f).coerceAtMost(1f))
+                .fillMaxWidth()
                 .aspectRatio(1f),
         )
-        Box(
-            modifier = Modifier
-                .align(Alignment.BottomCenter)
-                .fillMaxWidth()
-                .padding(start = 26.dp, end = 26.dp, bottom = 12.dp),
-            contentAlignment = Alignment.Center,
-        ) {
-            Text(
-                text = text.label,
-                style = MaterialTheme.typography.titleMedium,
+        FittedText(
+            text = text.label,
+            style = nameStyle.copy(
                 fontWeight = FontWeight.SemiBold,
                 color = critter.accent.copy(alpha = labelAlpha),
                 textAlign = TextAlign.Center,
-                maxLines = 1,
-            )
-        }
+            ),
+            modifier = Modifier
+                .align(Alignment.BottomCenter)
+                .padding(bottom = NAME_BOTTOM)
+                // The letters stand about 4 dp above the bottom of their line.
+                .width(chord(radius, radius - NAME_BOTTOM.value - 4).dp),
+        )
+    }
+}
+
+/** How wide a round screen is at [distance] from its centre. */
+internal fun chord(radius: Float, distance: Float): Float =
+    2 * sqrt(radius * radius - distance * distance)
+
+/**
+ * The largest canvas size, and how far to lift it, so that a drawing neither leaves
+ * the round screen nor reaches [nameTop], the distance from the centre to the name.
+ */
+internal fun stageFit(radius: Float, nameTop: Float): Pair<Float, Float> {
+    val centred = radius / DRAWING_EDGE
+    if (DRAWING_BOTTOM * centred <= nameTop) return 300 * centred to 0f
+    // Lifted until its bottom meets the name, with its top corners on the screen's edge:
+    // (EDGE s)^2 + 2 TOP s lift + lift^2 = radius^2, where lift = BOTTOM s - nameTop.
+    val a = DRAWING_EDGE * DRAWING_EDGE + 2 * DRAWING_TOP * DRAWING_BOTTOM + DRAWING_BOTTOM * DRAWING_BOTTOM
+    val b = nameTop * (DRAWING_TOP + DRAWING_BOTTOM)
+    val c = nameTop * nameTop - radius * radius
+    val scale = (b + sqrt(b * b - a * c)) / a
+    return 300 * scale to DRAWING_BOTTOM * scale - nameTop
+}
+
+/**
+ * Turns bezel or crown scrolling into whole items. [pixelsPerStep] has to be what one
+ * click of a bezel sends: with less, the rest adds up and some clicks move two items.
+ */
+internal class RotarySteps(private val pixelsPerStep: Float) {
+    private var pixels = 0f
+
+    fun add(scrolled: Float): Int {
+        pixels += scrolled
+        val steps = (pixels / pixelsPerStep).roundToInt()
+        pixels -= steps * pixelsPerStep
+        return steps
     }
 }
 
@@ -338,27 +370,6 @@ private fun CritterStage(
 internal fun wholeFrame(progress: Float, durationFrames: Float): Float =
     // The 0.01 keeps rounding from landing just before the frame.
     ((floor(progress * durationFrames) + 0.01f) / durationFrames).coerceAtMost(1f)
-
-/** One reserved line that fades its text in and out without changing height. */
-@Composable
-private fun HintLine(hint: String?) {
-    var lastShown by remember { mutableStateOf("") }
-    if (hint != null) lastShown = hint
-    val alpha by animateFloatAsState(
-        targetValue = if (hint != null) 1f else 0f,
-        animationSpec = tween(if (hint != null) 500 else 250),
-        label = "hintAlpha",
-    )
-    Box(modifier = Modifier.height(HINT_LINE_HEIGHT), contentAlignment = Alignment.Center) {
-        Text(
-            text = lastShown,
-            style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.outline.copy(alpha = alpha),
-            textAlign = TextAlign.Center,
-            maxLines = 1,
-        )
-    }
-}
 
 @Preview(device = WearDevices.LARGE_ROUND, showSystemUi = true)
 @Composable

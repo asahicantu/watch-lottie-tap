@@ -9,7 +9,7 @@ import androidx.wear.compose.material3.MaterialTheme
  * Standard colors for the CritterTap UI.
  */
 object CritterColors {
-    /** Color for gesture hints and secondary labels. */
+    /** Color for secondary labels. */
     val Hint = Color(0xFF7C838C)
     
     /** Color for system status messages (e.g. "no voice engine"). */

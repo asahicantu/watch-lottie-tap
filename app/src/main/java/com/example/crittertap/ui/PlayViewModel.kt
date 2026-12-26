@@ -23,7 +23,7 @@ import kotlinx.coroutines.flow.update
  * @property critter The critter currently being shown.
  * @property text The localized description and noise for the critter.
  * @property interactions How many times the user has poked a critter in this session.
- * Used to trigger animations and track progress through hints.
+ * Used to trigger animations.
  * @property index The current critter's position in the deck.
  */
 data class PlayUiState(

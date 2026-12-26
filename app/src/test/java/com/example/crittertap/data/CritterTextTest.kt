@@ -77,9 +77,8 @@ class CritterTextTest {
         Language.entries.forEach { language ->
             val strings = UiText.of(language)
             listOf(
-                strings.appTitle, strings.settings, strings.volume,
-                strings.language, strings.muted, strings.tapHint,
-                strings.doubleTapHint, strings.noVoice, strings.voiceMissing,
+                strings.settings, strings.volume, strings.language, strings.muted,
+                strings.noVoice, strings.noAudio, strings.voiceMissing,
                 *Category.entries.map { strings.nameOf(it) }.toTypedArray(),
             ).forEach { assertTrue("blank string for ${language.tag}", it.isNotBlank()) }
         }

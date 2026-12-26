@@ -10,13 +10,10 @@ package com.example.crittertap.data
  * parallel catalog.
  */
 data class UiStrings(
-    val appTitle: String,
     val settings: String,
     val volume: String,
     val language: String,
     val muted: String,
-    val tapHint: String,
-    val doubleTapHint: String,
     val noVoice: String,
     val noAudio: String,
     val voiceMissing: String,
@@ -43,13 +40,10 @@ fun UiStrings.nameOf(category: Category): String = when (category) {
 object UiText {
 
     private val english = UiStrings(
-        appTitle = "Tap a Critter",
         settings = "Settings",
         volume = "Volume",
         language = "Language",
         muted = "Muted",
-        tapHint = "Tap to hear",
-        doubleTapHint = "Double tap for next",
         noVoice = "no voice engine",
         noAudio = "no speaker/headset",
         voiceMissing = "This watch has no English voice installed.",
@@ -67,13 +61,10 @@ object UiText {
     )
 
     private val spanish = UiStrings(
-        appTitle = "Toca un Animal",
         settings = "Ajustes",
         volume = "Volumen",
         language = "Idioma",
         muted = "Silenciado",
-        tapHint = "Toca para escuchar",
-        doubleTapHint = "Doble toque: siguiente",
         noVoice = "sin motor de voz",
         noAudio = "sin altavoz/auriculares",
         voiceMissing = "Este reloj no tiene voz en español instalada.",
