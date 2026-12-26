@@ -260,6 +260,7 @@ object CritterTexts {
         "actions/drink" to CritterText("Drink", "Drink. He lifts a cup and drinks.", "Gulp, gulp!"),
         "actions/laugh" to CritterText("Laugh", "Laugh. She holds her tummy and laughs out loud.", "Ha ha ha!"),
         "actions/talk" to CritterText("Talk", "Talk. He moves his mouth and hands as he talks.", "Blah, blah!"),
+        "actions/sing" to CritterText("Sing", "Sing. She sings into a microphone and music notes float up.", "La la la!"),
         "actions/cry" to CritterText("Cry", "Cry. She rubs her eyes and big tears fall.", "Waah! Waah!"),
         "actions/smile" to CritterText("Smile", "Smile. He shows his teeth in a great big smile.", ""),
     )
@@ -510,6 +511,7 @@ object CritterTexts {
         "actions/drink" to CritterText("Beber", "Beber. Levanta un vaso y toma su bebida.", "¡Glu, glu!"),
         "actions/laugh" to CritterText("Reír", "Reír. Se agarra la barriga y suelta una carcajada.", "¡Ja, ja, ja!"),
         "actions/talk" to CritterText("Hablar", "Hablar. Mueve la boca y las manos mientras conversa.", "¡Bla, bla!"),
+        "actions/sing" to CritterText("Cantar", "Cantar. Entona una canción en un micrófono y salen notas.", "¡La, la, la!"),
         "actions/cry" to CritterText("Llorar", "Llorar. Se frota los ojos y le caen lágrimas grandes.", "¡Buaaa! ¡Buaaa!"),
         "actions/smile" to CritterText("Sonreír", "Sonreír. Enseña los dientes con una sonrisa enorme.", ""),
     )
