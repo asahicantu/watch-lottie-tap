@@ -169,10 +169,15 @@ AniCraft:
 
 * **Edit a word:** open `tools/anicraft/shared/children.anicraft` and pick the
   scene named after its id.
-* **Change a child everywhere:** edit its symbols in the Library folders `Girl`,
-  `Boy` or `Shared` > `Face`.
+* **Change a child:** edit its symbols in the Library folders `Girl`, `Boy` or
+  `Shared` > `Face`. One symbol is often not enough: some scenes use their own
+  copies (the boy's smile parts, many with `close` in the name, and the girl's
+  sitting, crying and wailing ones) or their own brows, lids, mouths and
+  forearms, so change those too. Then export every word that shows that child
+  again.
 * **New scenes** are copied from the `rig/…` scenes, which hold the resting
-  poses.
+  poses. Duplicating drops the layer parents: set them again as in `rig/…`,
+  and keep new scenes last.
 * **Export a word:** export Lottie over that scene's frames only (`from` = the
   frames of all scenes before it, `to` = `from` + 89), with a transparent
   background, to the word's file above. The next build runs `fixLottieOrder` by

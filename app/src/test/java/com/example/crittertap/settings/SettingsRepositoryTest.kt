@@ -39,7 +39,7 @@ class SettingsRepositoryTest {
     // These categories hold fewer than the minimum, so only one number is possible
     // and reading it back cannot show which key was used: check the stored name too.
     @Test
-    fun `each new category is saved under its own name and read back`() {
+    fun `each new category is saved under its own key`() {
         val prefs = FakePreferences()
         (Category.entries - Category.Animals).forEach { category ->
             SettingsRepository(prefs).updateItemCount(category, 10)

@@ -24,7 +24,9 @@ class CritterCatalogTest {
 
     @Test
     fun `the catalog hands out a working deck`() {
-        val items = CritterCatalog.deck(Category.Animals, 30, Language.ENGLISH)
+        val items = CritterCatalog.deck(
+            Category.Animals, CritterCatalog.of(Category.Animals).size, Language.ENGLISH,
+        )
         val shuffler = CritterShuffler(items.size, Random(4))
         val round = items.indices.map { items[shuffler.next()] }
         assertEquals(items.toSet(), round.toSet())
