@@ -257,6 +257,7 @@ object CritterTexts {
         "actions/sleep" to CritterText("Sleep", "Sleep. She sleeps with her head on a pillow.", "Zzzz!"),
         "actions/wake_up" to CritterText("Wake Up", "Wake Up. He sits up in bed, opens his eyes and stretches.", ""),
         "actions/eat" to CritterText("Eat", "Eat. She eats her soup with a spoon.", "Yum, yum!"),
+        "actions/drink" to CritterText("Drink", "Drink. He lifts a cup and drinks.", "Gulp, gulp!"),
         "actions/cry" to CritterText("Cry", "Cry. She rubs her eyes and big tears fall.", "Waah! Waah!"),
         "actions/smile" to CritterText("Smile", "Smile. He shows his teeth in a great big smile.", ""),
     )
@@ -504,6 +505,7 @@ object CritterTexts {
         "actions/sleep" to CritterText("Dormir", "Dormir. Duerme con la cabeza en la almohada.", "¡Zzzz!"),
         "actions/wake_up" to CritterText("Despertar", "Despertar. Se sienta en la cama, abre los ojos y se estira.", ""),
         "actions/eat" to CritterText("Comer", "Comer. Se come la sopa con una cuchara.", "¡Ñam, ñam!"),
+        "actions/drink" to CritterText("Beber", "Beber. Levanta un vaso y toma su bebida.", "¡Glu, glu!"),
         "actions/cry" to CritterText("Llorar", "Llorar. Se frota los ojos y le caen lágrimas grandes.", "¡Buaaa! ¡Buaaa!"),
         "actions/smile" to CritterText("Sonreír", "Sonreír. Enseña los dientes con una sonrisa enorme.", ""),
     )
