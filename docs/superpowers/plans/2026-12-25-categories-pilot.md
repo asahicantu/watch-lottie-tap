@@ -782,7 +782,7 @@ critter("actions/smile", 0xFFAED581),
 - `motion.set_ease` changes only the segment that holds `frame` (or the playhead), not the whole track. Call it once per segment, with a frame inside it.
 - `Lower lids` and `Boy lower lids` at rest (y 25.62) follow the round bottom of the eye from outside and cover nothing. Lower than about y 26 they cut into the top of the cheeks.
 - Pupils high under a half lid look like an eye-roll. For a pleading look up, raise the lids as well, so the big glint stays visible.
-- **Trembling lip:** upper line almost still, lower lip in three positions (`Mouth sad`, `Mouth sad tremble 1` up and right, `Mouth sad tremble 2` down and left with a sliver of dark), each held 2 or 3 frames. In `sad` the order is regular (middle 3 frames, low 2, high 2, repeated), which looks a little mechanical: in a new scene use irregular holds and change the order. Meanwhile the body sinks 1 px, so nothing is frozen. Check it at 120 px: thin lines alone do not show there, the dark sliver does.
+- **Trembling lip:** upper line almost still, lower lip in three positions (`Mouth sad`, `Mouth sad tremble 1` up and right, `Mouth sad tremble 2` down and left with a sliver of dark), each held 1 or 2 frames. In `sad` (46-62) the holds are irregular since Task 12b: high 2, middle 2, high 2, middle 1, low 2, high 2, middle 2, high 1, middle 1, high 2. The dark sliver shows only once, at 53-54. A regular order looks mechanical. Meanwhile the body sinks 1 px, so nothing is frozen. Check it at 120 px: thin lines alone do not show there, the dark sliver does.
 - A red lower lip closed off by a line looks like painted lips. Keep the lip close to the skin colour.
 - Pupils move sideways at most about 4 px. At 6 the iris spills onto the skin.
 - Hands reach the mouth only with the elbows outwards. With the elbows inwards the arms cross into an X.
@@ -866,6 +866,16 @@ critter("actions/smile", 0xFFAED581),
 - **Hands that come from outside the picture:** swinging the forearm up from the side shows loose fingertips at the edge of the round watch. Instead the pointing forearm is drawn hand up, waits 60 units lower (below the canvas) and slides up by y while the upper arm turns. The elbow is never in view, so the gap does not show.
 - The layer order here is Upper lids, Mouth, Cheeks, Lower lids: the cheeks cover the lower edge of the lid skin, and the mouth lies over the cheeks.
 - `timeline.clear_keyframe` on the first frame of a span joins it to the span before it. That is the way to move a swap to another frame: `motion.split` at the new one, then clear the old one.
+
+*Added by Task 12b (the polish pass):*
+
+- **Sizes now:** `sad` 109,201, `angry` 235,755, `scared` 210,990, `surprised` 235,661, `cry` 254,615, `smile` 197,253 bytes. The sizes in the sections above are from before this pass.
+- **Taking fists away from the mouth:** lift the elbows outwards (upper arms 42 / -42) and fold the forearms a little further (-162 / 162) first. The fists then part instead of meeting. Hold the elbows out (39) until the fists are below the chest, then lower everything. Keep the frightened eyes until the fists are apart, and blink after that.
+- **Folding the arms:** bring one fist in higher than the other (forearms -110 and 138, upper arms 36 / -36). Two fists at one height look like pleading, two fists at the belt like a tummy ache.
+- **Pooled tears** need a strip of skin between the lash line and the water, and no white glint. Without them they look like half-open blue eyes.
+- **Falling drops** fade over their last 3 falling frames, and are gone before they reach a forearm.
+- **Head lower in `angry`:** the sleeves limit it. `Mouth clenched teeth` sits 2.25 higher on the face there, so Head can rest at y -76.5 (lowest -76) with the mouth clear of the sleeves.
+- `file.save_as` to another path makes that file the open document. To go back, `file.save_as` to `children.anicraft` again.
 
 **Size ladder.** Use it only when a file is over 300,000 bytes. One rung at a time, exporting and measuring after each, and look again (P4) after each.
 1. Remove the parent from any layer that does not need to move in this scene, and remove keys that change nothing.
