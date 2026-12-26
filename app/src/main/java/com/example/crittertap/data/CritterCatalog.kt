@@ -180,6 +180,7 @@ object CritterCatalog {
         critter("feelings/embarrassed", 0xFFFF8A9A),
         critter("feelings/jealous", 0xFF9CCC65),
         critter("feelings/bored", 0xFFB0BEC5),
+        critter("feelings/tired", 0xFF9FA8DA),
     )
     private val things: List<Critter> = listOf(
         critter("things/ball", 0xFFFF5252),
