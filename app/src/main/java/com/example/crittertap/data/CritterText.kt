@@ -138,6 +138,7 @@ object CritterTexts {
         "okapi" to CritterText("Okapi", "An okapi. It has stripes on its legs like a zebra.", "Grumph!"),
         "feelings/happy" to CritterText("Happy", "Happy. She is so happy that she jumps for joy.", "Yay!"),
         "feelings/sad" to CritterText("Sad", "Sad. He looks down and his lip trembles.", ""),
+        "feelings/angry" to CritterText("Angry", "Angry. She crosses her arms and stamps her foot.", "Grrr!"),
     )
 
     private val spanish = mapOf(
@@ -264,6 +265,7 @@ object CritterTexts {
         "okapi" to CritterText("Okapi", "Un okapi. Tiene rayas en las patas como una cebra.", "¡Grumf!"),
         "feelings/happy" to CritterText("Feliz", "Feliz. Está tan feliz que salta de alegría.", "¡Yupi!"),
         "feelings/sad" to CritterText("Triste", "Triste. Mira hacia abajo y le tiembla el labio.", ""),
+        "feelings/angry" to CritterText("Enfadada", "Enfadada. Cruza los brazos y da pisotones.", "¡Grrr!"),
     )
 
     private fun table(language: Language) = when (language) {

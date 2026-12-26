@@ -756,7 +756,7 @@ critter("actions/smile", 0xFFAED581),
 - **Chosen rig:** parented layers. The bones trial failed both the size and the face. It was not measured again with the simplified drawing, because the face alone rules it out.
 - **Rungs of the size ladder used:** 1 (keys that change nothing, and all scaling and turning of torso, head and hair, removed; no parent had to go): 228,729 bytes. Then 5, taken before 2 to 4 because it costs the owner no movable part (shapes of one style joined into one path, two finger outlines simplified): 154,657 bytes. Then part of 3 (resting and raised lower lids are two swapped symbols, not one stretched symbol) and fewer upper-arm keys: 145,879 bytes. Rungs 2 and 4 were not needed.
 - **Anything a later scene must know:**
-  - "/" works in scene names. Export ranges since Task 6: `rig/girl` 0-89, `rig/boy` 90-179, `feelings/happy` 180-269, `feelings/sad` 270-359. New scenes go last.
+  - "/" works in scene names. Export ranges since Task 6: `rig/girl` 0-89, `rig/boy` 90-179, `feelings/happy` 180-269, `feelings/sad` 270-359, `feelings/angry` 360-449. New scenes go last.
   - **`scene.duplicate` drops every layer parent,** and the parts fly to a corner. Right after duplicating, set them again with `layer.set_parent` and `"keep": false`: Head and both upper arms to Torso; each forearm to its upper arm; brows, lids, pupils, mouth, Hair back (and Blush) to Head. Frame 0 must then look like `rig/girl`.
   - **What makes the file big.** Every shape becomes its own exported layer, about 0.6-1 KB when still. Moving a part by x and y only is cheap (about 1 KB a shape). Turning a parent writes the position of every shape under it frame by frame (3-6 KB a shape). Turning is allowed, but the full set in `happy` (Head and Torso turning for most of the scene) cost about 94,000 bytes and leaves about 10,000 spare. A scene that also needs tears or sweat should turn less: keep Head and Torso still for part of the scene, or turn one of them only. Turning Torso also writes out everything on Head. Scaling anything with an outline is the worst (10-37 KB a shape): never scale Torso, Head, Hair back, legs, brows or lids.
   - Give a child and its parent keys on the same frames with the same ease, or keep one of them still. Otherwise the motion is written frame by frame.
@@ -782,12 +782,25 @@ critter("actions/smile", 0xFFAED581),
 - `motion.set_ease` changes only the segment that holds `frame` (or the playhead), not the whole track. Call it once per segment, with a frame inside it.
 - `Lower lids` and `Boy lower lids` at rest (y 25.62) follow the round bottom of the eye from outside and cover nothing. Lower than about y 26 they cut into the top of the cheeks.
 - Pupils high under a half lid look like an eye-roll. For a pleading look up, raise the lids as well, so the big glint stays visible.
-- **Trembling lip:** upper line almost still, lower lip in three positions (`Mouth sad`, `Mouth sad tremble 1` up and right, `Mouth sad tremble 2` down and left with a sliver of dark), each held 2 or 3 frames in an uneven order. Meanwhile the body sinks 1 px, so nothing is frozen. Check it at 120 px: thin lines alone do not show there, the dark sliver does.
+- **Trembling lip:** upper line almost still, lower lip in three positions (`Mouth sad`, `Mouth sad tremble 1` up and right, `Mouth sad tremble 2` down and left with a sliver of dark), each held 2 or 3 frames. In `sad` the order is regular (middle 3 frames, low 2, high 2, repeated), which looks a little mechanical: in a new scene use irregular holds and change the order. Meanwhile the body sinks 1 px, so nothing is frozen. Check it at 120 px: thin lines alone do not show there, the dark sliver does.
 - A red lower lip closed off by a line looks like painted lips. Keep the lip close to the skin colour.
 - Pupils move sideways at most about 4 px. At 6 the iris spills onto the skin.
 - "Scared" needs a new symbol with small pupils.
 - Hands reach the mouth only with the elbows outwards. With the elbows inwards the arms cross into an X.
 - `motion.split` copies the value at the cut into both parts. Before swapping the symbol of the middle part, set its own y.
+
+*Added by Task 7 ("angry", the girl):*
+
+- **Size:** `feelings/angry` is **231,562 bytes** (95 exported layers). Torso and Head turn at 17-25 and 70-79 and hold in between. Every swapped symbol adds exported layers, but a still one is cheap: all the puffs together cost about 18,000 bytes.
+- **New symbols.** `Girl`: `Girl arms crossed`, `Girl forearm left fist`, `Girl forearm right fist`. `Shared` > `Face`: `Brow left angry`, `Brow right angry`, `Upper lids angry`, `Mouth tight`, `Mouth clenched teeth`, `Blush red`. `Shared`: `Puff small`, `Puff big`, `Puff fading`. Brows and lids carry her hair and skin colour, and so do the fists: for the boy, duplicate them into `Boy` and recolour. Mouths, `Blush red` and puffs fit both children.
+- **Crossed arms** are one drawing (both arms, sleeves and hands) on the layer `Arms crossed`, which follows Torso. While it shows, the four arm layers have empty keyframes, and the other way round.
+- **Swapping it without a pop:** let the body sink first, then show the loose arms already apart (fists about 15 px from the middle) and moving outwards. Fists that meet in the middle, even for one frame, look like pleading.
+- **Angry face:** inner brow ends lowest and just above the lid, the lid line nearly straight and sloping to the nose, the big glint left visible. A tight mouth must be almost flat: with a little more curve it looks sad.
+- **Fists:** her resting hands are loose, not fists. `Girl forearm ... fist` has the same joint as the resting forearm. Straight, stiff arms are the forearm turned 18 degrees outwards with the upper arm at rest.
+- **A step with weight:** 3 frames up, 1 frame held, 1 frame down. The body is lowest one frame after the foot lands, the bunches go up as the body falls and lowest a frame later, the arms swing out and back.
+- **Looking sideways:** pupils 3.7 px, mouth 3 px and brows 2 px the same way, and a head tilt. Move the pupils back while the lids are closed or after they open: beside a closed lid the iris sticks out.
+- On a layer with a parent, `element.set_transform` takes stage coordinates, but `motion.set_key` takes the parent's.
+- `timeline.insert_blank_keyframe` plus `library.place` puts a new drawing on a layer frame by frame. One layer can hold several puffs, or different things at different times.
 
 **Size ladder.** Use it only when a file is over 300,000 bytes. One rung at a time, exporting and measuring after each, and look again (P4) after each.
 1. Remove the parent from any layer that does not need to move in this scene, and remove keys that change nothing.
