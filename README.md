@@ -9,9 +9,9 @@ animal, then the noise the animal makes. **Thirty** critters, in **English** or
 
 | Screen | What it does |
 | --- | --- |
-| **Menu** | Play, or Settings. Swipe right anywhere to come back here. |
+| **Menu** | One button per category, and Settings. Swipe right anywhere to come back here. |
 | **Play** | The toy itself. |
-| **Settings** | Volume (0–100% in 10% steps) and language. Both persist. |
+| **Settings** | Volume (0–100% in 10% steps), how many items each category plays, their order, how much the voice says, and language. All persist. |
 
 ## Gestures on the play screen
 
@@ -151,8 +151,8 @@ on its charger and on the same Wi-Fi as the PC.
    ```
 
 `CritterTextTest` fails if any language is missing an entry, if a Spanish
-description is a copy of the English one, or if two critters share a label — so
-a half-finished addition will not slip through.
+description is a copy of the English one, or if two critters in the same
+category share a label — so a half-finished addition will not slip through.
 
 ## Categories and the children
 
@@ -172,9 +172,9 @@ AniCraft:
 * **Change a child:** edit its symbols in the Library folders `Girl`, `Boy` or
   `Shared` > `Face`. One symbol is often not enough: some scenes use their own
   copies (the boy's smile parts, many with `close` in the name, and the girl's
-  sitting, crying and wailing ones) or their own brows, lids, mouths and
-  forearms, so change those too. Then export every word that shows that child
-  again.
+  sitting, crying and wailing ones) or their own brows, lids, mouths, arms,
+  forearms and legs, so change those too. Then export every word that shows
+  that child again.
 * **New scenes** are copied from the `rig/…` scenes, which hold the resting
   poses. Duplicating drops the layer parents: set them again as in `rig/…`,
   and keep new scenes last.
@@ -205,7 +205,8 @@ silently reading Spanish with an English voice.
 
 ## Where the animations come from
 
-They are **generated**, not downloaded, so there are no third-party licence
+The children are drawn in AniCraft (see *Categories and the children*). The
+animals are **generated**, not downloaded, so there are no third-party licence
 strings attached to them:
 
 ```bash
@@ -238,7 +239,7 @@ It watches `tools/critters/*.py`, rebuilds in ~30 ms on save, switches the page
 to whichever animal you are editing, and shows the traceback in the page
 instead of dying if the file does not compile.
 
-Each animation is 300×300, 30 fps, 3 s, one shape layer, no image assets, no
+Each animal is 300×300, 30 fps, 3 s, one shape layer, no image assets, no
 expressions, no fonts — the subset that renders fastest on a watch. All thirty
 together come to about 500 kB.
 
@@ -292,17 +293,18 @@ app/src/main/
   java/com/example/crittertap/
     MainActivity.kt                  keeps the screen awake, sets the content
     ui/CritterApp.kt                 the three destinations and swipe-back
-    ui/MenuScreen.kt                 play / settings
+    ui/MenuScreen.kt                 one button per category / settings
     ui/PlayScreen.kt                 tap, double tap, rotary, and the animation
-    ui/SettingsScreen.kt             volume and language
+    ui/SettingsScreen.kt             volume, item counts, order, voice detail, language
     ui/theme/Theme.kt                black-background Wear Material 3 theme
+    data/Category.kt                 the four categories, in menu order
     data/Critter.kt                  id, asset, accent colour, optional recording
     data/CritterCatalog.kt           the list of thirty
     data/CritterShuffler.kt          the shuffled deck that deals them
     data/CritterText.kt              label / description / noise, per language
     data/Language.kt                 English, Spanish
     data/UiText.kt                   on-screen wording, per language
-    settings/SettingsRepository.kt   volume + language, in shared preferences
+    settings/SettingsRepository.kt   all of the settings, in shared preferences
     audio/CritterVoice.kt            what to say and in what order (no android.*)
     audio/SpeechEngine.kt            the engine + player interfaces it talks to
     audio/AndroidSpeechEngine.kt     TextToSpeech and MediaPlayer behind them
