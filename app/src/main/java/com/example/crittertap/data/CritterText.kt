@@ -215,6 +215,7 @@ object CritterTexts {
         "things/television" to CritterText("Television", "A television. It shows moving pictures.", ""),
         "things/towel" to CritterText("Towel", "A towel. It dries you after a bath.", ""),
         "actions/run" to CritterText("Run", "Run. She runs fast, swinging her arms.", ""),
+        "actions/walk" to CritterText("Walk", "Walk. He takes one step and then another.", ""),
         "actions/cry" to CritterText("Cry", "Cry. She rubs her eyes and big tears fall.", "Waah! Waah!"),
         "actions/smile" to CritterText("Smile", "Smile. He shows his teeth in a great big smile.", ""),
     )
@@ -420,6 +421,7 @@ object CritterTexts {
         "things/television" to CritterText("Televisión", "Una televisión. Muestra imágenes que se mueven.", ""),
         "things/towel" to CritterText("Toalla", "Una toalla. Sirve para secarse después del baño.", ""),
         "actions/run" to CritterText("Correr", "Correr. Va muy rápido moviendo los brazos.", ""),
+        "actions/walk" to CritterText("Caminar", "Caminar. Da un paso y luego otro.", ""),
         "actions/cry" to CritterText("Llorar", "Llorar. Se frota los ojos y le caen lágrimas grandes.", "¡Buaaa! ¡Buaaa!"),
         "actions/smile" to CritterText("Sonreír", "Sonreír. Enseña los dientes con una sonrisa enorme.", ""),
     )
