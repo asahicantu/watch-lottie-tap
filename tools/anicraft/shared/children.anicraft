@@ -59086,7 +59086,7 @@
                           0.0,
                           1.0,
                           222.0,
-                          198.0
+                          196.5
                         ]
                       },
                       "color": {
@@ -59166,47 +59166,47 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 198.0
+                            "value": 196.5
                           },
                           {
                             "frame": 3,
-                            "value": 197.5
-                          },
-                          {
-                            "frame": 7,
                             "value": 196.0
                           },
                           {
+                            "frame": 7,
+                            "value": 194.5
+                          },
+                          {
                             "frame": 11,
-                            "value": 215.0
+                            "value": 213.5
                           },
                           {
                             "frame": 15,
-                            "value": 262.0
+                            "value": 260.5
                           },
                           {
                             "frame": 18,
-                            "value": 253.0
+                            "value": 251.5
                           },
                           {
                             "frame": 21,
-                            "value": 262.0
+                            "value": 260.5
                           },
                           {
                             "frame": 77,
-                            "value": 262.0
+                            "value": 260.5
                           },
                           {
                             "frame": 82,
-                            "value": 218.0
+                            "value": 216.5
                           },
                           {
                             "frame": 85,
-                            "value": 192.0
+                            "value": 190.5
                           },
                           {
                             "frame": 87,
-                            "value": 198.0
+                            "value": 196.5
                           }
                         ]
                       },
@@ -59343,6 +59343,15 @@
                             "value": 222.0
                           }
                         ]
+                      },
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 228.5
+                          }
+                        ]
                       }
                     ]
                   },
@@ -59401,6 +59410,20 @@
                     }
                   ],
                   "tween": null,
+                  "motion": {
+                    "target": 2725,
+                    "tracks": [
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 260.5
+                          }
+                        ]
+                      }
+                    ]
+                  },
                   "label": ""
                 }
               ]
