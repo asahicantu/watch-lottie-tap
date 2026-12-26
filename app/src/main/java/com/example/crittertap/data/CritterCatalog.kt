@@ -190,6 +190,11 @@ object CritterCatalog {
         critter("feelings/curious", 0xFF4DD0E1),
         critter("feelings/disgusted", 0xFFAED581),
         critter("feelings/frustrated", 0xFFFF8A65),
+        critter("feelings/grumpy", 0xFFE0A070),
+        critter("feelings/disappointed", 0xFFA1B5C8),
+        critter("feelings/guilty", 0xFFC5B4E3),
+        critter("feelings/grateful", 0xFFFFB6A3),
+        critter("feelings/hopeful", 0xFFFFF176),
     )
     private val things: List<Critter> = listOf(
         critter("things/ball", 0xFFFF5252),
@@ -247,11 +252,6 @@ object CritterCatalog {
         critter("actions/lie_down", 0xFF9FA8DA),
         critter("actions/sleep", 0xFF7986CB),
         critter("actions/wake_up", 0xFFFFCA28),
-        critter("feelings/grumpy", 0xFFE0A070),
-        critter("feelings/disappointed", 0xFFA1B5C8),
-        critter("feelings/guilty", 0xFFC5B4E3),
-        critter("feelings/grateful", 0xFFFFB6A3),
-        critter("feelings/hopeful", 0xFFFFF176),
         critter("actions/cry", 0xFF4FC3F7),
         critter("actions/smile", 0xFFAED581),
     )
