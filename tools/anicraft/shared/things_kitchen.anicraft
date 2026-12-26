@@ -737,15 +737,15 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 226.0
+                            "value": 232.0
                           },
                           {
                             "frame": 26,
-                            "value": 226.0
+                            "value": 232.0
                           },
                           {
                             "frame": 36,
-                            "value": 246.0,
+                            "value": 250.0,
                             "ease": {
                               "CubicBezier": [
                                 0.5,
@@ -757,7 +757,25 @@
                           },
                           {
                             "frame": 46,
-                            "value": 258.0
+                            "value": 253.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 150.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 150.0
                           }
                         ]
                       },
