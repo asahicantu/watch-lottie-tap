@@ -457,7 +457,7 @@
                           0.0,
                           1.0,
                           96.0,
-                          72.0
+                          62.0
                         ]
                       },
                       "color": {
@@ -543,7 +543,7 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 136.0,
+                            "value": 124.0,
                             "ease": {
                               "CubicBezier": [
                                 0.37,
@@ -555,7 +555,7 @@
                           },
                           {
                             "frame": 14,
-                            "value": 132.0,
+                            "value": 120.0,
                             "ease": {
                               "CubicBezier": [
                                 0.37,
@@ -567,11 +567,11 @@
                           },
                           {
                             "frame": 28,
-                            "value": 138.0
+                            "value": 126.0
                           },
                           {
                             "frame": 38,
-                            "value": 138.0,
+                            "value": 126.0,
                             "ease": {
                               "CubicBezier": [
                                 0.37,
@@ -583,7 +583,7 @@
                           },
                           {
                             "frame": 54,
-                            "value": 128.0,
+                            "value": 119.0,
                             "ease": {
                               "CubicBezier": [
                                 0.37,
@@ -595,7 +595,7 @@
                           },
                           {
                             "frame": 72,
-                            "value": 140.0,
+                            "value": 128.0,
                             "ease": {
                               "CubicBezier": [
                                 0.37,
@@ -607,7 +607,7 @@
                           },
                           {
                             "frame": 88,
-                            "value": 136.0
+                            "value": 124.0
                           }
                         ]
                       },
@@ -701,16 +701,16 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
+                          1.5,
                           0.0,
                           0.0,
-                          1.0,
+                          1.5,
                           76.0,
-                          241.0
+                          232.0
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 0.0,
                         "tint": {
                           "r": 1.0,
                           "g": 1.0,
@@ -733,6 +733,15 @@
                     "target": 48,
                     "tracks": [
                       {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 74.0
+                          }
+                        ]
+                      },
+                      {
                         "property": "y",
                         "keys": [
                           {
@@ -740,12 +749,12 @@
                             "value": 232.0
                           },
                           {
-                            "frame": 26,
+                            "frame": 27,
                             "value": 232.0
                           },
                           {
-                            "frame": 36,
-                            "value": 250.0,
+                            "frame": 33,
+                            "value": 238.0,
                             "ease": {
                               "CubicBezier": [
                                 0.5,
@@ -756,8 +765,8 @@
                             }
                           },
                           {
-                            "frame": 46,
-                            "value": 253.0
+                            "frame": 44,
+                            "value": 262.0
                           }
                         ]
                       },
@@ -766,7 +775,23 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 150.0
+                            "value": 25.0
+                          },
+                          {
+                            "frame": 27,
+                            "value": 40.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 135.0
+                          },
+                          {
+                            "frame": 42,
+                            "value": 135.0
+                          },
+                          {
+                            "frame": 47,
+                            "value": 30.0
                           }
                         ]
                       },
@@ -775,7 +800,23 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 150.0
+                            "value": 25.0
+                          },
+                          {
+                            "frame": 27,
+                            "value": 40.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 135.0
+                          },
+                          {
+                            "frame": 42,
+                            "value": 135.0
+                          },
+                          {
+                            "frame": 47,
+                            "value": 30.0
                           }
                         ]
                       },
@@ -787,19 +828,19 @@
                             "value": 0.0
                           },
                           {
-                            "frame": 25,
+                            "frame": 26,
                             "value": 0.0
                           },
                           {
-                            "frame": 26,
-                            "value": 100.0
-                          },
-                          {
-                            "frame": 42,
+                            "frame": 27,
                             "value": 100.0
                           },
                           {
                             "frame": 47,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 48,
                             "value": 0.0
                           }
                         ]

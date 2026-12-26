@@ -393,35 +393,35 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 50.0
+                            "value": 28.0
                           },
                           {
                             "frame": 6,
-                            "value": 50.0
+                            "value": 28.0
                           },
                           {
                             "frame": 26,
-                            "value": 24.0
+                            "value": 18.0
                           },
                           {
                             "frame": 39,
-                            "value": 24.0
+                            "value": 18.0
                           },
                           {
                             "frame": 40,
-                            "value": 50.0
+                            "value": 28.0
                           },
                           {
                             "frame": 62,
-                            "value": 24.0
+                            "value": 18.0
                           },
                           {
                             "frame": 79,
-                            "value": 24.0
+                            "value": 18.0
                           },
                           {
                             "frame": 80,
-                            "value": 50.0
+                            "value": 28.0
                           }
                         ]
                       },
@@ -483,6 +483,10 @@
                           },
                           {
                             "frame": 40,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 45,
                             "value": 100.0
                           },
                           {
@@ -499,6 +503,10 @@
                           },
                           {
                             "frame": 80,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 86,
                             "value": 100.0
                           }
                         ]
@@ -524,6 +532,10 @@
                           },
                           {
                             "frame": 40,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 45,
                             "value": 100.0
                           },
                           {
@@ -540,6 +552,10 @@
                           },
                           {
                             "frame": 80,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 86,
                             "value": 100.0
                           }
                         ]
@@ -556,11 +572,11 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 25,
+                            "frame": 22,
                             "value": 100.0
                           },
                           {
-                            "frame": 26,
+                            "frame": 23,
                             "value": 0.0
                           },
                           {
@@ -576,11 +592,11 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 61,
+                            "frame": 58,
                             "value": 100.0
                           },
                           {
-                            "frame": 62,
+                            "frame": 59,
                             "value": 0.0
                           },
                           {
