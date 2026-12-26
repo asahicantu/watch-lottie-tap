@@ -154,6 +154,35 @@ on its charger and on the same Wi-Fi as the PC.
 description is a copy of the English one, or if two critters share a label — so
 a half-finished addition will not slip through.
 
+## Categories and the children
+
+The menu offers each category that has items: Animals, Feelings, Things and
+Actions. Things appears once it has some. Each category has its own number of
+items in Settings. Things runs A to Z by name in the chosen language.
+
+An id outside Animals carries its category (`feelings/happy`), and its file is
+`app/src/main/assets/animations/<id>.json`. An empty noise means nothing is said
+after the words.
+
+The feelings and actions are two children, a girl and a boy, drawn in
+AniCraft:
+
+* **Edit a word:** open `tools/anicraft/shared/children.anicraft` and pick the
+  scene named after its id.
+* **Change a child everywhere:** edit its symbols in the Library folders `Girl`,
+  `Boy` or `Shared` > `Face`.
+* **New scenes** are copied from the `rig/…` scenes, which hold the resting
+  poses.
+* **Export a word:** export Lottie over that scene's frames only (`from` = the
+  frames of all scenes before it, `to` = `from` + 89), with a transparent
+  background, to the word's file above. The next build runs `fixLottieOrder` by
+  itself, which the watch needs to draw the file.
+* **Never edit the JSON by hand:** the next export would lose the change.
+
+Limits: 300 x 300, 30 fps, 90 frames, at most 300 kB, and no motion inside a
+moving symbol. The rig is parented layers (not bones). The children stand at
+normal size; a constant scale on `Torso` enlarges them (cry 1.2, smile 1.9).
+
 ## Adding a language
 
 1. Add a case to `Language` with its BCP-47 tag.
