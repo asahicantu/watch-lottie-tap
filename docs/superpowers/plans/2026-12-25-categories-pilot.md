@@ -828,14 +828,15 @@ critter("actions/smile", 0xFFAED581),
 
 *Added by Task 10 ("shy", the boy):*
 
-- **Size:** `feelings/shy` is **157,000 bytes** (48 exported layers) with Torso, Head and both legs turning. One extra layer, `Blush`. `Arms clasped` replaces the four arm layers, which are deleted in this scene.
+- **Size:** `feelings/shy` is **162,596 bytes** (45 exported layers) with Torso, Head and both legs turning. One extra layer, `Blush`. `Arms clasped` replaces the four arm layers, which are deleted in this scene.
 - **Ease with a bezier, not a named sine.** The exporter writes "Sine" (and Elastic) eases frame by frame. The same curve given as `{"bezier": [0.37, 0, 0.63, 1]}` to `motion.set_ease` took this scene from 213,979 to about 154,000 bytes with nearly the same motion.
 - **New symbols.** `Boy`: `Boy arms clasped`, `Boy leg right toe in`, `Boy blush` (exactly the outline of `Boy cheeks`), `Boy brow left shy`, `Boy brow right shy`, `Boy upper lids shy`, `Boy lower lids half`. `Shared` > `Face`: `Pupils brown medium`, `Mouth shy`, `Mouth shy pressed`, `Mouth shy smile`.
 - `library.duplicate` keeps the folder of the original: move a boy's copy of a girl's part to `Boy` afterwards.
 - **Shoulders up:** move `Arms clasped` up 5 px on Torso and Head down 3.5 px. The sleeves then cover the chin a little.
 - **Swaying with planted feet:** move each leg by x and turn it so that the shoe stays (0.8 degrees for each px). Torso goes about 1 px further than the legs, with a held lean of 3 degrees each way. Give the legs y keys of 0.5 to 1 px on the same frames, or the export splits x and y; if one shape still splits, make those y steps a little larger.
-- **A look away and a peek:** `Pupils brown medium` leaves room for white on one side. Away is x 3.2, y 10 with the lids at y -6.5; looking at us is x -1.6, y 5.5 with the lids at y -11.5. At x -3 he looks past us to the other side.
-- Half lids, a side look and a crooked smile together soon look sly. Raised inner brow ends and both corners of the mouth turned up make it shy again. Raised lower lids only help while he looks at us.
+- **A look away and a peek:** `Pupils brown medium` leaves room for white on one side. Away is x 3.2, y 10 with the lids at y -7.5; looking at us is x -1.6, y 5.5 with the lids at y -11.5. At x -3 he looks past us to the other side.
+- Half lids, a side look and a crooked smile together soon look sly. A smile that rises on one side, or ends in a tick, is a smirk. Draw it small and nearly symmetrical and let the head tilt make it crooked; raise the inner brow ends. Raised lower lids only help while he looks at us.
+- Put raised lower lids in and out behind a 2-frame blink, on the layer for the frames between the blinks only: their crease ends show beside a closed lid, and lower than about y 20 they cut into the blush.
 
 **Size ladder.** Use it only when a file is over 300,000 bytes. One rung at a time, exporting and measuring after each, and look again (P4) after each.
 1. Remove the parent from any layer that does not need to move in this scene, and remove keys that change nothing.
