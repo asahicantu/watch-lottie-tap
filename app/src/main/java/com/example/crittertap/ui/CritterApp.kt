@@ -65,7 +65,12 @@ fun CritterApp() {
             MenuScreen(
                 strings = UiText.of(settings.language),
                 categories = CritterCatalog.available,
-                onPlay = { navController.navigate(Routes.play(it)) },
+                onPlay = {
+                    // Two fingers can press two buttons before the menu is gone.
+                    if (navController.currentDestination?.route == Routes.MENU) {
+                        navController.navigate(Routes.play(it))
+                    }
+                },
                 onSettings = { navController.navigate(Routes.SETTINGS) },
             )
         }
