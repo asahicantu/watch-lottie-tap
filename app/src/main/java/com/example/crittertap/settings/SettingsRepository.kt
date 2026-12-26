@@ -58,9 +58,12 @@ class SettingsRepository(private val prefs: SharedPreferences) {
     }
 
     fun updateItemCount(category: Category, value: Int) {
-        val clamped = clampCount(value, CritterCatalog.of(category).size)
+        val available = CritterCatalog.of(category).size
+        val clamped = clampCount(value, available)
         itemCounts = itemCounts + (category to clamped)
-        prefs.edit().putInt(keyFor(category), clamped).apply()
+        // Everything is saved as no number, so items added later play too.
+        if (clamped == available) prefs.edit().remove(keyFor(category)).apply()
+        else prefs.edit().putInt(keyFor(category), clamped).apply()
     }
 
     fun updateShufflingMode(value: ShufflingMode) {
@@ -77,7 +80,10 @@ class SettingsRepository(private val prefs: SharedPreferences) {
 
     private fun readItemCount(category: Category): Int {
         val available = CritterCatalog.of(category).size
-        return clampCount(prefs.getInt(keyFor(category), available), available)
+        val count = clampCount(prefs.getInt(keyFor(category), available), available)
+        // Older versions saved everything as a number.
+        if (count == available) prefs.edit().remove(keyFor(category)).apply()
+        return count
     }
 
     // Animals keeps the key from before categories, so the saved number carries over.

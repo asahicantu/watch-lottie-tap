@@ -30,24 +30,38 @@ class SettingsRepositoryTest {
         val settings = SettingsRepository(prefs)
         settings.updateItemCount(Category.Feelings, 10)
         assertEquals(40, prefs.values["catalog_size"])
-        assertTrue("catalog_size_feelings" in prefs.values)
         settings.updateItemCount(Category.Animals, 30)
         assertEquals(30, prefs.values["catalog_size"])
         assertEquals(30, settings.itemCounts[Category.Animals])
     }
 
-    // These categories hold fewer than the minimum, so only one number is possible
-    // and reading it back cannot show which key was used: check the stored name too.
+    // These categories hold fewer than the minimum, so they always play everything
+    // and a number is never kept: which key is removed shows which key is used.
     @Test
-    fun `each new category is saved under its own key`() {
-        val prefs = FakePreferences()
+    fun `each new category has its own key`() {
+        val prefs = FakePreferences(mapOf("catalog_size" to 40))
+        val settings = SettingsRepository(prefs)
         (Category.entries - Category.Animals).forEach { category ->
-            SettingsRepository(prefs).updateItemCount(category, 10)
-            val size = CritterCatalog.of(category).size
-            assertEquals(size, prefs.values["catalog_size_${category.name.lowercase()}"])
-            assertEquals("$category", size, SettingsRepository(prefs).itemCounts[category])
+            prefs.values["catalog_size_${category.name.lowercase()}"] = 1
+            settings.updateItemCount(category, 10)
+            assertEquals("$category", mapOf<String, Any>("catalog_size" to 40), prefs.values)
         }
-        assertTrue("catalog_size" !in prefs.values)
+    }
+
+    @Test
+    fun `choosing everything saves no number, so items added later play too`() {
+        val prefs = FakePreferences(mapOf("catalog_size" to 40))
+        val settings = SettingsRepository(prefs)
+        settings.updateItemCount(Category.Animals, 120)
+        assertEquals(120, settings.itemCounts[Category.Animals])
+        assertTrue(prefs.values.isEmpty())
+    }
+
+    @Test
+    fun `everything saved as a number by an older version is forgotten too`() {
+        val prefs = FakePreferences(mapOf("catalog_size" to 120))
+        assertEquals(120, SettingsRepository(prefs).itemCounts[Category.Animals])
+        assertTrue(prefs.values.isEmpty())
     }
 
     @Test

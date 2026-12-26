@@ -20,6 +20,7 @@ class FakePreferences(initial: Map<String, Any> = emptyMap()) :
     override fun putInt(key: String, value: Int) = apply { values[key] = value }
     override fun putFloat(key: String, value: Float) = apply { values[key] = value }
     override fun putBoolean(key: String, value: Boolean) = apply { values[key] = value }
+    override fun remove(key: String) = apply { values.remove(key) }
     override fun apply() = Unit
 
     override fun getAll(): MutableMap<String, *> = unused()
@@ -34,7 +35,6 @@ class FakePreferences(initial: Map<String, Any> = emptyMap()) :
     ): Unit = unused()
     override fun putStringSet(key: String, values: MutableSet<String>?): SharedPreferences.Editor = unused()
     override fun putLong(key: String, value: Long): SharedPreferences.Editor = unused()
-    override fun remove(key: String): SharedPreferences.Editor = unused()
     override fun clear(): SharedPreferences.Editor = unused()
     override fun commit(): Boolean = unused()
 
