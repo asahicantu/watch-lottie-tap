@@ -162,7 +162,7 @@ object CritterCatalog {
         critter("gecko", 0xFFFFB833),
         critter("cricket", 0xFFA5C46B),
         critter("praying_mantis", 0xFF7ED957),
-        critter("eel", 0xFFA3B86C),
+        critter("eel", 0xFF8ED3E8),
         critter("clam", 0xFFD7C4E8),
         critter("roadrunner", 0xFF7FB8D8),
         critter("sea_urchin", 0xFFB57BE8),
