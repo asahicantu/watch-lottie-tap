@@ -250,6 +250,7 @@ object CritterCatalog {
         critter("feelings/grumpy", 0xFFE0A070),
         critter("feelings/disappointed", 0xFFA1B5C8),
         critter("feelings/guilty", 0xFFC5B4E3),
+        critter("feelings/grateful", 0xFFFFB6A3),
         critter("actions/cry", 0xFF4FC3F7),
         critter("actions/smile", 0xFFAED581),
     )
