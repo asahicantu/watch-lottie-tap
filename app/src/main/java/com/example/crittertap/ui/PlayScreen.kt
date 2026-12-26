@@ -50,6 +50,7 @@ import androidx.compose.ui.unit.dp
 import androidx.wear.compose.material3.MaterialTheme
 import androidx.wear.compose.material3.Text
 import androidx.wear.tooling.preview.devices.WearDevices
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.lifecycle.SavedStateHandle
@@ -76,11 +77,12 @@ import kotlin.math.roundToInt
 import kotlin.math.sqrt
 
 private val NAME_BOTTOM = 12.dp
+private val NAME_GAP = 2.dp
 
 /** Where drawings may reach on their 300 unit canvas, measured from its centre. */
-private const val DRAWING_TOP = 138f
-private const val DRAWING_BOTTOM = 128f
-private const val DRAWING_EDGE = 175f
+internal const val DRAWING_TOP = 138f
+internal const val DRAWING_BOTTOM = 131f
+internal const val DRAWING_EDGE = 175f
 
 /**
  * The main play screen of the toy.
@@ -211,29 +213,35 @@ fun PlayScreen(
             visible = voiceStatus != CritterVoice.Status.Ready && voiceStatus != CritterVoice.Status.Starting,
             enter = fadeIn(tween(400)),
             exit = fadeOut(tween(200)),
-            modifier = Modifier
-                .align(Alignment.TopCenter)
-                .heightIn(min = 60.dp)
-                .clickable(enabled = voiceStatus != CritterVoice.Status.Starting) {
-                    openAudioSettings()
-                },
+            modifier = Modifier.align(Alignment.TopCenter),
         ) {
-            // It lies over the animation, so it brings its own background.
-            Text(
-                text = when (voiceStatus) {
-                    CritterVoice.Status.NoEngine -> strings.noVoice
-                    CritterVoice.Status.NoAudioOutput -> strings.noAudio
-                    else -> ""
-                },
-                style = MaterialTheme.typography.labelSmall,
-                color = CritterColors.UnselectedContent,
-                textAlign = TextAlign.Center,
+            // The place to tap is taller than the notice, which hides as little as it can.
+            Box(
                 modifier = Modifier
-                    .padding(top = 12.dp)
-                    .widthIn(max = 128.dp)
-                    .background(CritterColors.Container, RoundedCornerShape(12.dp))
-                    .padding(horizontal = 8.dp, vertical = 2.dp),
-            )
+                    .heightIn(min = 60.dp)
+                    .clickable(
+                        enabled = voiceStatus != CritterVoice.Status.Starting,
+                        role = Role.Button,
+                    ) { openAudioSettings() },
+                contentAlignment = Alignment.TopCenter,
+            ) {
+                // It lies over the animation, so it brings its own background.
+                Text(
+                    text = when (voiceStatus) {
+                        CritterVoice.Status.NoEngine -> strings.noVoice
+                        CritterVoice.Status.NoAudioOutput -> strings.noAudio
+                        else -> ""
+                    },
+                    style = MaterialTheme.typography.labelSmall,
+                    color = CritterColors.UnselectedContent,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier
+                        .padding(top = 16.dp)
+                        .widthIn(max = 128.dp)
+                        .background(CritterColors.Container, RoundedCornerShape(12.dp))
+                        .padding(horizontal = 8.dp, vertical = 2.dp),
+                )
+            }
         }
 
     }
@@ -290,7 +298,7 @@ private fun CritterStage(
         val radius = maxWidth.value / 2
         val nameStyle = MaterialTheme.typography.titleMedium
         val nameHeight = with(LocalDensity.current) { nameStyle.lineHeight.toDp() }
-        val (size, lift) = stageFit(radius, nameTop = radius - (NAME_BOTTOM + nameHeight).value)
+        val (size, lift) = stageFit(radius, nameTop = radius - (NAME_BOTTOM + nameHeight + NAME_GAP).value)
 
         LottieAnimation(
             composition = composition,

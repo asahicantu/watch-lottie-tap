@@ -28,15 +28,18 @@ class PlayScreenMathTest {
 
     @Test
     fun `the largest drawing stays on the round screen and off the name`() {
-        listOf(192f, 227f).forEach { screen ->
-            listOf(18f, 23f).forEach { line ->
+        listOf(192f, 213f, 227f).forEach { screen ->
+            listOf(18f, 23f, 40f).forEach { line ->
                 val radius = screen / 2
                 val nameTop = radius - 12 - line
                 val (size, lift) = stageFit(radius, nameTop)
                 val scale = size / 300
-                val topCorner = hypot(min(150f, sqrt(175f * 175 - 138 * 138)) * scale, 138 * scale + lift)
-                val reach = maxOf(topCorner, 175 * scale)
-                val gap = nameTop - (128 * scale - lift)
+                val topCorner = hypot(
+                    min(150f, sqrt(DRAWING_EDGE * DRAWING_EDGE - DRAWING_TOP * DRAWING_TOP)) * scale,
+                    DRAWING_TOP * scale + lift,
+                )
+                val reach = maxOf(topCorner, DRAWING_EDGE * scale)
+                val gap = nameTop - (DRAWING_BOTTOM * scale - lift)
                 assertTrue("$screen reaches $reach", reach <= radius + 0.01f)
                 assertTrue("$screen leaves $gap", gap >= -0.01f)
                 assertTrue("$screen could be larger", reach >= radius - 0.01f)
