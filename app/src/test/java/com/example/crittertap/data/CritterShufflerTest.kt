@@ -91,6 +91,35 @@ class CritterShufflerTest {
     }
 
     @Test
+    fun `random order deals each critter once per round, bezel included`() {
+        val shuffler = CritterShuffler(size, Random(8))
+        val shown = mutableListOf(shuffler.next())
+        val target = (shown.first() + 5) % size
+        shuffler.jumpTo(target)
+        shown += target
+        repeat(shuffler.remainingInRound) { shown += shuffler.next() }
+        assertEquals((0 until size).toList(), shown.sorted())
+    }
+
+    @Test
+    fun `sequential order continues from the critter the bezel went to`() {
+        val shuffler = CritterShuffler(size, isRandom = false)
+        assertEquals(0, shuffler.next())
+        shuffler.jumpTo(5)
+        assertEquals(6, shuffler.next())
+        shuffler.jumpTo(2)
+        assertEquals("going back works too", 3, shuffler.next())
+    }
+
+    @Test
+    fun `sequential order starts again after the bezel went to the last critter`() {
+        val shuffler = CritterShuffler(size, isRandom = false)
+        shuffler.next()
+        shuffler.jumpTo(size - 1)
+        assertEquals(0, shuffler.next())
+    }
+
+    @Test
     fun `a restored shuffler carries on where it left off`() {
         val original = CritterShuffler(size, Random(42))
         repeat(7) { original.next() }

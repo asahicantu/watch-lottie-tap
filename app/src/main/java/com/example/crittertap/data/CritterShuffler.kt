@@ -46,11 +46,16 @@ class CritterShuffler(
     /**
      * Jumps straight to [index] — the rotating bezel browsing in order. It
      * counts as dealt, so the round stays honest and a following double tap
-     * will not repeat it.
+     * will not repeat it. In sequential order the deck goes on from [index].
      */
     fun jumpTo(index: Int) {
         require(index in 0 until size) { "index $index outside 0..${size - 1}" }
-        remaining.remove(index)
+        if (isRandom) {
+            remaining.remove(index)
+        } else {
+            remaining.clear()
+            remaining.addAll(index + 1 until size)
+        }
         current = index
     }
 
