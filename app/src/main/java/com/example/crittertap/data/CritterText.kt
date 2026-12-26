@@ -227,6 +227,7 @@ object CritterTexts {
         "actions/run" to CritterText("Run", "Run. She runs fast, swinging her arms.", ""),
         "actions/walk" to CritterText("Walk", "Walk. He takes one step and then another.", ""),
         "actions/jump" to CritterText("Jump", "Jump. She bends her knees and leaps high.", "Boing!"),
+        "actions/sit" to CritterText("Sit", "Sit. He sits down on a little chair.", ""),
         "actions/cry" to CritterText("Cry", "Cry. She rubs her eyes and big tears fall.", "Waah! Waah!"),
         "actions/smile" to CritterText("Smile", "Smile. He shows his teeth in a great big smile.", ""),
     )
@@ -444,6 +445,7 @@ object CritterTexts {
         "actions/run" to CritterText("Correr", "Correr. Va muy rápido moviendo los brazos.", ""),
         "actions/walk" to CritterText("Caminar", "Caminar. Da un paso y luego otro.", ""),
         "actions/jump" to CritterText("Saltar", "Saltar. Dobla las rodillas y brinca muy alto.", "¡Boing!"),
+        "actions/sit" to CritterText("Sentarse", "Sentarse. Se sienta en una sillita.", ""),
         "actions/cry" to CritterText("Llorar", "Llorar. Se frota los ojos y le caen lágrimas grandes.", "¡Buaaa! ¡Buaaa!"),
         "actions/smile" to CritterText("Sonreír", "Sonreír. Enseña los dientes con una sonrisa enorme.", ""),
     )
