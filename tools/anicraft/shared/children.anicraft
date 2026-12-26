@@ -68839,7 +68839,8 @@
                           "b": 1.0,
                           "a": 1.0
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0.0,
+                        "style": "alpha"
                       },
                       "kind": {
                         "Symbol": {
@@ -68859,11 +68860,11 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 110.0
+                            "value": 70.0
                           },
                           {
-                            "frame": 9,
-                            "value": 38.0
+                            "frame": 4,
+                            "value": 30.0
                           },
                           {
                             "frame": 10,
@@ -68871,15 +68872,15 @@
                           },
                           {
                             "frame": 29,
-                            "value": 118.0
+                            "value": 80.0
                           },
                           {
                             "frame": 30,
-                            "value": 110.0
+                            "value": 70.0
                           },
                           {
-                            "frame": 39,
-                            "value": 38.0
+                            "frame": 34,
+                            "value": 30.0
                           },
                           {
                             "frame": 40,
@@ -68887,15 +68888,15 @@
                           },
                           {
                             "frame": 59,
-                            "value": 118.0
+                            "value": 80.0
                           },
                           {
                             "frame": 60,
-                            "value": 110.0
+                            "value": 70.0
                           },
                           {
-                            "frame": 69,
-                            "value": 38.0
+                            "frame": 64,
+                            "value": 30.0
                           },
                           {
                             "frame": 70,
@@ -68903,7 +68904,7 @@
                           },
                           {
                             "frame": 89,
-                            "value": 118.0
+                            "value": 80.0
                           }
                         ]
                       },
@@ -68915,11 +68916,7 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 5,
-                            "value": 100.0
-                          },
-                          {
-                            "frame": 9,
+                            "frame": 4,
                             "value": 0.0
                           },
                           {
@@ -68935,11 +68932,7 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 35,
-                            "value": 100.0
-                          },
-                          {
-                            "frame": 39,
+                            "frame": 34,
                             "value": 0.0
                           },
                           {
@@ -68955,11 +68948,7 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 65,
-                            "value": 100.0
-                          },
-                          {
-                            "frame": 69,
+                            "frame": 64,
                             "value": 0.0
                           },
                           {
@@ -69017,7 +69006,8 @@
                           "b": 1.0,
                           "a": 1.0
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0.0,
+                        "style": "alpha"
                       },
                       "kind": {
                         "Symbol": {
@@ -69037,11 +69027,11 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 190.0
+                            "value": 170.0
                           },
                           {
-                            "frame": 19,
-                            "value": 38.0
+                            "frame": 14,
+                            "value": 30.0
                           },
                           {
                             "frame": 20,
@@ -69049,15 +69039,15 @@
                           },
                           {
                             "frame": 29,
-                            "value": 198.0
+                            "value": 180.0
                           },
                           {
                             "frame": 30,
-                            "value": 190.0
+                            "value": 170.0
                           },
                           {
-                            "frame": 49,
-                            "value": 38.0
+                            "frame": 44,
+                            "value": 30.0
                           },
                           {
                             "frame": 50,
@@ -69065,15 +69055,15 @@
                           },
                           {
                             "frame": 59,
-                            "value": 198.0
+                            "value": 180.0
                           },
                           {
                             "frame": 60,
-                            "value": 190.0
+                            "value": 170.0
                           },
                           {
-                            "frame": 79,
-                            "value": 38.0
+                            "frame": 74,
+                            "value": 30.0
                           },
                           {
                             "frame": 80,
@@ -69081,7 +69071,7 @@
                           },
                           {
                             "frame": 89,
-                            "value": 198.0
+                            "value": 180.0
                           }
                         ]
                       },
@@ -69093,11 +69083,11 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 15,
+                            "frame": 10,
                             "value": 100.0
                           },
                           {
-                            "frame": 19,
+                            "frame": 14,
                             "value": 0.0
                           },
                           {
@@ -69113,11 +69103,11 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 45,
+                            "frame": 40,
                             "value": 100.0
                           },
                           {
-                            "frame": 49,
+                            "frame": 44,
                             "value": 0.0
                           },
                           {
@@ -69133,11 +69123,11 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 75,
+                            "frame": 70,
                             "value": 100.0
                           },
                           {
-                            "frame": 79,
+                            "frame": 74,
                             "value": 0.0
                           },
                           {
@@ -69188,7 +69178,7 @@
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 0.0,
                         "tint": {
                           "r": 1.0,
                           "g": 1.0,
@@ -69218,24 +69208,36 @@
                             "value": 270.0
                           },
                           {
+                            "frame": 24,
+                            "value": 30.0
+                          },
+                          {
                             "frame": 29,
-                            "value": 38.0
+                            "value": 30.0
                           },
                           {
                             "frame": 30,
                             "value": 270.0
                           },
                           {
+                            "frame": 54,
+                            "value": 30.0
+                          },
+                          {
                             "frame": 59,
-                            "value": 38.0
+                            "value": 30.0
                           },
                           {
                             "frame": 60,
                             "value": 270.0
                           },
                           {
+                            "frame": 84,
+                            "value": 30.0
+                          },
+                          {
                             "frame": 89,
-                            "value": 38.0
+                            "value": 30.0
                           }
                         ]
                       },
@@ -69251,8 +69253,12 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 25,
+                            "frame": 20,
                             "value": 100.0
+                          },
+                          {
+                            "frame": 24,
+                            "value": 0.0
                           },
                           {
                             "frame": 29,
@@ -69267,8 +69273,12 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 55,
+                            "frame": 50,
                             "value": 100.0
+                          },
+                          {
+                            "frame": 54,
+                            "value": 0.0
                           },
                           {
                             "frame": 59,
@@ -69283,8 +69293,12 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 85,
+                            "frame": 80,
                             "value": 100.0
+                          },
+                          {
+                            "frame": 84,
+                            "value": 0.0
                           },
                           {
                             "frame": 89,
@@ -114053,6 +114067,6 @@
         }
       ]
     },
-    "next_id": 3493
+    "next_id": 3499
   }
 }
