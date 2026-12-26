@@ -78,8 +78,9 @@ class CritterCatalogTest {
     fun `a last keyframe after a hold is a hold too, or the watch never shows it`() {
         val dropped = CritterCatalog.all.filter { '/' in it.id }.flatMap { item ->
             val animation = readJson(File("src/main/assets/${item.assetPath}").readText()) as Map<*, *>
-            (animation["layers"] as List<*>).flatMap { layer ->
-                droppedKeyframes(layer).map { "${item.id}, layer ${(layer as Map<*, *>)["nm"]}, property $it" }
+            listOf("layers", "assets").flatMap { animation[it] as List<*> }.flatMap { part ->
+                val name = (part as Map<*, *>).let { it["nm"] ?: it["id"] }
+                droppedKeyframes(part).map { "${item.id}, layer or asset $name, property $it" }
             }
         }
         assertEquals("last keyframes the watch drops:\n${dropped.joinToString("\n")}\n", 0, dropped.size)
@@ -101,7 +102,8 @@ class CritterCatalogTest {
     private fun droppedKeyframes(node: Any?, path: String = ""): List<String> = when (node) {
         is Map<*, *> -> node.flatMap { (key, value) -> droppedKeyframes(value, "$path/$key") }
         is List<*> -> {
-            val (hold, last) = List(2) { node.getOrNull(node.size - 2 + it) as? Map<*, *> }
+            val hold = node.getOrNull(node.size - 2) as? Map<*, *>
+            val last = node.lastOrNull() as? Map<*, *>
             val found = hold?.get("h") == "1" && last != null && "t" in last && last["h"] != "1"
             node.flatMapIndexed { i, value -> droppedKeyframes(value, "$path[$i]") } +
                 if (found) listOf("$path at frame ${last["t"]}") else emptyList()

@@ -24,6 +24,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -247,13 +248,16 @@ private fun CritterStage(
     val composition by rememberLottieComposition(
         LottieCompositionSpec.Asset(critter.assetPath),
     )
-    val progress by animateLottieCompositionAsState(
-        composition = composition,
-        iterations = LottieConstants.IterateForever,
-        restartOnPlay = true,
-        // Watches often run with system animator scale turned down or off.
-        ignoreSystemAnimatorScale = true,
-    )
+    // Lottie starts a new composition where the last one was: a new state starts at frame 0.
+    val progress by key(critter.id) {
+        animateLottieCompositionAsState(
+            composition = composition,
+            iterations = LottieConstants.IterateForever,
+            restartOnPlay = true,
+            // Watches often run with system animator scale turned down or off.
+            ignoreSystemAnimatorScale = true,
+        )
+    }
     val labelAlpha by animateFloatAsState(
         targetValue = if (composition == null) 0f else 1f,
         animationSpec = tween(250),
