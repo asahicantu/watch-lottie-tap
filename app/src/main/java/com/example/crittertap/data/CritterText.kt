@@ -198,6 +198,8 @@ object CritterTexts {
         "things/milk" to CritterText("Milk", "Milk. It pours white into a glass.", "Glug, glug!"),
         "things/cookie" to CritterText("Cookie", "A cookie. It is round with chocolate chips.", "Crunch!"),
         "things/cake" to CritterText("Cake", "A cake. It has candles for a birthday.", ""),
+        "things/egg" to CritterText("Egg", "An egg. It cracks and shows its yellow yolk.", "Crack!"),
+        "things/orange" to CritterText("Orange", "An orange. It is a round, juicy fruit.", ""),
         "actions/cry" to CritterText("Cry", "Cry. She rubs her eyes and big tears fall.", "Waah! Waah!"),
         "actions/smile" to CritterText("Smile", "Smile. He shows his teeth in a great big smile.", ""),
     )
@@ -386,6 +388,8 @@ object CritterTexts {
         "things/milk" to CritterText("Leche", "La leche. Cae blanca dentro de un vaso.", "¡Gluglú!"),
         "things/cookie" to CritterText("Galleta", "Una galleta. Es redonda y tiene chispas de chocolate.", "¡Crunch!"),
         "things/cake" to CritterText("Pastel", "Un pastel. Lleva velas de cumpleaños.", ""),
+        "things/egg" to CritterText("Huevo", "Un huevo. Se rompe y aparece la yema amarilla.", "¡Crac!"),
+        "things/orange" to CritterText("Naranja", "Una naranja. Es una fruta redonda y jugosa.", ""),
         "actions/cry" to CritterText("Llorar", "Llorar. Se frota los ojos y le caen lágrimas grandes.", "¡Buaaa! ¡Buaaa!"),
         "actions/smile" to CritterText("Sonreír", "Sonreír. Enseña los dientes con una sonrisa enorme.", ""),
     )
