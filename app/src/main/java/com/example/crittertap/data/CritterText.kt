@@ -210,7 +210,10 @@ object CritterTexts {
         "things/bathtub" to CritterText("Bathtub", "A bathtub. It fills with water and bubbles.", "Splash!"),
         "things/cake" to CritterText("Cake", "A cake. It has candles for a birthday.", ""),
         "things/egg" to CritterText("Egg", "An egg. It cracks and shows its yellow yolk.", "Crack!"),
+        "things/window" to CritterText("Window", "A window. You open it to look outside.", ""),
         "things/orange" to CritterText("Orange", "An orange. It is a round, juicy fruit.", ""),
+        "things/television" to CritterText("Television", "A television. It shows moving pictures.", ""),
+        "things/towel" to CritterText("Towel", "A towel. It dries you after a bath.", ""),
         "actions/cry" to CritterText("Cry", "Cry. She rubs her eyes and big tears fall.", "Waah! Waah!"),
         "actions/smile" to CritterText("Smile", "Smile. He shows his teeth in a great big smile.", ""),
     )
@@ -411,7 +414,10 @@ object CritterTexts {
         "things/bathtub" to CritterText("Bañera", "Una bañera. Se llena de agua y burbujas.", "¡Chapuzón!"),
         "things/cake" to CritterText("Pastel", "Un pastel. Lleva velas de cumpleaños.", ""),
         "things/egg" to CritterText("Huevo", "Un huevo. Se rompe y aparece la yema amarilla.", "¡Crac!"),
+        "things/window" to CritterText("Ventana", "Una ventana. Se abre para mirar afuera.", ""),
         "things/orange" to CritterText("Naranja", "Una naranja. Es una fruta redonda y jugosa.", ""),
+        "things/television" to CritterText("Televisión", "Una televisión. Muestra imágenes que se mueven.", ""),
+        "things/towel" to CritterText("Toalla", "Una toalla. Sirve para secarse después del baño.", ""),
         "actions/cry" to CritterText("Llorar", "Llorar. Se frota los ojos y le caen lágrimas grandes.", "¡Buaaa! ¡Buaaa!"),
         "actions/smile" to CritterText("Sonreír", "Sonreír. Enseña los dientes con una sonrisa enorme.", ""),
     )
