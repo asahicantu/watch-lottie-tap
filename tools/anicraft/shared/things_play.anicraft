@@ -178,7 +178,30 @@
     "M-13 31L-31 3L11 -31L31 -5L-13 31Z",
     "M-92 18L-72 -18L72 -18L92 18L-92 18Z",
     "M-14 17.5L-12 -17.5L12 -17.5L14 17.5L-14 17.5Z",
-    "M-80 0L-16 0M16 0L80 0"
+    "M-80 0L-16 0M16 0L80 0",
+    "M59 -29C89 -7 85 27 47 23C9 19 15 -7 -25 -1C-59 5 -49 29 -89 25",
+    "M-57 -33L-13 -63L53 37C57 49 43 63 31 59L-57 -33Z",
+    "M-28 -38L28 38",
+    "M-6 -9L6 9",
+    "M58 0C58 15.382557 51.889305 30.13508 41.01219 41.01219C30.13508 51.889305 15.382555 58 -0.0000025352606 58C-15.382559 58 -30.13508 51.889305 -41.01219 41.01219C-51.889305 30.13508 -58 15.382552 -58 -0.000005070521C-58 -15.382563 -51.889297 -30.13509 -41.012184 -41.0122C-30.135073 -51.88931 -15.382557 -58 0.0000006916431 -58C15.382557 -58 30.135101 -51.88929 41.012207 -41.01218C51.889313 -30.135067 58 -15.382546 58 0Z",
+    "M-38 -38L38 38M-50 -10L10 50M-10 -50L50 10M-38 38L38 -38M-50 10L10 -50M-10 50L50 -10",
+    "M-26 19L26 -19",
+    "M-13 14C-9 0 1 -10 13 -14",
+    "M-14 -35C6 -19 14 7 8 35",
+    "M-20 -50C8 -26 20 12 8 50",
+    "M-82 79C-90 -79 90 -79 82 79",
+    "M-82 79C-90 -79 90 -79 82 79",
+    "M-1 -48L1 -48C10.941126 -48 19 -39.941124 19 -30L19 30C19 39.941124 10.941126 48 1 48L-1 48C-10.941126 48 -19 39.941124 -19 30L-19 -30C-19 -39.941124 -10.941126 -48 -1 -48Z",
+    "M-1 -56L1 -56C16.463974 -56 29 -43.463974 29 -28L29 28C29 43.463974 16.463974 56 1 56L-1 56C-16.463974 56 -29 43.463974 -29 28L-29 -28C-29 -43.463974 -16.463974 -56 -1 -56Z",
+    "M17 0C17 5.834763 15.208934 11.430548 12.020815 15.556349C8.832696 19.68215 4.50868 22 -0.0000007430936 22C-4.508681 22 -8.832696 19.68215 -12.020815 15.556349C-15.208934 11.430548 -17 5.834761 -17 -0.0000019233012C-17 -5.834765 -15.208932 -11.430552 -12.020813 -15.556352C-8.832694 -19.682152 -4.5086803 -22 0.00000020272297 -22C4.5086803 -22 8.832702 -19.682144 12.020819 -15.556344C15.208937 -11.430542 17 -5.834759 17 0Z",
+    "M-8 9C-6 -1 0 -7 8 -9",
+    "M-1 -48L1 -48C10.941126 -48 19 -39.941124 19 -30L19 30C19 39.941124 10.941126 48 1 48L-1 48C-10.941126 48 -19 39.941124 -19 30L-19 -30C-19 -39.941124 -10.941126 -48 -1 -48Z",
+    "M-1 -56L1 -56C16.463974 -56 29 -43.463974 29 -28L29 28C29 43.463974 16.463974 56 1 56L-1 56C-16.463974 56 -29 43.463974 -29 28L-29 -28C-29 -43.463974 -16.463974 -56 -1 -56Z",
+    "M17 0C17 5.834763 15.208934 11.430548 12.020815 15.556349C8.832696 19.68215 4.50868 22 -0.0000007430936 22C-4.508681 22 -8.832696 19.68215 -12.020815 15.556349C-15.208934 11.430548 -17 5.834761 -17 -0.0000019233012C-17 -5.834765 -15.208932 -11.430552 -12.020813 -15.556352C-8.832694 -19.682152 -4.5086803 -22 0.00000020272297 -22C4.5086803 -22 8.832702 -19.682144 12.020819 -15.556344C15.208937 -11.430542 17 -5.834759 17 0Z",
+    "M-8 9C-6 -1 0 -7 8 -9",
+    "M-21 -21C-21 1 -40 -3 -38 9C-34 21 16 11 40 7",
+    "M-8 1.5L8 -1.5",
+    "M-10 2L10 -2"
   ],
   "document": {
     "stage": {
@@ -5891,6 +5914,1419 @@
                       }
                     ]
                   },
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "things/microphone",
+        "timeline": {
+          "layers": [
+            {
+              "id": 414,
+              "name": "Note",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.3019608,
+                "g": 0.8156863,
+                "b": 0.88235295,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 415,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          246.0,
+                          164.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 343,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 415,
+                    "tracks": [
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 164.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 132.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 184.0
+                          },
+                          {
+                            "frame": 64,
+                            "value": 132.0
+                          },
+                          {
+                            "frame": 72,
+                            "value": 184.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 164.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 64,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 72,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 84,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 64,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 72,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 84,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 409,
+              "name": "Sound far",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.7294118,
+                "g": 0.40784314,
+                "b": 0.78431374,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 413,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          212.0,
+                          66.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 411,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": -100.0,
+                            "y": 24.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 413,
+                    "tracks": [
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 68.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 14,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 18,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 32,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 52,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 60,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 70,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 14,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 18,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 32,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 52,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 60,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 70,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 404,
+              "name": "Sound near",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.8352941,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 408,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          182.0,
+                          65.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 406,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": -70.0,
+                            "y": 25.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 408,
+                    "tracks": [
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 10,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 16,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 26,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 48,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 54,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 64,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 10,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 16,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 26,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 48,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 54,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 64,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 393,
+              "name": "Microphone",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 403,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          145.0,
+                          129.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 401,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": 73.0,
+                            "y": 85.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 403,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 6,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 18,
+                            "value": -8.0
+                          },
+                          {
+                            "frame": 32,
+                            "value": 4.0
+                          },
+                          {
+                            "frame": 42,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 50,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 62,
+                            "value": -8.0
+                          },
+                          {
+                            "frame": 76,
+                            "value": 4.0
+                          },
+                          {
+                            "frame": 86,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 388,
+              "name": "Cable",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 392,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          159.0,
+                          243.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 390,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "things/headphones",
+        "timeline": {
+          "layers": [
+            {
+              "id": 446,
+              "name": "Note blue",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.5411765,
+                "b": 0.39607844,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 447,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          110.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 336,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 447,
+                    "tracks": [
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 110.0
+                          },
+                          {
+                            "frame": 14,
+                            "value": 86.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 126.0
+                          },
+                          {
+                            "frame": 59,
+                            "value": 86.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": 126.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 110.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 14,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 37,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 59,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 82,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 14,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 37,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 59,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 82,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 444,
+              "name": "Note yellow",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.3019608,
+                "g": 0.8156863,
+                "b": 0.88235295,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 445,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          190.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 329,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 445,
+                    "tracks": [
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 190.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 158.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 206.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": 158.0
+                          },
+                          {
+                            "frame": 75,
+                            "value": 206.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 190.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 75,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 75,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 436,
+              "name": "Right ear cup",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.7294118,
+                "g": 0.40784314,
+                "b": 0.78431374,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 443,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          227.25,
+                          192.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 441,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": -0.25,
+                            "y": 0.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 443,
+                    "tracks": [
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 11,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 16,
+                            "value": 112.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 38,
+                            "value": 112.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 55,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 60,
+                            "value": 112.0
+                          },
+                          {
+                            "frame": 66,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 77,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 82,
+                            "value": 112.0
+                          },
+                          {
+                            "frame": 88,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 11,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 16,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 38,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 55,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 60,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 66,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 77,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 82,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 88,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 428,
+              "name": "Left ear cup",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.8352941,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 435,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          72.75,
+                          192.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 433,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": 0.25,
+                            "y": 0.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 435,
+                    "tracks": [
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 5,
+                            "value": 112.0
+                          },
+                          {
+                            "frame": 11,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 27,
+                            "value": 112.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 49,
+                            "value": 112.0
+                          },
+                          {
+                            "frame": 55,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 66,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 71,
+                            "value": 112.0
+                          },
+                          {
+                            "frame": 77,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 5,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 11,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 27,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 49,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 55,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 66,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 71,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 77,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 448,
+              "name": "Cable",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.5411765,
+                "b": 0.39607844,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 454,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          102.5,
+                          261.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 452,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 454,
+                    "tracks": [
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 258.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 416,
+              "name": "Headband",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 421,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          81.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 419,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
                   "label": ""
                 }
               ]
@@ -15537,8 +16973,1253 @@
             }
           ]
         }
+      },
+      {
+        "id": 390,
+        "name": "Mic cable",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 391,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 389,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 176,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.6627451,
+                              "g": 0.69803923,
+                              "b": 0.8,
+                              "a": 1.0
+                            },
+                            "width": 9.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 401,
+        "name": "Microphone",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 402,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 394,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          34.0,
+                          34.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 177,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.7019608,
+                              "g": 0.53333336,
+                              "b": 1.0,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.35686275,
+                              "g": 0.22745098,
+                              "b": 0.627451,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 395,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          39.0,
+                          35.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 178,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.8627451,
+                              "g": 0.7882353,
+                              "b": 1.0,
+                              "a": 1.0
+                            },
+                            "width": 8.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 396,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          21.0,
+                          32.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 179,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.84705883,
+                              "b": 0.3019608,
+                              "a": 1.0
+                            },
+                            "width": 12.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 397,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -33.0,
+                          -39.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 180,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.8901961,
+                              "g": 0.91764706,
+                              "b": 0.9411765,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.4,
+                              "g": 0.4745098,
+                              "b": 0.5529412,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 398,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -33.0,
+                          -39.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 181,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.54901963,
+                              "g": 0.6156863,
+                              "b": 0.6901961,
+                              "a": 1.0
+                            },
+                            "width": 4.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 399,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          3.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 182,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.35686275,
+                              "g": 0.22745098,
+                              "b": 0.627451,
+                              "a": 1.0
+                            },
+                            "width": 20.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 400,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -56.0,
+                          -67.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 183,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 1.0,
+                              "b": 1.0,
+                              "a": 1.0
+                            },
+                            "width": 10.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 406,
+        "name": "Sound wave near",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 407,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 405,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 184,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.8784314,
+                              "b": 0.5411765,
+                              "a": 1.0
+                            },
+                            "width": 9.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 411,
+        "name": "Sound wave far",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 412,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 410,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 185,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.8784314,
+                              "b": 0.5411765,
+                              "a": 1.0
+                            },
+                            "width": 9.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 419,
+        "name": "Headband",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 420,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 417,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 186,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.48235294,
+                              "g": 0.17254902,
+                              "b": 0.5686275,
+                              "a": 1.0
+                            },
+                            "width": 28.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 418,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 187,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.91764706,
+                              "g": 0.5019608,
+                              "b": 0.9882353,
+                              "a": 1.0
+                            },
+                            "width": 14.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 433,
+        "name": "Ear cup left",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 434,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 429,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          20.25,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 188,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.35686275,
+                              "g": 0.22745098,
+                              "b": 0.627451,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.7254902,
+                              "g": 0.627451,
+                              "b": 0.9411765,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 430,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -9.75,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 189,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.91764706,
+                              "g": 0.5019608,
+                              "b": 0.9882353,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.48235294,
+                              "g": 0.17254902,
+                              "b": 0.5686275,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 431,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -9.75,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 190,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.9647059,
+                              "g": 0.76862746,
+                              "b": 1.0,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.48235294,
+                              "g": 0.17254902,
+                              "b": 0.5686275,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 432,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -16.75,
+                          -35.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 191,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 1.0,
+                              "b": 1.0,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 441,
+        "name": "Ear cup right",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 442,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 437,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -20.25,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 192,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.35686275,
+                              "g": 0.22745098,
+                              "b": 0.627451,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.7254902,
+                              "g": 0.627451,
+                              "b": 0.9411765,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 438,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          9.75,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 193,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.91764706,
+                              "g": 0.5019608,
+                              "b": 0.9882353,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.48235294,
+                              "g": 0.17254902,
+                              "b": 0.5686275,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 439,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          9.75,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 194,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.9647059,
+                              "g": 0.76862746,
+                              "b": 1.0,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.48235294,
+                              "g": 0.17254902,
+                              "b": 0.5686275,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 440,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          2.75,
+                          -35.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 195,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 1.0,
+                              "b": 1.0,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 452,
+        "name": "Headphone cable",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 453,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 449,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -18.5,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 196,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.6627451,
+                              "g": 0.69803923,
+                              "b": 0.8,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 450,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          31.5,
+                          5.5
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 197,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.84705883,
+                              "b": 0.3019608,
+                              "a": 1.0
+                            },
+                            "width": 12.0,
+                            "style": {
+                              "cap": "butt",
+                              "join": "round",
+                              "miter_limit": 3.0
+                            }
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 451,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          49.5,
+                          2.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 198,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.8901961,
+                              "g": 0.91764706,
+                              "b": 0.9411765,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
       }
     ],
-    "next_id": 388
+    "next_id": 455
   }
 }
