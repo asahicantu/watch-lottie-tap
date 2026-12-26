@@ -247,6 +247,7 @@ object CritterCatalog {
         critter("actions/lie_down", 0xFF9FA8DA),
         critter("actions/sleep", 0xFF7986CB),
         critter("actions/wake_up", 0xFFFFCA28),
+        critter("feelings/grumpy", 0xFFE0A070),
         critter("actions/cry", 0xFF4FC3F7),
         critter("actions/smile", 0xFFAED581),
     )
