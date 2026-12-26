@@ -1,0 +1,2318 @@
+{
+  "format": "anicraft",
+  "version": 3,
+  "generator": "AniCraft 0.3.0",
+  "paths": [
+    "M0 -81C-18 -99 -68 -107 -94 -71C-122 -31 -108 35 -74 75C-50 103 -22 107 0 93C22 107 50 103 74 75C108 35 122 -31 94 -71C68 -107 18 -99 0 -81Z",
+    "M27 -79C45 -37 35 19 7 55C-11 75 -31 79 -45 71C-5 53 27 3 27 -79Z",
+    "M-15 35C-21 1 -7 -25 21 -35",
+    "M8 0C8 1.4586908 7.1571455 2.857637 5.656854 3.8890872C4.156563 4.9205375 2.1217318 5.5 -0.0000003496911 5.5C-2.1217322 5.5 -4.156563 4.9205375 -5.656854 3.8890872C-7.1571455 2.857637 -8 1.4586903 -8 -0.0000004808253C-8 -1.4586912 -7.1571445 -2.857638 -5.656853 -3.889088C-4.156562 -4.920538 -2.121732 -5.5 0.000000095399045 -5.5C2.121732 -5.5 4.1565657 -4.920536 5.656856 -3.889086C7.1571465 -2.8576355 8 -1.4586898 8 0Z",
+    "M-5 27C-8 5 -4 -13 8 -27",
+    "M-41 11C-25 -23 13 -29 41 -13C27 19 -11 29 -41 11Z",
+    "M-28 10C-10 -4 10 -10 28 -9",
+    "M22 -62C-12 -64 -30 -40 -16 -22C-40 -14 -40 20 -14 26C-24 50 -6 64 18 52L40 28L40 -42L22 -62Z",
+    "M24 -59C0 -57 -11 -37 0 -21C-24 -13 -24 21 2 27C-6 47 4 59 16 59",
+    "M33.5 -47C-8.5 -35 -46.5 -2 -48.5 49L15.5 51C15.5 15 29.5 -13 48.5 -39C45.5 -51 39.5 -51 33.5 -47Z",
+    "M-23 39C-25 11 -3 -21 25 -39",
+    "M-58.5 -69C-63.5 -21 -40.5 32 22.5 61C43.5 69 63.5 55 62.5 41C39.5 8 29.5 -28 30.5 -64L15.5 -53L0.5 -66L-14.5 -53L-29.5 -67L-43.5 -55L-58.5 -69Z",
+    "M-30 -46C-26 -10 -4 26 30 46",
+    "M-14 -33.5C-13 -5.5 -2 16.5 14 33.5",
+    "M-14 9.5C-2 13.5 14 2.5 14 -11.5C4 -13.5 -10 -3.5 -14 9.5Z",
+    "M47.5 -57C-11.5 -47 -46.5 -5 -52.5 43L-37.5 57L-23.5 45C-21.5 -2 13.5 -42 52.5 -56L47.5 -57Z",
+    "M-15.5 29C-12.5 3 -0.5 -15 15.5 -29",
+    "M23 -57C-4 -29 -29 6 -31 44L-16 57L-1 46C0 11 11 -25 31 -54L23 -57Z",
+    "M34 -57.5C-5 -43.5 -40 -3.5 -42 43.5L-27 57.5L-12 44.5C-10 6.5 15 -28.5 42 -56.5L34 -57.5Z",
+    "M-10 9L-6 -13L10 -13L10 9C4 13 -4 13 -10 9Z"
+  ],
+  "document": {
+    "stage": {
+      "width": 300,
+      "height": 300,
+      "fps": 30.0,
+      "background": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      }
+    },
+    "scenes": [
+      {
+        "name": "things/apple",
+        "timeline": {
+          "layers": [
+            {
+              "id": 16,
+              "name": "Bite",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.8352941,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 21,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          240.75,
+                          151.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 19,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 21,
+                    "tracks": [
+                      {
+                        "property": "alpha",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 43,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 69,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 70,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 10,
+              "name": "Leaf",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 15,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          195.0,
+                          51.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 13,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": -41.0,
+                            "y": 11.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 15,
+                    "tracks": [
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 51.0
+                          },
+                          {
+                            "frame": 8,
+                            "value": 51.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 68.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": 39.0
+                          },
+                          {
+                            "frame": 21,
+                            "value": 39.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 44.0
+                          },
+                          {
+                            "frame": 31,
+                            "value": 72.0
+                          },
+                          {
+                            "frame": 35,
+                            "value": 45.0
+                          },
+                          {
+                            "frame": 39,
+                            "value": 51.0
+                          },
+                          {
+                            "frame": 43,
+                            "value": 51.0
+                          },
+                          {
+                            "frame": 46,
+                            "value": 62.0
+                          },
+                          {
+                            "frame": 50,
+                            "value": 51.0
+                          },
+                          {
+                            "frame": 69,
+                            "value": 51.0
+                          },
+                          {
+                            "frame": 81,
+                            "value": 51.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 4,
+                            "value": -10.0
+                          },
+                          {
+                            "frame": 8,
+                            "value": 8.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 39,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 47,
+                            "value": -13.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 54,
+                            "value": 11.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 61,
+                            "value": -6.0
+                          },
+                          {
+                            "frame": 66,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 74,
+                            "value": -8.0
+                          },
+                          {
+                            "frame": 80,
+                            "value": 10.0
+                          },
+                          {
+                            "frame": 86,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 1,
+              "name": "Apple",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 9,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          150.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 7,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": 0.0,
+                            "y": 117.25
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 9,
+                    "tracks": [
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 150.75
+                          },
+                          {
+                            "frame": 8,
+                            "value": 150.75
+                          },
+                          {
+                            "frame": 12,
+                            "value": 150.75,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.5,
+                                0.67,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 15,
+                            "value": 144.75,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.5,
+                                0.67,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 21,
+                            "value": 138.75,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.0,
+                                0.67,
+                                0.5
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 29,
+                            "value": 150.75
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 8,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 106.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": 97.0
+                          },
+                          {
+                            "frame": 21,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 98.0
+                          },
+                          {
+                            "frame": 31,
+                            "value": 107.0
+                          },
+                          {
+                            "frame": 35,
+                            "value": 97.0
+                          },
+                          {
+                            "frame": 39,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 43,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 46,
+                            "value": 104.0
+                          },
+                          {
+                            "frame": 50,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 69,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 81,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 8,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 92.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": 103.0
+                          },
+                          {
+                            "frame": 21,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 103.0
+                          },
+                          {
+                            "frame": 31,
+                            "value": 90.0
+                          },
+                          {
+                            "frame": 35,
+                            "value": 103.0
+                          },
+                          {
+                            "frame": 39,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 43,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 46,
+                            "value": 95.0
+                          },
+                          {
+                            "frame": 50,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 69,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 81,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "things/banana",
+        "timeline": {
+          "layers": [
+            {
+              "id": 47,
+              "name": "Flap middle",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.3019608,
+                "g": 0.8156863,
+                "b": 0.88235295,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 52,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          155.25,
+                          89.25
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 50,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": -27.25,
+                            "y": 58.75
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 52,
+                    "tracks": [
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 17,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 62.0
+                          },
+                          {
+                            "frame": 72,
+                            "value": 62.0
+                          },
+                          {
+                            "frame": 83,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 17,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 62.0
+                          },
+                          {
+                            "frame": 72,
+                            "value": 62.0
+                          },
+                          {
+                            "frame": 83,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 17,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 176.0
+                          },
+                          {
+                            "frame": 39,
+                            "value": 162.0
+                          },
+                          {
+                            "frame": 50,
+                            "value": 172.0
+                          },
+                          {
+                            "frame": 62,
+                            "value": 162.0
+                          },
+                          {
+                            "frame": 72,
+                            "value": 172.0
+                          },
+                          {
+                            "frame": 83,
+                            "value": -3.0
+                          },
+                          {
+                            "frame": 87,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 42,
+              "name": "Flap right",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.7294118,
+                "g": 0.40784314,
+                "b": 0.78431374,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 46,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          174.0,
+                          99.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 44,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": -16.0,
+                            "y": 51.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 46,
+                    "tracks": [
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 70.0
+                          },
+                          {
+                            "frame": 68,
+                            "value": 70.0
+                          },
+                          {
+                            "frame": 79,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 70.0
+                          },
+                          {
+                            "frame": 68,
+                            "value": 70.0
+                          },
+                          {
+                            "frame": 79,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 122.0
+                          },
+                          {
+                            "frame": 35,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 46,
+                            "value": 118.0
+                          },
+                          {
+                            "frame": 58,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 68,
+                            "value": 116.0
+                          },
+                          {
+                            "frame": 79,
+                            "value": -3.0
+                          },
+                          {
+                            "frame": 83,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 36,
+              "name": "Flap left",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.8352941,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 41,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          136.5,
+                          97.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 39,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": -37.5,
+                            "y": 51.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 41,
+                    "tracks": [
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 13,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 25,
+                            "value": 60.0
+                          },
+                          {
+                            "frame": 64,
+                            "value": 60.0
+                          },
+                          {
+                            "frame": 76,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 13,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 25,
+                            "value": 60.0
+                          },
+                          {
+                            "frame": 64,
+                            "value": 60.0
+                          },
+                          {
+                            "frame": 76,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 9,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 13,
+                            "value": 6.0
+                          },
+                          {
+                            "frame": 25,
+                            "value": -152.0
+                          },
+                          {
+                            "frame": 31,
+                            "value": -138.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": -146.0
+                          },
+                          {
+                            "frame": 52,
+                            "value": -138.0
+                          },
+                          {
+                            "frame": 64,
+                            "value": -146.0
+                          },
+                          {
+                            "frame": 76,
+                            "value": 4.0
+                          },
+                          {
+                            "frame": 80,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 28,
+              "name": "Peel",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 35,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          142.5,
+                          209.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 33,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 22,
+              "name": "Fruit",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 27,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          148.5,
+                          97.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 25,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": -14.5,
+                            "y": 50.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 27,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 38,
+                            "value": -9.0
+                          },
+                          {
+                            "frame": 46,
+                            "value": 6.0
+                          },
+                          {
+                            "frame": 54,
+                            "value": -7.0
+                          },
+                          {
+                            "frame": 62,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "library": [
+      {
+        "id": 7,
+        "name": "Apple",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 8,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 2,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          14.25
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.9490196,
+                              "g": 0.32156864,
+                              "b": 0.30588236,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.5568628,
+                              "g": 0.12156863,
+                              "b": 0.15686275,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 3,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          59.0,
+                          30.25
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 1,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.76862746,
+                              "g": 0.20784314,
+                              "b": 0.23529412,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 4,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -71.0,
+                          -25.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 2,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.6039216,
+                              "b": 0.57254905,
+                              "a": 1.0
+                            },
+                            "width": 12.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 5,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -34.0,
+                          -59.25
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 3,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 1.0,
+                              "b": 1.0,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 6,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          4.0,
+                          -91.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 4,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.5411765,
+                              "g": 0.3529412,
+                              "b": 0.16862746,
+                              "a": 1.0
+                            },
+                            "width": 11.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 13,
+        "name": "Apple leaf",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 14,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 11,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 5,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.36078432,
+                              "g": 0.76862746,
+                              "b": 0.41568628,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.18039216,
+                              "g": 0.49019608,
+                              "b": 0.23137255,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 12,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -5.0,
+                          -1.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 6,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.65882355,
+                              "g": 0.9019608,
+                              "b": 0.6313726,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 19,
+        "name": "Apple bite",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 20,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 17,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          3.25,
+                          1.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 7,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.0,
+                              "g": 0.0,
+                              "b": 0.0,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 18,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -12.75,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 8,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9137255,
+                              "b": 0.74509805,
+                              "a": 1.0
+                            },
+                            "width": 13.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 25,
+        "name": "Banana fruit",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 26,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 23,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 9,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.94509804,
+                              "b": 0.76862746,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.8509804,
+                              "g": 0.7058824,
+                              "b": 0.3529412,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 24,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          2.5,
+                          4.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 10,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 1.0,
+                              "b": 1.0,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 33,
+        "name": "Banana peel",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 34,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 29,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 11,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.88235295,
+                              "b": 0.20784314,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.65882355,
+                              "g": 0.48235294,
+                              "b": 0.07058824,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 30,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          17.5,
+                          5.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 12,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.8980392,
+                              "g": 0.7254902,
+                              "b": 0.11764706,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 31,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -28.5,
+                          -7.5
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 13,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9607843,
+                              "b": 0.6156863,
+                              "a": 1.0
+                            },
+                            "width": 10.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 32,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          47.5,
+                          56.5
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 14,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.47843137,
+                              "g": 0.2901961,
+                              "b": 0.10980392,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.3529412,
+                              "g": 0.20392157,
+                              "b": 0.0627451,
+                              "a": 1.0
+                            },
+                            "width": 4.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 39,
+        "name": "Banana flap left",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 40,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 37,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 15,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.88235295,
+                              "b": 0.20784314,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.65882355,
+                              "g": 0.48235294,
+                              "b": 0.07058824,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 38,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -22.0,
+                          2.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 16,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9607843,
+                              "b": 0.6156863,
+                              "a": 1.0
+                            },
+                            "width": 8.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 44,
+        "name": "Banana flap right",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 45,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 43,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 17,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.9607843,
+                              "g": 0.8117647,
+                              "b": 0.13333334,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.65882355,
+                              "g": 0.48235294,
+                              "b": 0.07058824,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 50,
+        "name": "Banana flap middle",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 51,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 48,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -0.25,
+                          9.25
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 18,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.88235295,
+                              "b": 0.20784314,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.65882355,
+                              "g": 0.48235294,
+                              "b": 0.07058824,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 49,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          32.75,
+                          -54.25
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 19,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.5411765,
+                              "g": 0.3529412,
+                              "b": 0.16862746,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.3529412,
+                              "g": 0.20392157,
+                              "b": 0.0627451,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "next_id": 53
+  }
+}

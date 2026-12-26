@@ -197,6 +197,8 @@ object CritterCatalog {
         critter("things/book", 0xFFFF8A65),
         critter("things/shoe", 0xFFEF5350),
         critter("things/door", 0xFFBC8F6F),
+        critter("things/apple", 0xFFFF6B6B),
+        critter("things/banana", 0xFFFFE135),
     )
     private val actions: List<Critter> = listOf(
         critter("actions/cry", 0xFF4FC3F7),
