@@ -194,6 +194,8 @@ object CritterTexts {
         "things/door" to CritterText("Door", "A door. It opens and closes.", "Knock, knock!"),
         "things/apple" to CritterText("Apple", "An apple. It is a round, crunchy fruit.", "Crunch!"),
         "things/banana" to CritterText("Banana", "A banana. You peel it and eat it.", ""),
+        "things/bread" to CritterText("Bread", "Bread. It is cut in soft slices.", ""),
+        "things/milk" to CritterText("Milk", "Milk. It pours white into a glass.", "Glug, glug!"),
         "actions/cry" to CritterText("Cry", "Cry. She rubs her eyes and big tears fall.", "Waah! Waah!"),
         "actions/smile" to CritterText("Smile", "Smile. He shows his teeth in a great big smile.", ""),
     )
@@ -378,6 +380,8 @@ object CritterTexts {
         "things/door" to CritterText("Puerta", "Una puerta. Se abre y se cierra.", "¡Toc, toc!"),
         "things/apple" to CritterText("Manzana", "Una manzana. Es una fruta redonda y crujiente.", "¡Crunch!"),
         "things/banana" to CritterText("Plátano", "Un plátano. Se pela y se come.", ""),
+        "things/bread" to CritterText("Pan", "El pan. Se corta en rebanadas blanditas.", ""),
+        "things/milk" to CritterText("Leche", "La leche. Cae blanca dentro de un vaso.", "¡Gluglú!"),
         "actions/cry" to CritterText("Llorar", "Llorar. Se frota los ojos y le caen lágrimas grandes.", "¡Buaaa! ¡Buaaa!"),
         "actions/smile" to CritterText("Sonreír", "Sonreír. Enseña los dientes con una sonrisa enorme.", ""),
     )
