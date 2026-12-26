@@ -86,7 +86,14 @@ fun SettingsScreen(
 
         item { SectionLabel(strings.catalogSize) }
         CritterCatalog.available.forEach { category ->
-            item { SectionLabel(strings.nameOf(category)) }
+            item {
+                Text(
+                    text = strings.nameOf(category),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = CritterColors.Hint,
+                    modifier = Modifier.padding(top = 6.dp),
+                )
+            }
             item {
                 CatalogSizeRow(
                     size = itemCounts.getValue(category),
