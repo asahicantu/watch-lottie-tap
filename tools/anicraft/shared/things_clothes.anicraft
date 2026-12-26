@@ -94,7 +94,11 @@
     "M-46 38C-40 0 -20 -28 8 -34C30 -38 46 -20 40 10",
     "M-46 38C-40 0 -20 -28 8 -34C30 -38 46 -20 40 10",
     "M46 38C40 0 20 -28 -8 -34C-30 -38 -46 -20 -40 10",
-    "M46 38C40 0 20 -28 -8 -34C-30 -38 -46 -20 -40 10"
+    "M46 38C40 0 20 -28 -8 -34C-30 -38 -46 -20 -40 10",
+    "M14 -15.5L0 -20.5C-9 -23.5 -14 -17.5 -14 -6.5L-11 23.5",
+    "M14 -15.5L0 -20.5C-9 -23.5 -14 -17.5 -14 -6.5L-11 23.5",
+    "M-14 -15.5L0 -20.5C9 -23.5 14 -17.5 14 -6.5L11 23.5",
+    "M-14 -15.5L0 -20.5C9 -23.5 14 -17.5 14 -6.5L11 23.5"
   ],
   "document": {
     "stage": {
@@ -2316,8 +2320,8 @@
                           0.0,
                           0.0,
                           1.0,
-                          244.0,
-                          96.0
+                          227.0,
+                          108.0
                         ]
                       },
                       "color": {
@@ -2447,10 +2451,10 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
+                          0.82,
                           0.0,
                           0.0,
-                          1.0,
+                          0.82,
                           134.0,
                           157.0
                         ]
@@ -2483,15 +2487,15 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 134.0
+                            "value": 137.0
                           },
                           {
                             "frame": 6,
-                            "value": 134.0
+                            "value": 137.0
                           },
                           {
                             "frame": 12,
-                            "value": 122.0
+                            "value": 127.0
                           },
                           {
                             "frame": 22,
@@ -2499,7 +2503,7 @@
                           },
                           {
                             "frame": 30,
-                            "value": 134.0
+                            "value": 137.0
                           }
                         ]
                       },
@@ -2569,10 +2573,10 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
+                          0.82,
                           0.0,
                           0.0,
-                          1.0,
+                          0.82,
                           150.0,
                           162.0
                         ]
@@ -2644,16 +2648,16 @@
               ]
             },
             {
-              "id": 230,
-              "name": "Arm right back",
+              "id": 236,
+              "name": "Arm left back",
               "kind": "Normal",
               "visible": true,
               "locked": false,
               "outline": false,
               "color": {
-                "r": 0.30980393,
-                "g": 0.6392157,
-                "b": 1.0,
+                "r": 0.7294118,
+                "g": 0.40784314,
+                "b": 0.78431374,
                 "a": 1.0
               },
               "keyframes": [
@@ -2662,7 +2666,7 @@
                   "duration": 90,
                   "elements": [
                     {
-                      "id": 235,
+                      "id": 241,
                       "name": "",
                       "transform": {
                         "m": [
@@ -2670,8 +2674,8 @@
                           0.0,
                           0.0,
                           1.0,
-                          234.0,
-                          116.0
+                          26.0,
+                          173.5
                         ]
                       },
                       "color": {
@@ -2686,12 +2690,12 @@
                       },
                       "kind": {
                         "Symbol": {
-                          "symbol": 233,
+                          "symbol": 239,
                           "loop_mode": "Loop",
                           "first_frame": 0,
                           "pivot": {
-                            "x": 46.0,
-                            "y": 38.0
+                            "x": 14.0,
+                            "y": -15.5
                           }
                         }
                       }
@@ -2699,111 +2703,87 @@
                   ],
                   "tween": null,
                   "motion": {
-                    "target": 235,
+                    "target": 241,
                     "tracks": [
                       {
                         "property": "y",
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 116.0,
-                            "ease": {
-                              "CubicBezier": [
-                                0.37,
-                                0.0,
-                                0.63,
-                                1.0
-                              ]
-                            }
+                            "value": 173.5
                           },
                           {
                             "frame": 38,
-                            "value": 116.0,
-                            "ease": {
-                              "CubicBezier": [
-                                0.37,
-                                0.0,
-                                0.63,
-                                1.0
-                              ]
-                            }
+                            "value": 173.5
                           },
                           {
                             "frame": 45,
-                            "value": 102.0,
-                            "ease": {
-                              "CubicBezier": [
-                                0.37,
-                                0.0,
-                                0.63,
-                                1.0
-                              ]
-                            }
+                            "value": 159.5
                           },
                           {
                             "frame": 52,
-                            "value": 116.0,
-                            "ease": {
-                              "CubicBezier": [
-                                0.37,
-                                0.0,
-                                0.63,
-                                1.0
-                              ]
-                            }
+                            "value": 173.5
                           },
                           {
                             "frame": 68,
-                            "value": 116.0
+                            "value": 173.5
                           },
                           {
                             "frame": 75,
-                            "value": 96.0
+                            "value": 153.5
                           },
                           {
                             "frame": 82,
-                            "value": 120.0
+                            "value": 177.5
                           },
                           {
                             "frame": 87,
-                            "value": 116.0
+                            "value": 173.5
                           }
                         ]
                       },
                       {
-                        "property": "rotation",
+                        "property": "scale_x",
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 0.0,
-                            "ease": {
-                              "CubicBezier": [
-                                0.37,
-                                0.0,
-                                0.63,
-                                1.0
-                              ]
-                            }
+                            "value": 100.0
                           },
                           {
                             "frame": 28,
-                            "value": 0.0
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 32,
+                            "value": 45.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": -85.0
                           },
                           {
                             "frame": 40,
-                            "value": -55.0
+                            "value": -85.0
                           },
                           {
                             "frame": 50,
-                            "value": -55.0
+                            "value": -85.0
+                          },
+                          {
+                            "frame": 55,
+                            "value": -85.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": 45.0
                           },
                           {
                             "frame": 60,
-                            "value": 6.0
+                            "value": 105.0
                           },
                           {
                             "frame": 66,
-                            "value": 0.0
+                            "value": 100.0
                           }
                         ]
                       }
@@ -2814,16 +2794,16 @@
               ]
             },
             {
-              "id": 224,
-              "name": "Arm left back",
+              "id": 242,
+              "name": "Arm right back",
               "kind": "Normal",
               "visible": true,
               "locked": false,
               "outline": false,
               "color": {
-                "r": 1.0,
-                "g": 0.5411765,
-                "b": 0.39607844,
+                "r": 0.3019608,
+                "g": 0.8156863,
+                "b": 0.88235295,
                 "a": 1.0
               },
               "keyframes": [
@@ -2832,7 +2812,7 @@
                   "duration": 90,
                   "elements": [
                     {
-                      "id": 229,
+                      "id": 247,
                       "name": "",
                       "transform": {
                         "m": [
@@ -2840,8 +2820,8 @@
                           0.0,
                           0.0,
                           1.0,
-                          66.0,
-                          116.0
+                          274.0,
+                          173.5
                         ]
                       },
                       "color": {
@@ -2856,12 +2836,12 @@
                       },
                       "kind": {
                         "Symbol": {
-                          "symbol": 227,
+                          "symbol": 245,
                           "loop_mode": "Loop",
                           "first_frame": 0,
                           "pivot": {
-                            "x": -46.0,
-                            "y": 38.0
+                            "x": -14.0,
+                            "y": -15.5
                           }
                         }
                       }
@@ -2869,111 +2849,87 @@
                   ],
                   "tween": null,
                   "motion": {
-                    "target": 229,
+                    "target": 247,
                     "tracks": [
                       {
                         "property": "y",
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 116.0,
-                            "ease": {
-                              "CubicBezier": [
-                                0.37,
-                                0.0,
-                                0.63,
-                                1.0
-                              ]
-                            }
+                            "value": 173.5
                           },
                           {
                             "frame": 38,
-                            "value": 116.0,
-                            "ease": {
-                              "CubicBezier": [
-                                0.37,
-                                0.0,
-                                0.63,
-                                1.0
-                              ]
-                            }
+                            "value": 173.5
                           },
                           {
                             "frame": 45,
-                            "value": 102.0,
-                            "ease": {
-                              "CubicBezier": [
-                                0.37,
-                                0.0,
-                                0.63,
-                                1.0
-                              ]
-                            }
+                            "value": 159.5
                           },
                           {
                             "frame": 52,
-                            "value": 116.0,
-                            "ease": {
-                              "CubicBezier": [
-                                0.37,
-                                0.0,
-                                0.63,
-                                1.0
-                              ]
-                            }
+                            "value": 173.5
                           },
                           {
                             "frame": 68,
-                            "value": 116.0
+                            "value": 173.5
                           },
                           {
                             "frame": 75,
-                            "value": 96.0
+                            "value": 153.5
                           },
                           {
                             "frame": 82,
-                            "value": 120.0
+                            "value": 177.5
                           },
                           {
                             "frame": 87,
-                            "value": 116.0
+                            "value": 173.5
                           }
                         ]
                       },
                       {
-                        "property": "rotation",
+                        "property": "scale_x",
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 0.0,
-                            "ease": {
-                              "CubicBezier": [
-                                0.37,
-                                0.0,
-                                0.63,
-                                1.0
-                              ]
-                            }
+                            "value": 100.0
                           },
                           {
                             "frame": 28,
-                            "value": 0.0
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 32,
+                            "value": 45.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": -85.0
                           },
                           {
                             "frame": 40,
-                            "value": 55.0
+                            "value": -85.0
                           },
                           {
                             "frame": 50,
-                            "value": 55.0
+                            "value": -85.0
+                          },
+                          {
+                            "frame": 55,
+                            "value": -85.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": 45.0
                           },
                           {
                             "frame": 60,
-                            "value": -6.0
+                            "value": 105.0
                           },
                           {
                             "frame": 66,
-                            "value": 0.0
+                            "value": 100.0
                           }
                         ]
                       }
@@ -9811,8 +9767,234 @@
             }
           ]
         }
+      },
+      {
+        "id": 239,
+        "name": "Glasses arm out left",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 240,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 237,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 92,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.11372549,
+                              "g": 0.36862746,
+                              "b": 0.6117647,
+                              "a": 1.0
+                            },
+                            "width": 15.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 238,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 93,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.25882354,
+                              "g": 0.64705884,
+                              "b": 0.9607843,
+                              "a": 1.0
+                            },
+                            "width": 8.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 245,
+        "name": "Glasses arm out right",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 246,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 243,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 94,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.11372549,
+                              "g": 0.36862746,
+                              "b": 0.6117647,
+                              "a": 1.0
+                            },
+                            "width": 15.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 244,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 95,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.25882354,
+                              "g": 0.64705884,
+                              "b": 0.9607843,
+                              "a": 1.0
+                            },
+                            "width": 8.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
       }
     ],
-    "next_id": 236
+    "next_id": 248
   }
 }

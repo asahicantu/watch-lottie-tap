@@ -4368,6 +4368,45 @@
                     }
                   ],
                   "tween": null,
+                  "motion": {
+                    "target": 272,
+                    "tracks": [
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 3,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 7,
+                            "value": 30.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 3,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 7,
+                            "value": 30.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
                   "label": ""
                 },
                 {
