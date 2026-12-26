@@ -756,7 +756,7 @@ critter("actions/smile", 0xFFAED581),
 - **Chosen rig:** parented layers. The bones trial failed both the size and the face. It was not measured again with the simplified drawing, because the face alone rules it out.
 - **Rungs of the size ladder used:** 1 (keys that change nothing, and all scaling and turning of torso, head and hair, removed; no parent had to go): 228,729 bytes. Then 5, taken before 2 to 4 because it costs the owner no movable part (shapes of one style joined into one path, two finger outlines simplified): 154,657 bytes. Then part of 3 (resting and raised lower lids are two swapped symbols, not one stretched symbol) and fewer upper-arm keys: 145,879 bytes. Rungs 2 and 4 were not needed.
 - **Anything a later scene must know:**
-  - "/" works in scene names. Export ranges since Task 6: `rig/girl` 0-89, `rig/boy` 90-179, `feelings/happy` 180-269, `feelings/sad` 270-359, `feelings/angry` 360-449, `feelings/scared` 450-539. New scenes go last.
+  - "/" works in scene names. Export ranges since Task 6: `rig/girl` 0-89, `rig/boy` 90-179, `feelings/happy` 180-269, `feelings/sad` 270-359, `feelings/angry` 360-449, `feelings/scared` 450-539, `feelings/surprised` 540-629. New scenes go last.
   - **`scene.duplicate` drops every layer parent,** and the parts fly to a corner. Right after duplicating, set them again with `layer.set_parent` and `"keep": false`: Head and both upper arms to Torso; each forearm to its upper arm; brows, lids, pupils, mouth, Hair back (and Blush) to Head. Frame 0 must then look like `rig/girl`.
   - **What makes the file big.** Every shape becomes its own exported layer, about 0.6-1 KB when still. Moving a part by x and y only is cheap (about 1 KB a shape). Turning a parent writes the position of every shape under it frame by frame (3-6 KB a shape). Turning is allowed, but the full set in `happy` (Head and Torso turning for most of the scene) cost about 94,000 bytes and leaves about 10,000 spare. A scene that also needs tears or sweat should turn less: keep Head and Torso still for part of the scene, or turn one of them only. Turning Torso also writes out everything on Head. Scaling anything with an outline is the worst (10-37 KB a shape): never scale Torso, Head, Hair back, legs, brows or lids.
   - Give a child and its parent keys on the same frames with the same ease, or keep one of them still. Otherwise the motion is written frame by frame.
@@ -804,7 +804,7 @@ critter("actions/smile", 0xFFAED581),
 *Added by Task 8 ("scared", the boy):*
 
 - **Size:** `feelings/scared` is **209,568 bytes** (59 exported layers). The shiver is about 25 x keys on Torso; every part that follows Torso gets them too. Torso (-5 degrees) and Head hold their tilt from 19 to 66 or longer.
-- **New symbols.** `Boy`: `Boy forearm left fist`, `Boy forearm right fist`, `Boy brow left scared`, `Boy brow right scared`, `Boy upper lids wide` (only a lash line above the eye, no skin). `Shared` > `Face`: `Pupils brown small`, `Mouth wavy 1`, `Mouth wavy 2` (the same wave the other way up: swap them for a tremble). `Shared`: `Sweat drop`. The girl has no small pupils or wide lids yet.
+- **New symbols.** `Boy`: `Boy forearm left fist`, `Boy forearm right fist`, `Boy brow left scared`, `Boy brow right scared`, `Boy upper lids wide` (only a lash line above the eye, no skin). `Shared` > `Face`: `Pupils brown small`, `Mouth wavy 1`, `Mouth wavy 2` (the same wave the other way up: swap them for a tremble). `Shared`: `Sweat drop`.
 - **Hands in front of the mouth, elbows outwards:** the head goes down between the shoulders, not only the hands up. Values that work, in the parent's coordinates: Head y -67.5, upper arms y -25.5 and rotation -4 / 4, forearms (fists) rotation -142 / 142. The sleeves then just touch the lower rim of the eyes: a Head lower than -66 covers them.
 - With the mouth hidden, the nose line can look like a small smile. Keep the fists close under it and let the brows and wide eyes speak.
 - Small pupils at y 5.5 may move 3.2 px sideways and still show white all round.
@@ -814,6 +814,17 @@ critter("actions/smile", 0xFFAED581),
 - **Turning a leg can split x and y** in the export although all its keys are on the same frames, because the turn moves a shape up by a fraction of a pixel. A y key of about half a pixel on the same frames cured it.
 - A screenshot taken straight after loading can be black even when the file is fine. Wait about 1.5 seconds in `browser_evaluate` first, then look for `"s":true` as well.
 - Playwright saves only inside `app/release` or its `.playwright-mcp` folder in this setup; move the pictures afterwards.
+
+*Added by Task 9 ("surprised", the girl):*
+
+- **Size:** `feelings/surprised` is **237,152 bytes** (79 exported layers, no extra scene layers). Torso and legs only move and never turn, except the legs in the jump; Head turns at 0-15 and 79-89 and is straight in between.
+- **New symbols.** `Girl`: `Girl forearm left hand on cheek`, `Girl forearm right hand on cheek`. `Shared` > `Face`: `Brow left surprised`, `Brow right surprised`, `Upper lids wide`, `Pupils green medium`, `Mouth O tall`, `Mouth O small`. The hands, brows and lids carry her skin and hair colour: for the boy, duplicate them into `Boy` and recolour.
+- **Hands on the cheeks:** the older open hand continues the line of the forearm, so it lands beside the mouth and looks like shouting. The new forearm is bent at the wrist, so the fingers point up beside the eyes. Rotation: upper arms 55 / -55, forearms 143.6 / -143.6, with Head y about -84 to -86.
+- **Letting go of the cheeks:** drop the upper arms first (55 to 18 in 5 frames), so the hands leave downwards. With the elbows still up they pass the ears (looks like covering them), and open hands held out at the sides look like a shrug: use the loose hand from there on.
+- **Round high brows** rest at y -21.5. That is as high as they go under the fringe.
+- `Pupils green medium` leaves white all round without the fear that tiny pupils show. Put them in together with the wide lids and the tall mouth in one frame: the sudden change is the surprise.
+- Her large pupils have little room beside them. Looking down to one side: x -2.3, y 8.3, with the upper lids at y -7.2. Further out the iris runs over the rim when the head is tilted.
+- A slow move of 1 px in 10 frames does not show at 120 px. A breath needs 4-5 px in 16 frames, a sway about 2 px with a small head turn.
 
 **Size ladder.** Use it only when a file is over 300,000 bytes. One rung at a time, exporting and measuring after each, and look again (P4) after each.
 1. Remove the parent from any layer that does not need to move in this scene, and remove keys that change nothing.

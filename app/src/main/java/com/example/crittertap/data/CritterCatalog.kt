@@ -144,6 +144,7 @@ object CritterCatalog {
         critter("feelings/sad", 0xFF64B5F6),
         critter("feelings/angry", 0xFFFF6B5E),
         critter("feelings/scared", 0xFFB39DDB),
+        critter("feelings/surprised", 0xFFFFB74D),
     )
     private val things: List<Critter> = listOf()
     private val actions: List<Critter> = listOf()
