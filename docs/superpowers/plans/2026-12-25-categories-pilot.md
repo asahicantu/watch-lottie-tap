@@ -820,7 +820,7 @@ critter("actions/smile", 0xFFAED581),
 - **Size:** `feelings/surprised` is **237,152 bytes** (79 exported layers, no extra scene layers). Torso and legs only move and never turn, except the legs in the jump; Head turns at 0-15 and 79-89 and is straight in between.
 - **New symbols.** `Girl`: `Girl forearm left hand on cheek`, `Girl forearm right hand on cheek`. `Shared` > `Face`: `Brow left surprised`, `Brow right surprised`, `Upper lids wide`, `Pupils green medium`, `Mouth O tall`, `Mouth O small`. The hands, brows and lids carry her skin and hair colour: for the boy, duplicate them into `Boy` and recolour.
 - **Hands on the cheeks:** the older open hand continues the line of the forearm, so it lands beside the mouth and looks like shouting. The new forearm is bent at the wrist, so the fingers point up beside the eyes. Rotation: upper arms 55 / -55, forearms 143.6 / -143.6, with Head y about -84 to -86.
-- **Letting go of the cheeks:** drop the upper arms first (55 to 18 in 5 frames), so the hands leave downwards. With the elbows still up they pass the ears (looks like covering them), and open hands held out at the sides look like a shrug: use the loose hand from there on.
+- **Letting go of the cheeks:** drop the upper arms first (55 to 8 in 3 frames, 74-77), so the hands leave downwards, and spread the opening of the forearms over 76-80 (135, 104, 63.5, 37.5, 24). The hand then moves at most about 30 px per frame. Opening them in one frame is a jump. With the elbows still up they pass the ears (looks like covering them), and open hands held out at the sides look like a shrug: use the loose hand from there on.
 - **Round high brows** rest at y -21.5. That is as high as they go under the fringe.
 - `Pupils green medium` leaves white all round without the fear that tiny pupils show. Put them in together with the wide lids and the tall mouth in one frame: the sudden change is the surprise.
 - Her large pupils have little room beside them. Looking down to one side: x -2.3, y 8.3, with the upper lids at y -7.2. Further out the iris runs over the rim when the head is tilted.
@@ -869,7 +869,7 @@ critter("actions/smile", 0xFFAED581),
 
 *Added by Task 12b (the polish pass):*
 
-- **Sizes now:** `sad` 109,201, `angry` 235,755, `scared` 210,990, `surprised` 235,661, `cry` 254,615, `smile` 197,253 bytes. The sizes in the sections above are from before this pass.
+- **Sizes now:** `sad` 109,201, `angry` 235,755, `scared` 210,990, `surprised` 230,561, `cry` 254,615, `smile` 197,253 bytes. The sizes in the sections above are from before this pass.
 - **Taking fists away from the mouth:** lift the elbows outwards (upper arms 42 / -42) and fold the forearms a little further (-162 / 162) first. The fists then part instead of meeting. Hold the elbows out (39) until the fists are below the chest, then lower everything. Keep the frightened eyes until the fists are apart, and blink after that.
 - **Folding the arms:** bring one fist in higher than the other (forearms -110 and 138, upper arms 36 / -36). Two fists at one height look like pleading, two fists at the belt like a tummy ache.
 - **Pooled tears** need a strip of skin between the lash line and the water, and no white glint. Without them they look like half-open blue eyes.
