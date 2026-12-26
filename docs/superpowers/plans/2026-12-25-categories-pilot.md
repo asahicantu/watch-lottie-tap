@@ -771,16 +771,23 @@ critter("actions/smile", 0xFFAED581),
 
 *Added by Task 6 (the boy, "sad"):*
 
-- **Sizes:** `feelings/sad` is **102,121 bytes** (57 exported layers). Joining the two eye whites and the two cheeks took `feelings/happy` from 289,345 to **277,740 bytes** (69 layers) with no visible change. The symbols are now `Eye whites` and `Cheeks`, one instance of each inside the head.
+- **Sizes:** `feelings/sad` is **109,016 bytes** (52 exported layers). Joining the two eye whites and the two cheeks took `feelings/happy` from 289,345 to 277,740 bytes with no visible change; after the new `Lower lids` it is **276,704 bytes** (67 layers). The symbols are now `Eye whites` and `Cheeks`, one instance of each inside the head.
 - **Holding a tilt is cheap, changing it is not:** tilt, hold, tilt back. `sad` holds Torso at 2 degrees for the whole scene and Head at 7, turns Head only at 40-48 and 60-70, and does the sigh with y only. That version was 93,503 bytes. Letting both upper arms turn 3-4 degrees with the sigh added about 8,500.
-- **The boy:** `rig/boy` has the girl's layer names, joints and resting places. His own symbols are in `Boy`, including `Boy cheeks`, brows, upper lids and lower lids, because those carry skin or hair colour. Eye whites, pupils and mouths are the shared ones. Skin `#B97A4B` with outline `#7A4A2A`; neck `#A4683C`; nose and ear lines `#8A5330`; hair `#3A2A22` with outline `#1D1310` and highlights `#7A5642`; shirt outline `#17776B`; brows `#2A1C16`; lashes `#2A1A12`.
-- He has no open hands, closed lids, or raised or half lower lids yet. The shared or girl's ones have her skin colour: duplicate them into `Boy` and recolour before use. `Boy upper lids half` is the heavy, outward-sloping lid of `sad`; it can move by y from -14.4 to -4.8 without showing the top of the eye.
+- **The boy:** `rig/boy` has the girl's layer names, joints and resting places. His own symbols are in `Boy`, including `Boy cheeks`, brows, upper lids and lower lids, because those carry skin or hair colour. Eye whites and mouths are the shared ones. Pupils are `Pupils brown` for him and `Pupils green` for her, both in `Shared` > `Face`. Skin `#B97A4B` with outline `#7A4A2A`; neck `#A4683C`; nose and ear lines `#8A5330`; hair `#3A2A22` with outline `#1D1310` and highlights `#7A5642`; shirt outline `#17776B`; brows `#2A1C16`; lashes `#2A1A12`.
+- **Boy symbols that exist:** Boy head, hair back, torso, leg left/right, upper arm left/right, forearm left/right, cheeks, brow left/right, brow left/right sad, upper lids, upper lids half, upper lids closed, lower lids.
+- **Not drawn yet for him:** open hands, high brows, raised and half lower lids. The girl's or shared ones have her skin or hair colour: duplicate them into `Boy` and recolour before use.
+- `Boy upper lids half` is the heavy, outward-sloping lid of `sad`; it can move by y from -14.4 to -4 without showing the top of the eye. `Boy upper lids closed` stays at y -9.8, and a slow blink is half lid down, 4 frames closed, half lid up.
 - For the opposite child, a face symbol without skin or hair colour (a mouth) goes in `Shared` > `Face`. Lids and brows do not.
 - `draw.path` without `"stroke": null` draws the tool's own dark outline. Always give both `fill` and `stroke`.
 - `motion.set_ease` changes only the segment that holds `frame` (or the playhead), not the whole track. Call it once per segment, with a frame inside it.
-- `Lower lids` lower than about y 26 cut into the top of the cheeks.
+- `Lower lids` and `Boy lower lids` at rest (y 25.62) follow the round bottom of the eye from outside and cover nothing. Lower than about y 26 they cut into the top of the cheeks.
 - Pupils high under a half lid look like an eye-roll. For a pleading look up, raise the lids as well, so the big glint stays visible.
-- A swap of two mouths must change the shape of the line, not only move the lip by a pixel. The first tremble changed only about 27 pixels at 300 x 300 and could not be seen.
+- **Trembling lip:** upper line almost still, lower lip in three positions (`Mouth sad`, `Mouth sad tremble 1` up and right, `Mouth sad tremble 2` down and left with a sliver of dark), each held 2 or 3 frames in an uneven order. Meanwhile the body sinks 1 px, so nothing is frozen. Check it at 120 px: thin lines alone do not show there, the dark sliver does.
+- A red lower lip closed off by a line looks like painted lips. Keep the lip close to the skin colour.
+- Pupils move sideways at most about 4 px. At 6 the iris spills onto the skin.
+- "Scared" needs a new symbol with small pupils.
+- Hands reach the mouth only with the elbows outwards. With the elbows inwards the arms cross into an X.
+- `motion.split` copies the value at the cut into both parts. Before swapping the symbol of the middle part, set its own y.
 
 **Size ladder.** Use it only when a file is over 300,000 bytes. One rung at a time, exporting and measuring after each, and look again (P4) after each.
 1. Remove the parent from any layer that does not need to move in this scene, and remove keys that change nothing.
