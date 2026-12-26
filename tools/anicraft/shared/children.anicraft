@@ -410,6 +410,7 @@
     "M37 -3C23 -18 -1 -21 -17 -11C-27 -4 -33 6 -37 18C-29 15 -24 16 -19 21C-14 15 -8 13 -1 17C13 18 25 15 36 10L37 -3Z",
     "M-10 10.5C-18 10.5 -19 -0.5 -11 -1.5C-11 -10.5 3 -11.5 5 -4.5C12 -8.5 19 -0.5 14 4.5C17 9.5 11 11.5 7 10.5L-10 10.5Z",
     "M-11.5 5C-13.5 -2 -7.5 -8 -0.5 -8C7.5 -8 13.5 -3 12.5 5Q0.5 8 -11.5 5Z",
+    "M-44 0C-44 -9 44 -9 44 0C44 9 -44 9 -44 0Z",
     "M-13.5 9.5C-13.5 3.5 -16.5 -1.5 -18.5 -4.5C-11.5 -3.5 -7.5 -0.5 -5.5 2.5C-5.5 -3.5 -3.5 -8.5 0.5 -12.5C4.5 -7.5 5.5 -2.5 5.5 2.5C8.5 -1.5 12.5 -3.5 18.5 -4.5C15.5 -0.5 13.5 3.5 13.5 9.5Q0.5 12.5 -13.5 9.5Z",
     "M-17.5 0.25C-17.5 -4.25 -12.5 -4.75 -6.5 -4.75L8.5 -4.75C13.5 -4.75 17.5 -3.75 17.5 0.25C17.5 4.25 13.5 4.75 7.5 4.75L-9.5 4.75C-14.5 4.75 -17.5 3.75 -17.5 0.25Z",
     "M49.5 -0.5C48.5 -24.5 33.5 -40.5 5.5 -40.5C-28.5 -40.5 -49.5 -18.5 -47.5 9.5C-46.5 23.5 -41.5 33.5 -33.5 40.5",
@@ -71880,6 +71881,3411 @@
             }
           ]
         }
+      },
+      {
+        "name": "actions/jump",
+        "timeline": {
+          "layers": [
+            {
+              "id": 3427,
+              "name": "Upper arm near",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.7294118,
+                "g": 0.40784314,
+                "b": 0.78431374,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3447,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -4.0,
+                          -22.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2861,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3447,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 12.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 10,
+                            "value": 58.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 62.0
+                          },
+                          {
+                            "frame": 17,
+                            "value": 115.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 122.0
+                          },
+                          {
+                            "frame": 27,
+                            "value": 110.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 40.0
+                          },
+                          {
+                            "frame": 39,
+                            "value": 8.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 11.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 12.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 55,
+                            "value": 58.0
+                          },
+                          {
+                            "frame": 57,
+                            "value": 62.0
+                          },
+                          {
+                            "frame": 62,
+                            "value": 115.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": 122.0
+                          },
+                          {
+                            "frame": 72,
+                            "value": 110.0
+                          },
+                          {
+                            "frame": 78,
+                            "value": 40.0
+                          },
+                          {
+                            "frame": 84,
+                            "value": 8.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 11.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3437
+            },
+            {
+              "id": 3428,
+              "name": "Forearm near",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.8352941,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3448,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          27.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2864,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3448,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": -20.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": -25.0
+                          },
+                          {
+                            "frame": 17,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 27,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": -35.0
+                          },
+                          {
+                            "frame": 39,
+                            "value": -18.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": -18.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": -20.0
+                          },
+                          {
+                            "frame": 57,
+                            "value": -25.0
+                          },
+                          {
+                            "frame": 62,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 72,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 78,
+                            "value": -35.0
+                          },
+                          {
+                            "frame": 84,
+                            "value": -18.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3427
+            },
+            {
+              "id": 3429,
+              "name": "Brow left",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.7294118,
+                "g": 0.40784314,
+                "b": 0.78431374,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3449,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.9500001,
+                          0.0,
+                          0.0,
+                          0.95,
+                          -10.699997,
+                          -16.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 157,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3436
+            },
+            {
+              "id": 3430,
+              "name": "Brow right",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.8352941,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3450,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.9500001,
+                          0.0,
+                          0.0,
+                          0.95,
+                          30.699997,
+                          -16.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 160,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3436
+            },
+            {
+              "id": 3431,
+              "name": "Upper lids",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 41,
+                  "elements": [
+                    {
+                      "id": 3451,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.9500001,
+                          0.0,
+                          0.0,
+                          0.95,
+                          10.0,
+                          -9.050003
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 144,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 41,
+                  "duration": 3,
+                  "elements": [
+                    {
+                      "id": 3451,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.95000017,
+                          1.7763568e-15,
+                          0.0,
+                          0.95,
+                          10.0,
+                          -9.050003
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 208,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 44,
+                  "duration": 46,
+                  "elements": [
+                    {
+                      "id": 3451,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.9500001,
+                          0.0,
+                          0.0,
+                          0.95,
+                          10.0,
+                          -9.050003
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 144,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3436
+            },
+            {
+              "id": 3432,
+              "name": "Lower lids",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.41960785,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3452,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.9500001,
+                          0.0,
+                          0.0,
+                          0.95,
+                          10.0,
+                          24.599998
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 366,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3436
+            },
+            {
+              "id": 3433,
+              "name": "Pupils",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3453,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.9500001,
+                          0.0,
+                          0.0,
+                          0.95,
+                          11.5,
+                          7.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 154,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3436
+            },
+            {
+              "id": 3434,
+              "name": "Mouth",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.5411765,
+                "b": 0.39607844,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 14,
+                  "elements": [
+                    {
+                      "id": 3454,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.9500001,
+                          0.0,
+                          0.0,
+                          0.95,
+                          12.0,
+                          35.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 139,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 14,
+                  "duration": 22,
+                  "elements": [
+                    {
+                      "id": 3454,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.95000017,
+                          1.7763568e-15,
+                          0.0,
+                          0.95,
+                          12.000015,
+                          35.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 205,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 36,
+                  "duration": 23,
+                  "elements": [
+                    {
+                      "id": 3454,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.9500001,
+                          0.0,
+                          0.0,
+                          0.95,
+                          12.0,
+                          35.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 139,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 59,
+                  "duration": 22,
+                  "elements": [
+                    {
+                      "id": 3454,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.95000017,
+                          1.7763568e-15,
+                          0.0,
+                          0.95,
+                          12.000015,
+                          35.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 205,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 81,
+                  "duration": 9,
+                  "elements": [
+                    {
+                      "id": 3454,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.9500001,
+                          0.0,
+                          0.0,
+                          0.95,
+                          12.0,
+                          35.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 139,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3436
+            },
+            {
+              "id": 3435,
+              "name": "Pigtail near",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3455,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -34.0,
+                          -22.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2855,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3455,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": -38.0
+                          },
+                          {
+                            "frame": 11,
+                            "value": -28.0
+                          },
+                          {
+                            "frame": 16,
+                            "value": -60.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": -20.0
+                          },
+                          {
+                            "frame": 28,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": -55.0
+                          },
+                          {
+                            "frame": 38,
+                            "value": -30.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": -38.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": -38.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": -28.0
+                          },
+                          {
+                            "frame": 61,
+                            "value": -60.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": -20.0
+                          },
+                          {
+                            "frame": 73,
+                            "value": 30.0
+                          },
+                          {
+                            "frame": 78,
+                            "value": -55.0
+                          },
+                          {
+                            "frame": 83,
+                            "value": -30.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": -38.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3436
+            },
+            {
+              "id": 3436,
+              "name": "Head",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.3019608,
+                "g": 0.8156863,
+                "b": 0.88235295,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3456,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          4.0,
+                          -82.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2852,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3456,
+                    "tracks": [
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": -82.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": -78.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": -80.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": -83.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": -85.0
+                          },
+                          {
+                            "frame": 32,
+                            "value": -76.0
+                          },
+                          {
+                            "frame": 39,
+                            "value": -83.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": -82.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": -82.0
+                          },
+                          {
+                            "frame": 57,
+                            "value": -78.0
+                          },
+                          {
+                            "frame": 60,
+                            "value": -80.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": -83.0
+                          },
+                          {
+                            "frame": 74,
+                            "value": -85.0
+                          },
+                          {
+                            "frame": 77,
+                            "value": -76.0
+                          },
+                          {
+                            "frame": 84,
+                            "value": -83.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": -82.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": -5.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": -5.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3437
+            },
+            {
+              "id": 3437,
+              "name": "Torso",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.8352941,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3457,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.79695576,
+                          0.06972459,
+                          -0.06972459,
+                          0.79695576,
+                          150.0,
+                          180.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2858,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3457,
+                    "tracks": [
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 180.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 10,
+                            "value": 198.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 199.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.0,
+                                0.67,
+                                0.33
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 15,
+                            "value": 176.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.67,
+                                0.67,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 22,
+                            "value": 127.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.0,
+                                0.67,
+                                0.33
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 29,
+                            "value": 177.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.67,
+                                0.67,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 32,
+                            "value": 197.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 39,
+                            "value": 177.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 44,
+                            "value": 180.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 180.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 55,
+                            "value": 198.0
+                          },
+                          {
+                            "frame": 57,
+                            "value": 199.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.0,
+                                0.67,
+                                0.33
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 60,
+                            "value": 176.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.67,
+                                0.67,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 67,
+                            "value": 127.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.0,
+                                0.67,
+                                0.33
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 74,
+                            "value": 177.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.67,
+                                0.67,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 77,
+                            "value": 197.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 84,
+                            "value": 177.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 89,
+                            "value": 180.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 3438,
+              "name": "Thigh near",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.3019608,
+                "g": 0.8156863,
+                "b": 0.88235295,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3458,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -2.0,
+                          36.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2867,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3458,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": -16.1
+                          },
+                          {
+                            "frame": 6,
+                            "value": -43.1
+                          },
+                          {
+                            "frame": 10,
+                            "value": -50.4
+                          },
+                          {
+                            "frame": 12,
+                            "value": -51.3
+                          },
+                          {
+                            "frame": 14,
+                            "value": -38.4
+                          },
+                          {
+                            "frame": 15,
+                            "value": -23.4
+                          },
+                          {
+                            "frame": 17,
+                            "value": -15.2
+                          },
+                          {
+                            "frame": 22,
+                            "value": -13.5
+                          },
+                          {
+                            "frame": 26,
+                            "value": -28.4
+                          },
+                          {
+                            "frame": 29,
+                            "value": -3.5
+                          },
+                          {
+                            "frame": 30,
+                            "value": -37.3
+                          },
+                          {
+                            "frame": 32,
+                            "value": -49.4
+                          },
+                          {
+                            "frame": 35,
+                            "value": -39.2
+                          },
+                          {
+                            "frame": 39,
+                            "value": -3.5
+                          },
+                          {
+                            "frame": 44,
+                            "value": -14.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": -16.1
+                          },
+                          {
+                            "frame": 51,
+                            "value": -43.1
+                          },
+                          {
+                            "frame": 55,
+                            "value": -50.4
+                          },
+                          {
+                            "frame": 57,
+                            "value": -51.3
+                          },
+                          {
+                            "frame": 59,
+                            "value": -38.4
+                          },
+                          {
+                            "frame": 60,
+                            "value": -23.4
+                          },
+                          {
+                            "frame": 62,
+                            "value": -15.2
+                          },
+                          {
+                            "frame": 67,
+                            "value": -13.5
+                          },
+                          {
+                            "frame": 71,
+                            "value": -28.4
+                          },
+                          {
+                            "frame": 74,
+                            "value": -3.5
+                          },
+                          {
+                            "frame": 75,
+                            "value": -37.3
+                          },
+                          {
+                            "frame": 77,
+                            "value": -49.4
+                          },
+                          {
+                            "frame": 80,
+                            "value": -39.2
+                          },
+                          {
+                            "frame": 84,
+                            "value": -3.5
+                          },
+                          {
+                            "frame": 89,
+                            "value": -14.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3437
+            },
+            {
+              "id": 3439,
+              "name": "Shin near",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.5411765,
+                "b": 0.39607844,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3459,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          27.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2870,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3459,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 32.7
+                          },
+                          {
+                            "frame": 6,
+                            "value": 95.8
+                          },
+                          {
+                            "frame": 10,
+                            "value": 117.6
+                          },
+                          {
+                            "frame": 12,
+                            "value": 120.8
+                          },
+                          {
+                            "frame": 14,
+                            "value": 83.8
+                          },
+                          {
+                            "frame": 15,
+                            "value": 48.8
+                          },
+                          {
+                            "frame": 17,
+                            "value": 37.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 97.8
+                          },
+                          {
+                            "frame": 26,
+                            "value": 67.5
+                          },
+                          {
+                            "frame": 29,
+                            "value": 4.9
+                          },
+                          {
+                            "frame": 30,
+                            "value": 81.0
+                          },
+                          {
+                            "frame": 32,
+                            "value": 114.2
+                          },
+                          {
+                            "frame": 35,
+                            "value": 85.7
+                          },
+                          {
+                            "frame": 39,
+                            "value": 4.9
+                          },
+                          {
+                            "frame": 44,
+                            "value": 28.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 32.7
+                          },
+                          {
+                            "frame": 51,
+                            "value": 95.8
+                          },
+                          {
+                            "frame": 55,
+                            "value": 117.6
+                          },
+                          {
+                            "frame": 57,
+                            "value": 120.8
+                          },
+                          {
+                            "frame": 59,
+                            "value": 83.8
+                          },
+                          {
+                            "frame": 60,
+                            "value": 48.8
+                          },
+                          {
+                            "frame": 62,
+                            "value": 37.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": 97.8
+                          },
+                          {
+                            "frame": 71,
+                            "value": 67.5
+                          },
+                          {
+                            "frame": 74,
+                            "value": 4.9
+                          },
+                          {
+                            "frame": 75,
+                            "value": 81.0
+                          },
+                          {
+                            "frame": 77,
+                            "value": 114.2
+                          },
+                          {
+                            "frame": 80,
+                            "value": 85.7
+                          },
+                          {
+                            "frame": 84,
+                            "value": 4.9
+                          },
+                          {
+                            "frame": 89,
+                            "value": 28.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3438
+            },
+            {
+              "id": 3440,
+              "name": "Shoe near",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3460,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          24.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2873,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3460,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": -21.6
+                          },
+                          {
+                            "frame": 6,
+                            "value": -57.7
+                          },
+                          {
+                            "frame": 10,
+                            "value": -72.2
+                          },
+                          {
+                            "frame": 12,
+                            "value": -74.5
+                          },
+                          {
+                            "frame": 14,
+                            "value": -50.4
+                          },
+                          {
+                            "frame": 15,
+                            "value": -0.4
+                          },
+                          {
+                            "frame": 17,
+                            "value": 18.2
+                          },
+                          {
+                            "frame": 22,
+                            "value": -39.3
+                          },
+                          {
+                            "frame": 26,
+                            "value": -29.2
+                          },
+                          {
+                            "frame": 29,
+                            "value": -6.4
+                          },
+                          {
+                            "frame": 30,
+                            "value": -48.7
+                          },
+                          {
+                            "frame": 32,
+                            "value": -69.8
+                          },
+                          {
+                            "frame": 35,
+                            "value": -51.5
+                          },
+                          {
+                            "frame": 39,
+                            "value": -6.4
+                          },
+                          {
+                            "frame": 44,
+                            "value": -19.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": -21.6
+                          },
+                          {
+                            "frame": 51,
+                            "value": -57.7
+                          },
+                          {
+                            "frame": 55,
+                            "value": -72.2
+                          },
+                          {
+                            "frame": 57,
+                            "value": -74.5
+                          },
+                          {
+                            "frame": 59,
+                            "value": -50.4
+                          },
+                          {
+                            "frame": 60,
+                            "value": -0.4
+                          },
+                          {
+                            "frame": 62,
+                            "value": 18.2
+                          },
+                          {
+                            "frame": 67,
+                            "value": -39.3
+                          },
+                          {
+                            "frame": 71,
+                            "value": -29.2
+                          },
+                          {
+                            "frame": 74,
+                            "value": -6.4
+                          },
+                          {
+                            "frame": 75,
+                            "value": -48.7
+                          },
+                          {
+                            "frame": 77,
+                            "value": -69.8
+                          },
+                          {
+                            "frame": 80,
+                            "value": -51.5
+                          },
+                          {
+                            "frame": 84,
+                            "value": -6.4
+                          },
+                          {
+                            "frame": 89,
+                            "value": -19.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3439
+            },
+            {
+              "id": 3441,
+              "name": "Thigh far",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.41960785,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3461,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          4.0,
+                          36.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2882,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3461,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": -28.0
+                          },
+                          {
+                            "frame": 6,
+                            "value": -58.7
+                          },
+                          {
+                            "frame": 10,
+                            "value": -70.3
+                          },
+                          {
+                            "frame": 12,
+                            "value": -72.1
+                          },
+                          {
+                            "frame": 14,
+                            "value": -52.6
+                          },
+                          {
+                            "frame": 15,
+                            "value": -35.5
+                          },
+                          {
+                            "frame": 17,
+                            "value": -17.7
+                          },
+                          {
+                            "frame": 22,
+                            "value": -39.8
+                          },
+                          {
+                            "frame": 26,
+                            "value": -33.8
+                          },
+                          {
+                            "frame": 29,
+                            "value": -13.3
+                          },
+                          {
+                            "frame": 30,
+                            "value": -51.1
+                          },
+                          {
+                            "frame": 32,
+                            "value": -68.5
+                          },
+                          {
+                            "frame": 35,
+                            "value": -53.5
+                          },
+                          {
+                            "frame": 39,
+                            "value": -13.3
+                          },
+                          {
+                            "frame": 44,
+                            "value": -25.5
+                          },
+                          {
+                            "frame": 45,
+                            "value": -28.0
+                          },
+                          {
+                            "frame": 51,
+                            "value": -58.7
+                          },
+                          {
+                            "frame": 55,
+                            "value": -70.3
+                          },
+                          {
+                            "frame": 57,
+                            "value": -72.1
+                          },
+                          {
+                            "frame": 59,
+                            "value": -52.6
+                          },
+                          {
+                            "frame": 60,
+                            "value": -35.5
+                          },
+                          {
+                            "frame": 62,
+                            "value": -17.7
+                          },
+                          {
+                            "frame": 67,
+                            "value": -39.8
+                          },
+                          {
+                            "frame": 71,
+                            "value": -33.8
+                          },
+                          {
+                            "frame": 74,
+                            "value": -13.3
+                          },
+                          {
+                            "frame": 75,
+                            "value": -51.1
+                          },
+                          {
+                            "frame": 77,
+                            "value": -68.5
+                          },
+                          {
+                            "frame": 80,
+                            "value": -53.5
+                          },
+                          {
+                            "frame": 84,
+                            "value": -13.3
+                          },
+                          {
+                            "frame": 89,
+                            "value": -25.5
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3437
+            },
+            {
+              "id": 3442,
+              "name": "Shin far",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3462,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          27.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2885,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3462,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 35.4
+                          },
+                          {
+                            "frame": 6,
+                            "value": 96.6
+                          },
+                          {
+                            "frame": 10,
+                            "value": 118.1
+                          },
+                          {
+                            "frame": 12,
+                            "value": 121.3
+                          },
+                          {
+                            "frame": 14,
+                            "value": 84.8
+                          },
+                          {
+                            "frame": 15,
+                            "value": 50.7
+                          },
+                          {
+                            "frame": 17,
+                            "value": 31.9
+                          },
+                          {
+                            "frame": 22,
+                            "value": 98.0
+                          },
+                          {
+                            "frame": 26,
+                            "value": 56.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 4.9
+                          },
+                          {
+                            "frame": 30,
+                            "value": 82.0
+                          },
+                          {
+                            "frame": 32,
+                            "value": 114.9
+                          },
+                          {
+                            "frame": 35,
+                            "value": 86.7
+                          },
+                          {
+                            "frame": 39,
+                            "value": 4.9
+                          },
+                          {
+                            "frame": 44,
+                            "value": 30.3
+                          },
+                          {
+                            "frame": 45,
+                            "value": 35.4
+                          },
+                          {
+                            "frame": 51,
+                            "value": 96.6
+                          },
+                          {
+                            "frame": 55,
+                            "value": 118.1
+                          },
+                          {
+                            "frame": 57,
+                            "value": 121.3
+                          },
+                          {
+                            "frame": 59,
+                            "value": 84.8
+                          },
+                          {
+                            "frame": 60,
+                            "value": 50.7
+                          },
+                          {
+                            "frame": 62,
+                            "value": 31.9
+                          },
+                          {
+                            "frame": 67,
+                            "value": 98.0
+                          },
+                          {
+                            "frame": 71,
+                            "value": 56.0
+                          },
+                          {
+                            "frame": 74,
+                            "value": 4.9
+                          },
+                          {
+                            "frame": 75,
+                            "value": 82.0
+                          },
+                          {
+                            "frame": 77,
+                            "value": 114.9
+                          },
+                          {
+                            "frame": 80,
+                            "value": 86.7
+                          },
+                          {
+                            "frame": 84,
+                            "value": 4.9
+                          },
+                          {
+                            "frame": 89,
+                            "value": 30.3
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3441
+            },
+            {
+              "id": 3443,
+              "name": "Shoe far",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.8352941,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3463,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          24.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2888,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3463,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": -12.4
+                          },
+                          {
+                            "frame": 6,
+                            "value": -42.9
+                          },
+                          {
+                            "frame": 10,
+                            "value": -52.8
+                          },
+                          {
+                            "frame": 12,
+                            "value": -54.2
+                          },
+                          {
+                            "frame": 14,
+                            "value": -37.3
+                          },
+                          {
+                            "frame": 15,
+                            "value": 9.8
+                          },
+                          {
+                            "frame": 17,
+                            "value": 20.7
+                          },
+                          {
+                            "frame": 22,
+                            "value": -28.2
+                          },
+                          {
+                            "frame": 26,
+                            "value": -19.3
+                          },
+                          {
+                            "frame": 29,
+                            "value": 3.4
+                          },
+                          {
+                            "frame": 30,
+                            "value": -35.9
+                          },
+                          {
+                            "frame": 32,
+                            "value": -51.4
+                          },
+                          {
+                            "frame": 35,
+                            "value": -38.2
+                          },
+                          {
+                            "frame": 39,
+                            "value": 3.4
+                          },
+                          {
+                            "frame": 44,
+                            "value": -9.8
+                          },
+                          {
+                            "frame": 45,
+                            "value": -12.4
+                          },
+                          {
+                            "frame": 51,
+                            "value": -42.9
+                          },
+                          {
+                            "frame": 55,
+                            "value": -52.8
+                          },
+                          {
+                            "frame": 57,
+                            "value": -54.2
+                          },
+                          {
+                            "frame": 59,
+                            "value": -37.3
+                          },
+                          {
+                            "frame": 60,
+                            "value": 9.8
+                          },
+                          {
+                            "frame": 62,
+                            "value": 20.7
+                          },
+                          {
+                            "frame": 67,
+                            "value": -28.2
+                          },
+                          {
+                            "frame": 71,
+                            "value": -19.3
+                          },
+                          {
+                            "frame": 74,
+                            "value": 3.4
+                          },
+                          {
+                            "frame": 75,
+                            "value": -35.9
+                          },
+                          {
+                            "frame": 77,
+                            "value": -51.4
+                          },
+                          {
+                            "frame": 80,
+                            "value": -38.2
+                          },
+                          {
+                            "frame": 84,
+                            "value": 3.4
+                          },
+                          {
+                            "frame": 89,
+                            "value": -9.8
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3442
+            },
+            {
+              "id": 3444,
+              "name": "Upper arm far",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.7294118,
+                "g": 0.40784314,
+                "b": 0.78431374,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3464,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          9.0,
+                          -22.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2876,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3464,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": -2.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 10,
+                            "value": 43.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 46.0
+                          },
+                          {
+                            "frame": 17,
+                            "value": -112.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": -120.0
+                          },
+                          {
+                            "frame": 27,
+                            "value": -108.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": -30.0
+                          },
+                          {
+                            "frame": 39,
+                            "value": -1.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": -2.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": -2.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 55,
+                            "value": 43.0
+                          },
+                          {
+                            "frame": 57,
+                            "value": 46.0
+                          },
+                          {
+                            "frame": 62,
+                            "value": -112.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": -120.0
+                          },
+                          {
+                            "frame": 72,
+                            "value": -108.0
+                          },
+                          {
+                            "frame": 78,
+                            "value": -30.0
+                          },
+                          {
+                            "frame": 84,
+                            "value": -1.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": -2.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3437
+            },
+            {
+              "id": 3445,
+              "name": "Forearm far",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.3019608,
+                "g": 0.8156863,
+                "b": 0.88235295,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3465,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          27.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2879,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3465,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": -20.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3444
+            },
+            {
+              "id": 3446,
+              "name": "Pigtail far",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.5411765,
+                "b": 0.39607844,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3466,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.9702958,
+                          0.2419219,
+                          -0.24192192,
+                          0.9702957,
+                          -12.0,
+                          -36.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 3130,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3466,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": -26.0
+                          },
+                          {
+                            "frame": 11,
+                            "value": -18.0
+                          },
+                          {
+                            "frame": 16,
+                            "value": -46.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": -8.0
+                          },
+                          {
+                            "frame": 28,
+                            "value": 36.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": -42.0
+                          },
+                          {
+                            "frame": 38,
+                            "value": -18.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": -26.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": -26.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": -18.0
+                          },
+                          {
+                            "frame": 61,
+                            "value": -46.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": -8.0
+                          },
+                          {
+                            "frame": 73,
+                            "value": 36.0
+                          },
+                          {
+                            "frame": 78,
+                            "value": -42.0
+                          },
+                          {
+                            "frame": 83,
+                            "value": -18.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": -26.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ],
+              "rig_parent": 3436
+            },
+            {
+              "id": 3485,
+              "name": "Dust right",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.41960785,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3486,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          182.0,
+                          254.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 3252,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3486,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 182.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 182.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 216.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 216.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 182.0
+                          },
+                          {
+                            "frame": 74,
+                            "value": 182.0
+                          },
+                          {
+                            "frame": 85,
+                            "value": 216.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 254.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 254.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 246.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 246.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 254.0
+                          },
+                          {
+                            "frame": 74,
+                            "value": 254.0
+                          },
+                          {
+                            "frame": 85,
+                            "value": 246.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "alpha",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 28,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 34,
+                            "value": 85.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 73,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 74,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 79,
+                            "value": 85.0
+                          },
+                          {
+                            "frame": 85,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 3483,
+              "name": "Dust left",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3484,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          122.0,
+                          254.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 3252,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3484,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 122.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 122.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 88.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 88.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 122.0
+                          },
+                          {
+                            "frame": 74,
+                            "value": 122.0
+                          },
+                          {
+                            "frame": 85,
+                            "value": 88.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 254.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 254.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 246.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 246.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 254.0
+                          },
+                          {
+                            "frame": 74,
+                            "value": 254.0
+                          },
+                          {
+                            "frame": 85,
+                            "value": 246.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "alpha",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 28,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 34,
+                            "value": 85.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 73,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 74,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 79,
+                            "value": 85.0
+                          },
+                          {
+                            "frame": 85,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 3488,
+              "name": "Shadow",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 3489,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          152.0,
+                          260.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 3467,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 3489,
+                    "tracks": [
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": 98.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.67,
+                                0.67,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 22,
+                            "value": 45.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.0,
+                                0.67,
+                                0.33
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 29,
+                            "value": 98.0
+                          },
+                          {
+                            "frame": 32,
+                            "value": 110.0
+                          },
+                          {
+                            "frame": 39,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 57,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 60,
+                            "value": 98.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.67,
+                                0.67,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 67,
+                            "value": 45.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.0,
+                                0.67,
+                                0.33
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 74,
+                            "value": 98.0
+                          },
+                          {
+                            "frame": 77,
+                            "value": 110.0
+                          },
+                          {
+                            "frame": 84,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": 100.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.67,
+                                0.67,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 22,
+                            "value": 60.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.0,
+                                0.67,
+                                0.33
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 29,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 60,
+                            "value": 100.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.67,
+                                0.67,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 67,
+                            "value": 60.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.33,
+                                0.0,
+                                0.67,
+                                0.33
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 74,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
       }
     ],
     "library": [
@@ -99047,6 +102453,78 @@
         }
       },
       {
+        "id": 3467,
+        "name": "Shadow soft",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 3468,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 3487,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 407,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.37254903,
+                              "g": 0.43529412,
+                              "b": 0.5882353,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
         "id": 3244,
         "name": "Ground tuft",
         "kind": "Graphic",
@@ -99095,7 +102573,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 407,
+                          "path": 408,
                           "fill": {
                             "Solid": {
                               "r": 0.4862745,
@@ -99175,7 +102653,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 408,
+                          "path": 409,
                           "fill": {
                             "Solid": {
                               "r": 0.84705883,
@@ -99255,7 +102733,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 409,
+                          "path": 410,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -99295,7 +102773,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 410,
+                          "path": 411,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -99342,7 +102820,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 411,
+                          "path": 412,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -99444,7 +102922,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 412,
+                          "path": 413,
                           "fill": {
                             "Solid": {
                               "r": 0.5411765,
@@ -99491,7 +102969,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 413,
+                          "path": 414,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -99538,7 +103016,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 414,
+                          "path": 415,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -99578,7 +103056,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 415,
+                          "path": 416,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -99618,7 +103096,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 416,
+                          "path": 417,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -99691,7 +103169,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 417,
+                          "path": 418,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -99730,7 +103208,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 418,
+                          "path": 419,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -99803,7 +103281,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 419,
+                          "path": 420,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -99842,7 +103320,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 420,
+                          "path": 421,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -99915,7 +103393,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 419,
+                          "path": 420,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -99954,7 +103432,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 420,
+                          "path": 421,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -100139,7 +103617,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 421,
+                          "path": 422,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -100178,7 +103656,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 422,
+                          "path": 423,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -100218,7 +103696,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 423,
+                          "path": 424,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -100291,7 +103769,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 424,
+                          "path": 425,
                           "fill": {
                             "Solid": {
                               "r": 0.8039216,
@@ -100371,7 +103849,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 425,
+                          "path": 426,
                           "fill": {
                             "Solid": {
                               "r": 0.6117647,
@@ -100418,7 +103896,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 426,
+                          "path": 427,
                           "fill": {
                             "Solid": {
                               "r": 0.85882354,
@@ -100498,7 +103976,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 427,
+                          "path": 428,
                           "fill": {
                             "Solid": {
                               "r": 0.6117647,
@@ -100537,7 +104015,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 428,
+                          "path": 429,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -100577,7 +104055,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 429,
+                          "path": 430,
                           "fill": {
                             "Solid": {
                               "r": 0.23529412,
@@ -100657,7 +104135,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 430,
+                          "path": 431,
                           "fill": {
                             "Solid": {
                               "r": 0.6117647,
@@ -100704,7 +104182,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 431,
+                          "path": 432,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -100777,7 +104255,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 432,
+                          "path": 433,
                           "fill": {
                             "Solid": {
                               "r": 0.6117647,
@@ -100816,7 +104294,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 433,
+                          "path": 434,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -100856,7 +104334,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 434,
+                          "path": 435,
                           "fill": {
                             "Solid": {
                               "r": 0.13333334,
@@ -100936,7 +104414,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 435,
+                          "path": 436,
                           "fill": {
                             "Solid": {
                               "r": 0.9490196,
@@ -100983,7 +104461,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 436,
+                          "path": 437,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -101056,7 +104534,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 437,
+                          "path": 438,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -101103,7 +104581,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 438,
+                          "path": 439,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -101183,7 +104661,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 439,
+                          "path": 440,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -101222,7 +104700,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 440,
+                          "path": 441,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -101262,7 +104740,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 441,
+                          "path": 442,
                           "fill": {
                             "Solid": {
                               "r": 0.29411766,
@@ -101309,7 +104787,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 442,
+                          "path": 443,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -101382,7 +104860,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 443,
+                          "path": 444,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -101429,7 +104907,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 444,
+                          "path": 445,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -101502,7 +104980,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 445,
+                          "path": 446,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -101541,7 +105019,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 446,
+                          "path": 447,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -101581,7 +105059,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 447,
+                          "path": 448,
                           "fill": {
                             "Solid": {
                               "r": 0.16862746,
@@ -101628,7 +105106,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 448,
+                          "path": 449,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -101701,7 +105179,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 449,
+                          "path": 450,
                           "fill": {
                             "Solid": {
                               "r": 0.6431373,
@@ -101748,7 +105226,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 450,
+                          "path": 451,
                           "fill": {
                             "Solid": {
                               "r": 0.16862746,
@@ -101795,7 +105273,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 451,
+                          "path": 452,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -101835,7 +105313,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 452,
+                          "path": 453,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -101915,7 +105393,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 453,
+                          "path": 454,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -101962,7 +105440,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 454,
+                          "path": 455,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -102064,7 +105542,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 455,
+                          "path": 456,
                           "fill": {
                             "Solid": {
                               "r": 0.22745098,
@@ -102103,7 +105581,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 456,
+                          "path": 457,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -102143,7 +105621,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 457,
+                          "path": 458,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -102190,7 +105668,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 458,
+                          "path": 459,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -102230,7 +105708,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 459,
+                          "path": 460,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -102303,7 +105781,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 460,
+                          "path": 461,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -102373,7 +105851,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 461,
+                          "path": 462,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -102446,7 +105924,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 462,
+                          "path": 463,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -102485,7 +105963,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 463,
+                          "path": 464,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -102558,7 +106036,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 464,
+                          "path": 465,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -102597,7 +106075,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 465,
+                          "path": 466,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -102670,7 +106148,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 466,
+                          "path": 467,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -102709,7 +106187,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 467,
+                          "path": 468,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -102894,7 +106372,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 468,
+                          "path": 469,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -102933,7 +106411,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 469,
+                          "path": 470,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -103006,7 +106484,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 468,
+                          "path": 469,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -103045,7 +106523,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 469,
+                          "path": 470,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -103294,7 +106772,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 462,
+                          "path": 463,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -103333,7 +106811,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 463,
+                          "path": 464,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -103406,7 +106884,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 470,
+                          "path": 471,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -103445,7 +106923,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 471,
+                          "path": 472,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -103518,7 +106996,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 472,
+                          "path": 473,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -103557,7 +107035,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 473,
+                          "path": 474,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -103630,7 +107108,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 474,
+                          "path": 475,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -103669,7 +107147,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 475,
+                          "path": 476,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -103742,7 +107220,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 476,
+                          "path": 477,
                           "fill": {
                             "Solid": {
                               "r": 0.95686275,
@@ -103814,7 +107292,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 476,
+                          "path": 477,
                           "fill": {
                             "Solid": {
                               "r": 0.9098039,
@@ -103886,7 +107364,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 477,
+                          "path": 478,
                           "fill": {
                             "Solid": {
                               "r": 0.9098039,
@@ -103958,7 +107436,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 478,
+                          "path": 479,
                           "fill": {
                             "Solid": {
                               "r": 0.96862745,
@@ -104038,7 +107516,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 479,
+                          "path": 480,
                           "fill": {
                             "Solid": {
                               "r": 0.96862745,
@@ -104118,7 +107596,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 480,
+                          "path": 481,
                           "fill": {
                             "Solid": {
                               "r": 0.2901961,
@@ -104165,7 +107643,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 481,
+                          "path": 482,
                           "fill": {
                             "Solid": {
                               "r": 0.4862745,
@@ -104212,7 +107690,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 482,
+                          "path": 483,
                           "fill": {
                             "Solid": {
                               "r": 0.32941177,
@@ -104259,7 +107737,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 483,
+                          "path": 484,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -104332,7 +107810,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 484,
+                          "path": 485,
                           "fill": {
                             "Solid": {
                               "r": 0.95686275,
@@ -104379,7 +107857,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 485,
+                          "path": 486,
                           "fill": {
                             "Solid": {
                               "r": 0.9411765,
@@ -104426,7 +107904,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 486,
+                          "path": 487,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -104466,7 +107944,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 487,
+                          "path": 488,
                           "fill": {
                             "Solid": {
                               "r": 0.65882355,
@@ -104513,7 +107991,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 488,
+                          "path": 489,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -104560,7 +108038,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 489,
+                          "path": 490,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -104600,7 +108078,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 490,
+                          "path": 491,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -104647,7 +108125,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 491,
+                          "path": 492,
                           "fill": {
                             "Solid": {
                               "r": 0.95686275,
@@ -104694,7 +108172,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 492,
+                          "path": 493,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -104734,7 +108212,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 493,
+                          "path": 494,
                           "fill": {
                             "Solid": {
                               "r": 0.6039216,
@@ -104781,7 +108259,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 494,
+                          "path": 495,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -104854,7 +108332,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 495,
+                          "path": 496,
                           "fill": {
                             "Solid": {
                               "r": 0.96862745,
@@ -104934,7 +108412,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 496,
+                          "path": 497,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -104981,7 +108459,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 497,
+                          "path": 498,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -105028,7 +108506,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 498,
+                          "path": 499,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -105067,7 +108545,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 499,
+                          "path": 500,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -105107,7 +108585,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 500,
+                          "path": 501,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -105154,7 +108632,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 501,
+                          "path": 502,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -105194,7 +108672,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 502,
+                          "path": 503,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -105233,7 +108711,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 503,
+                          "path": 504,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -105306,7 +108784,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 504,
+                          "path": 505,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -105353,7 +108831,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 505,
+                          "path": 506,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -105400,7 +108878,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 506,
+                          "path": 507,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -105440,7 +108918,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 507,
+                          "path": 508,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -105487,7 +108965,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 508,
+                          "path": 509,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -105560,7 +109038,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 509,
+                          "path": 510,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -105607,7 +109085,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 510,
+                          "path": 511,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -105654,7 +109132,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 511,
+                          "path": 512,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -105694,7 +109172,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 512,
+                          "path": 513,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -105741,7 +109219,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 513,
+                          "path": 514,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -105814,7 +109292,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 514,
+                          "path": 515,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -105861,7 +109339,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 515,
+                          "path": 516,
                           "fill": {
                             "Solid": {
                               "r": 0.16862746,
@@ -105908,7 +109386,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 516,
+                          "path": 517,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -105948,7 +109426,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 517,
+                          "path": 518,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -105995,7 +109473,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 518,
+                          "path": 519,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -106068,7 +109546,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 519,
+                          "path": 520,
                           "fill": {
                             "Solid": {
                               "r": 0.8,
@@ -106115,7 +109593,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 520,
+                          "path": 521,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -106188,7 +109666,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 521,
+                          "path": 522,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -106235,7 +109713,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 522,
+                          "path": 523,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -106308,7 +109786,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 523,
+                          "path": 524,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -106355,7 +109833,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 524,
+                          "path": 525,
                           "fill": {
                             "Solid": {
                               "r": 0.16862746,
@@ -106402,7 +109880,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 525,
+                          "path": 526,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -106475,7 +109953,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 526,
+                          "path": 527,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -106522,7 +110000,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 527,
+                          "path": 528,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -106562,7 +110040,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 528,
+                          "path": 529,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -106609,7 +110087,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 529,
+                          "path": 530,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -106682,7 +110160,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 530,
+                          "path": 531,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -106729,7 +110207,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 531,
+                          "path": 532,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -106776,7 +110254,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 532,
+                          "path": 533,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -106816,7 +110294,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 533,
+                          "path": 534,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -106863,7 +110341,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 534,
+                          "path": 535,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -106936,7 +110414,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 535,
+                          "path": 536,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -106983,7 +110461,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 536,
+                          "path": 537,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -107030,7 +110508,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 537,
+                          "path": 538,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -107070,7 +110548,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 538,
+                          "path": 539,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -107117,7 +110595,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 539,
+                          "path": 540,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -107190,7 +110668,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 540,
+                          "path": 541,
                           "fill": {
                             "Solid": {
                               "r": 0.92941177,
@@ -107237,7 +110715,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 541,
+                          "path": 542,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -107284,7 +110762,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 542,
+                          "path": 543,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -107324,7 +110802,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 543,
+                          "path": 544,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -107397,7 +110875,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 544,
+                          "path": 545,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -107444,7 +110922,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 545,
+                          "path": 546,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -107491,7 +110969,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 546,
+                          "path": 547,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -107530,7 +111008,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 547,
+                          "path": 548,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -107570,7 +111048,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 548,
+                          "path": 549,
                           "fill": {
                             "Solid": {
                               "r": 0.16862746,
@@ -107617,7 +111095,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 549,
+                          "path": 550,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -107657,7 +111135,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 550,
+                          "path": 551,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -107696,7 +111174,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 551,
+                          "path": 552,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -107769,7 +111247,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 552,
+                          "path": 553,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -107816,7 +111294,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 553,
+                          "path": 554,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -107856,7 +111334,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 554,
+                          "path": 555,
                           "fill": {
                             "Solid": {
                               "r": 0.16862746,
@@ -107903,7 +111381,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 555,
+                          "path": 556,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -107976,7 +111454,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 556,
+                          "path": 557,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -108023,7 +111501,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 557,
+                          "path": 558,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108063,7 +111541,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 558,
+                          "path": 559,
                           "fill": {
                             "Solid": {
                               "r": 0.16862746,
@@ -108110,7 +111588,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 559,
+                          "path": 560,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108183,7 +111661,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 560,
+                          "path": 561,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -108222,7 +111700,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 561,
+                          "path": 562,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108295,7 +111773,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 562,
+                          "path": 563,
                           "fill": {
                             "Solid": {
                               "r": 0.22745098,
@@ -108342,7 +111820,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 563,
+                          "path": 564,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108415,7 +111893,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 564,
+                          "path": 565,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108455,7 +111933,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 565,
+                          "path": 566,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108495,7 +111973,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 566,
+                          "path": 567,
                           "fill": {
                             "Solid": {
                               "r": 0.16862746,
@@ -108542,7 +112020,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 567,
+                          "path": 568,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108615,7 +112093,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 568,
+                          "path": 569,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108655,7 +112133,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 569,
+                          "path": 570,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108695,7 +112173,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 570,
+                          "path": 571,
                           "fill": {
                             "Solid": {
                               "r": 0.7254902,
@@ -108742,7 +112220,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 571,
+                          "path": 572,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108782,7 +112260,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 572,
+                          "path": 573,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108855,7 +112333,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 573,
+                          "path": 574,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -108928,7 +112406,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 574,
+                          "path": 575,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -109001,7 +112479,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 575,
+                          "path": 576,
                           "fill": {
                             "Solid": {
                               "r": 0.23921569,
@@ -109048,7 +112526,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 576,
+                          "path": 577,
                           "fill": {
                             "Solid": {
                               "r": 0.30980393,
@@ -109095,7 +112573,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 577,
+                          "path": 578,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -109175,7 +112653,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 578,
+                          "path": 579,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -109255,7 +112733,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 579,
+                          "path": 580,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -109295,7 +112773,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 580,
+                          "path": 581,
                           "fill": {
                             "Solid": {
                               "r": 0.5411765,
@@ -109334,7 +112812,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 581,
+                          "path": 582,
                           "fill": null,
                           "stroke": {
                             "color": {
@@ -109374,7 +112852,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 582,
+                          "path": 583,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -109446,7 +112924,7 @@
                       },
                       "kind": {
                         "Shape": {
-                          "path": 583,
+                          "path": 584,
                           "fill": {
                             "Solid": {
                               "r": 1.0,
@@ -110568,9 +114046,13 @@
         {
           "symbol": 3252,
           "folder": 3239
+        },
+        {
+          "symbol": 3467,
+          "folder": 3239
         }
       ]
     },
-    "next_id": 3427
+    "next_id": 3493
   }
 }
