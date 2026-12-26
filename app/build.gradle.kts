@@ -58,17 +58,26 @@ android {
 }
 
 // The watch's Lottie player skips every key before a shape's "ty", and AniCraft writes "ty" last.
+// It also drops a last keyframe that is not a hold: after a hold, that one's value would never show.
 val fixLottieOrder = tasks.register("fixLottieOrder") {
-    description = "Puts each shape's \"ty\" key first in the animations of the new categories."
+    description =
+        "Puts each shape's \"ty\" key first and keeps the last keyframe after a hold, in the new categories."
     val animations = fileTree("src/main/assets/animations") { include("*/**/*.json") }
     doLast {
-        fun typeFirst(node: Any?): Any? = when (node) {
+        fun keepLast(list: List<*>): List<*> {
+            val hold = list.getOrNull(list.size - 2) as? Map<*, *>
+            val last = list.lastOrNull() as? Map<*, *>
+            if (hold?.get("h") != 1 || last == null || "t" !in last) return list
+            return list.dropLast(1) + (last + ("h" to 1))
+        }
+
+        fun fix(node: Any?): Any? = when (node) {
             is Map<*, *> -> {
                 val type = node["ty"]
                 val first = if (type is String) mapOf("ty" to type) else emptyMap()
-                (first + node).mapValues { typeFirst(it.value) }
+                (first + node).mapValues { fix(it.value) }
             }
-            is List<*> -> node.map { typeFirst(it) }
+            is List<*> -> keepLast(node).map { fix(it) }
             else -> node
         }
 
@@ -80,7 +89,7 @@ val fixLottieOrder = tasks.register("fixLottieOrder") {
             } catch (e: Exception) {
                 throw GradleException("Cannot read $file as JSON: ${e.message}", e)
             }
-            val after = json.toJson(typeFirst(parsed))
+            val after = json.toJson(fix(parsed))
             if (after != before) file.writeText(after)
         }
     }

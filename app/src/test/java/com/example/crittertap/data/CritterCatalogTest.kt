@@ -75,6 +75,41 @@ class CritterCatalogTest {
     }
 
     @Test
+    fun `a last keyframe after a hold is a hold too, or the watch never shows it`() {
+        val dropped = CritterCatalog.all.filter { '/' in it.id }.flatMap { item ->
+            val animation = readJson(File("src/main/assets/${item.assetPath}").readText()) as Map<*, *>
+            (animation["layers"] as List<*>).flatMap { layer ->
+                droppedKeyframes(layer).map { "${item.id}, layer ${(layer as Map<*, *>)["nm"]}, property $it" }
+            }
+        }
+        assertEquals("last keyframes the watch drops:\n${dropped.joinToString("\n")}\n", 0, dropped.size)
+    }
+
+    /** Objects as maps, lists as lists, everything else as text: the unit tests have no JSON library. */
+    private fun readJson(text: String): Any {
+        val tokens = Regex("""[\[\]{}]|"(?:[^"\\]|\\.)*"|[^\s\[\]{}:,"]+""").findAll(text).map { it.value }.iterator()
+        fun read(token: String): Any = when (token) {
+            "{" -> generateSequence { tokens.next().takeIf { it != "}" } }
+                .associate { it.trim('"') to read(tokens.next()) }
+            "[" -> generateSequence { tokens.next().takeIf { it != "]" } }.map { read(it) }.toList()
+            else -> token.trim('"')
+        }
+        return read(tokens.next())
+    }
+
+    /** The path and frame of each last keyframe that follows a hold without being one. */
+    private fun droppedKeyframes(node: Any?, path: String = ""): List<String> = when (node) {
+        is Map<*, *> -> node.flatMap { (key, value) -> droppedKeyframes(value, "$path/$key") }
+        is List<*> -> {
+            val (hold, last) = List(2) { node.getOrNull(node.size - 2 + it) as? Map<*, *> }
+            val found = hold?.get("h") == "1" && last != null && "t" in last && last["h"] != "1"
+            node.flatMapIndexed { i, value -> droppedKeyframes(value, "$path[$i]") } +
+                if (found) listOf("$path at frame ${last["t"]}") else emptyList()
+        }
+        else -> emptyList()
+    }
+
+    @Test
     fun `things run A to Z by the name in the chosen language, ignoring accents`() {
         fun ids(language: Language) =
             CritterCatalog.deck(Category.Things, 5, language, sample).map { it.id }

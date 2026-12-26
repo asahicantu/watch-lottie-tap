@@ -89,7 +89,8 @@ between parented layers and bones for the child.
 **Export.** Done with the AniCraft export command, one scene at a time, to
 `app/src/main/assets/animations/<item id>.json`. Animal files stay where they are.
 The build then puts one key, each shape's `ty`, first in the new files, because the watch player skips
-everything before it and would draw nothing. The content is unchanged, and nobody has to remember the step.
+everything before it and would draw nothing. It also marks a last keyframe that follows a hold as a hold (`"h": 1`),
+because the player would otherwise drop it. Nothing else changes, and nobody has to remember the step.
 
 ## App
 
