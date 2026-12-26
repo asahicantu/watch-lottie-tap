@@ -235,6 +235,7 @@ object CritterCatalog {
         critter("actions/walk", 0xFF81C784),
         critter("actions/jump", 0xFFFFD54F),
         critter("actions/sit", 0xFFA1887F),
+        critter("actions/stand", 0xFF90A4AE),
         critter("actions/cry", 0xFF4FC3F7),
         critter("actions/smile", 0xFFAED581),
     )
