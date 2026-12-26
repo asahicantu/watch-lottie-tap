@@ -61,8 +61,8 @@ android {
 // It also drops a last keyframe that is not a hold: after a hold, that one's value would never show.
 val fixLottieOrder = tasks.register("fixLottieOrder") {
     description =
-        "Puts each shape's \"ty\" key first and keeps the last keyframe after a hold, in the new categories."
-    val animations = fileTree("src/main/assets/animations") { include("*/**/*.json") }
+        "Puts each shape's \"ty\" key first and keeps the last keyframe after a hold, in AniCraft exports."
+    val animations = fileTree("src/main/assets/animations") { include("**/*.json") }
     doLast {
         fun keepLast(list: List<*>): List<*> {
             val hold = list.getOrNull(list.size - 2) as? Map<*, *>
@@ -74,7 +74,9 @@ val fixLottieOrder = tasks.register("fixLottieOrder") {
         fun fix(node: Any?): Any? = when (node) {
             is Map<*, *> -> {
                 val type = node["ty"]
-                val first = if (type is String) mapOf("ty" to type) else emptyMap()
+                // The player does read a "d" before the type; the generated animals have it there.
+                val late = type is String && node.keys.takeWhile { it != "ty" }.any { it != "d" }
+                val first = if (late) mapOf("ty" to type) else emptyMap()
                 (first + node).mapValues { fix(it.value) }
             }
             is List<*> -> keepLast(node).map { fix(it) }
@@ -89,8 +91,9 @@ val fixLottieOrder = tasks.register("fixLottieOrder") {
             } catch (e: Exception) {
                 throw GradleException("Cannot read $file as JSON: ${e.message}", e)
             }
+            // Compared as data, so a file with nothing to repair is not even reformatted.
             val after = json.toJson(fix(parsed))
-            if (after != before) file.writeText(after)
+            if (after != json.toJson(parsed)) file.writeText(after)
         }
     }
 }

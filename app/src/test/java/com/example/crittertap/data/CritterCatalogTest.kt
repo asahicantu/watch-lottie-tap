@@ -37,7 +37,7 @@ class CritterCatalogTest {
     @Test
     fun `every item belongs to exactly one category`() {
         assertEquals(CritterCatalog.all, Category.entries.flatMap { CritterCatalog.of(it) })
-        assertEquals(120, CritterCatalog.of(Category.Animals).size)
+        assertTrue("the first 120 animals stay", CritterCatalog.of(Category.Animals).size >= 120)
     }
 
     @Test
@@ -57,30 +57,34 @@ class CritterCatalogTest {
     }
 
     @Test
-    fun `every item has its animation file and new ones stay under 300 kB`() {
+    fun `every item has its animation file, under 300 kB`() {
         CritterCatalog.all.forEach { item ->
             val file = File("src/main/assets/${item.assetPath}")
             assertTrue("missing $file", file.isFile)
-            if ('/' in item.id) assertTrue("$file is ${file.length()} bytes", file.length() <= 300_000)
+            assertTrue("$file is ${file.length()} bytes", file.length() <= 300_000)
         }
     }
 
+    /** All animations on disk, so the menu's pictures too; manifest.json only lists names. */
+    private val files = File("src/main/assets/animations").walk()
+        .filter { it.extension == "json" && it.name != "manifest.json" }.toList()
+
     @Test
-    fun `new animations name each shape's type first, or the watch draws nothing`() {
-        CritterCatalog.all.filter { '/' in it.id }.forEach { item ->
-            // Shape types are strings; layer types are numbers and may sit anywhere.
-            val late = Regex(""",\s*"ty"\s*:\s*"""").findAll(File("src/main/assets/${item.assetPath}").readText())
-            assertEquals("shapes in ${item.id} with a late type", 0, late.count())
+    fun `animations name each shape's type first, or the watch draws nothing`() {
+        files.forEach { file ->
+            // Shape types are strings; layer types are numbers and may sit anywhere. Only "d" may come before.
+            val late = Regex("""(?<!\{"d":\d),\s*"ty"\s*:\s*"""").findAll(file.readText())
+            assertEquals("shapes in $file with a late type", 0, late.count())
         }
     }
 
     @Test
     fun `a last keyframe after a hold is a hold too, or the watch never shows it`() {
-        val dropped = CritterCatalog.all.filter { '/' in it.id }.flatMap { item ->
-            val animation = readJson(File("src/main/assets/${item.assetPath}").readText()) as Map<*, *>
+        val dropped = files.flatMap { file ->
+            val animation = readJson(file.readText()) as Map<*, *>
             listOf("layers", "assets").flatMap { animation[it] as List<*> }.flatMap { part ->
                 val name = (part as Map<*, *>).let { it["nm"] ?: it["id"] }
-                droppedKeyframes(part).map { "${item.id}, layer or asset $name, property $it" }
+                droppedKeyframes(part).map { "$file, layer or asset $name, property $it" }
             }
         }
         assertEquals("last keyframes the watch drops:\n${dropped.joinToString("\n")}\n", 0, dropped.size)
