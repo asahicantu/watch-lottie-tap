@@ -151,6 +151,11 @@ object CritterCatalog {
         critter("axolotl", 0xFFFFAFCC),
         critter("orangutan", 0xFFE97B35),
         critter("capybara", 0xFFC99A6B),
+        critter("lynx", 0xFFD9B382),
+        critter("manatee", 0xFFA7B8C2),
+        critter("pangolin", 0xFFC8A165),
+        critter("tapir", 0xFFAFA4B8),
+        critter("chipmunk", 0xFFDD9A55),
     )
 
     private val feelings: List<Critter> = listOf(
