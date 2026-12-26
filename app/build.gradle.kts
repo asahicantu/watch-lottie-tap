@@ -75,7 +75,12 @@ val fixLottieOrder = tasks.register("fixLottieOrder") {
         val json = JsonGenerator.Options().disableUnicodeEscaping().build()
         animations.forEach { file ->
             val before = file.readText()
-            val after = json.toJson(typeFirst(JsonSlurper().parseText(before)))
+            val parsed = try {
+                JsonSlurper().parseText(before)
+            } catch (e: Exception) {
+                throw GradleException("Cannot read $file as JSON: ${e.message}", e)
+            }
+            val after = json.toJson(typeFirst(parsed))
             if (after != before) file.writeText(after)
         }
     }
@@ -83,7 +88,9 @@ val fixLottieOrder = tasks.register("fixLottieOrder") {
 tasks.named("preBuild") { dependsOn(fixLottieOrder) }
 
 // The tests read the animation files directly, so a new export alone must run them again.
-tasks.withType<Test>().configureEach { inputs.dir("src/main/assets") }
+tasks.withType<Test>().configureEach {
+    inputs.dir("src/main/assets").withPathSensitivity(PathSensitivity.RELATIVE)
+}
 
 dependencies {
     implementation(libs.androidx.core.ktx)

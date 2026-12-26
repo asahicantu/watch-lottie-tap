@@ -4,7 +4,6 @@ import androidx.annotation.RawRes
 import androidx.compose.ui.graphics.Color
 import com.example.crittertap.R
 import java.text.Collator
-import kotlin.random.Random
 
 /**
  * The items the play screen picks from, one list per [Category].
@@ -184,9 +183,6 @@ object CritterCatalog {
     }
 
     operator fun get(id: String): Critter = byId.getValue(id)
-
-    /** A deck that deals every critter once per round. See [CritterShuffler]. */
-    fun shuffler(random: Random = Random.Default) = CritterShuffler(all.size, random)
 
     private fun critter(id: String, accent: Long, @RawRes soundRes: Int? = null) =
         Critter(id = id, assetPath = "animations/$id.json", accent = Color(accent),

@@ -11,7 +11,7 @@ class WholeFrameTest {
     fun `lands just after the start of the frame it is in, and stays there`() {
         // Lottie takes 0.01 off the end of a 90 frame animation.
         listOf(89.99f, 90f).forEach { duration ->
-            listOf(0f, 23.5f, 24.9f, 33.5f, 89.5f).forEach { frame ->
+            (0 until 90).map { it + 0.5f }.forEach { frame ->
                 val once = wholeFrame(frame / duration, duration)
                 val twice = wholeFrame(once, duration)
                 listOf(once, twice).forEach { result ->

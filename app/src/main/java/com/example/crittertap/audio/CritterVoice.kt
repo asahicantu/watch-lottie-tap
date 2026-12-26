@@ -14,6 +14,7 @@ import com.example.crittertap.data.Language
  * then the noise it makes, with a short silence between them so they do not
  * run together. A critter carrying a [Critter.soundRes] recording gets the
  * recording in place of the spoken noise, started when the description ends.
+ * An empty noise means nothing follows the words.
  *
  * Once it is already on screen, a further tap calls for [replay] instead —
  * the critter's name, then its noise, without repeating the description.

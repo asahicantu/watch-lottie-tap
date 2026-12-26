@@ -36,6 +36,20 @@ class SettingsRepositoryTest {
         assertEquals(30, settings.itemCounts[Category.Animals])
     }
 
+    // These categories hold fewer than the minimum, so only one number is possible
+    // and reading it back cannot show which key was used: check the stored name too.
+    @Test
+    fun `each new category is saved under its own name and read back`() {
+        val prefs = FakePreferences()
+        (Category.entries - Category.Animals).forEach { category ->
+            SettingsRepository(prefs).updateItemCount(category, 10)
+            val size = CritterCatalog.of(category).size
+            assertEquals(size, prefs.values["catalog_size_${category.name.lowercase()}"])
+            assertEquals("$category", size, SettingsRepository(prefs).itemCounts[category])
+        }
+        assertTrue("catalog_size" !in prefs.values)
+    }
+
     @Test
     fun `a saved number above what exists is brought down`() {
         val settings = SettingsRepository(FakePreferences(mapOf("catalog_size" to 999)))
