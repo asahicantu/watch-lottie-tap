@@ -51113,27 +51113,75 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 146.0
+                            "value": 146.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 14,
-                            "value": 154.0
+                            "value": 154.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 27,
-                            "value": 146.5
+                            "value": 146.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 41,
-                            "value": 153.5
+                            "value": 153.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 57,
-                            "value": 146.0
+                            "value": 146.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": 154.0
+                            "value": 154.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -51210,51 +51258,147 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 131.0
+                            "value": 131.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 7,
-                            "value": 132.5
+                            "value": 132.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 14,
-                            "value": 134.0
+                            "value": 134.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 20,
-                            "value": 132.5
+                            "value": 132.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 27,
-                            "value": 131.0
+                            "value": 131.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 34,
-                            "value": 132.5
+                            "value": 132.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 41,
-                            "value": 134.0
+                            "value": 134.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 49,
-                            "value": 132.5
+                            "value": 132.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 57,
-                            "value": 131.0
+                            "value": 131.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 63,
-                            "value": 132.5
+                            "value": 132.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": 134.0
+                            "value": 134.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 79,
-                            "value": 132.5
+                            "value": 132.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -51267,51 +51411,147 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 7,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 14,
-                            "value": 229.0
+                            "value": 229.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 20,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 27,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 34,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 41,
-                            "value": 229.0
+                            "value": 229.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 49,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 57,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 63,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": 229.0
+                            "value": 229.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 79,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -51388,51 +51628,147 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 166.0
+                            "value": 166.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 7,
-                            "value": 167.5
+                            "value": 167.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 14,
-                            "value": 169.0
+                            "value": 169.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 20,
-                            "value": 167.5
+                            "value": 167.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 27,
-                            "value": 166.0
+                            "value": 166.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 34,
-                            "value": 167.5
+                            "value": 167.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 41,
-                            "value": 169.0
+                            "value": 169.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 49,
-                            "value": 167.5
+                            "value": 167.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 57,
-                            "value": 166.0
+                            "value": 166.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 63,
-                            "value": 167.5
+                            "value": 167.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": 169.0
+                            "value": 169.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 79,
-                            "value": 167.5
+                            "value": 167.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -51445,51 +51781,147 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 229.0
+                            "value": 229.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 7,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 14,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 20,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 27,
-                            "value": 229.0
+                            "value": 229.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 34,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 41,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 49,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 57,
-                            "value": 229.0
+                            "value": 229.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 63,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 79,
-                            "value": 236.25
+                            "value": 236.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -51569,35 +52001,99 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 64.0
+                            "value": 64.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 11,
-                            "value": 58.0
+                            "value": 58.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 23,
-                            "value": 63.0
+                            "value": 63.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 34,
-                            "value": 57.0
+                            "value": 57.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 46,
-                            "value": 65.0
+                            "value": 65.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 57,
-                            "value": 58.0
+                            "value": 58.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 68,
-                            "value": 64.0
+                            "value": 64.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 79,
-                            "value": 57.0
+                            "value": 57.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -51610,35 +52106,99 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": -11.0
+                            "value": -11.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 11,
-                            "value": 11.0
+                            "value": 11.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 23,
-                            "value": -8.0
+                            "value": -8.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 34,
-                            "value": 13.0
+                            "value": 13.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 46,
-                            "value": -12.0
+                            "value": -12.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 57,
-                            "value": 9.0
+                            "value": 9.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 68,
-                            "value": -13.0
+                            "value": -13.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 79,
-                            "value": 10.0
+                            "value": 10.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -51768,7 +52328,15 @@
                           },
                           {
                             "frame": 36,
-                            "value": 57.0
+                            "value": 57.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 46,
@@ -51968,7 +52536,15 @@
                           },
                           {
                             "frame": 36,
-                            "value": 105.0
+                            "value": 105.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 46,
@@ -51976,7 +52552,15 @@
                           },
                           {
                             "frame": 58,
-                            "value": 111.0
+                            "value": 111.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 68,
@@ -52114,7 +52698,15 @@
                           },
                           {
                             "frame": 38,
-                            "value": -21.0
+                            "value": -21.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 45,
@@ -52122,7 +52714,15 @@
                           },
                           {
                             "frame": 62,
-                            "value": -23.5
+                            "value": -23.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 68,
@@ -52200,7 +52800,15 @@
                           },
                           {
                             "frame": 38,
-                            "value": -11.0
+                            "value": -11.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 45,
@@ -52208,7 +52816,15 @@
                           },
                           {
                             "frame": 62,
-                            "value": -9.5
+                            "value": -9.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 68,
@@ -52709,27 +53325,75 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": -83.0
+                            "value": -83.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 18,
-                            "value": -82.0
+                            "value": -82.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 36,
-                            "value": -83.0
+                            "value": -83.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 46,
-                            "value": -85.0
+                            "value": -85.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
-                            "value": -84.5
+                            "value": -84.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 68,
-                            "value": -82.5
+                            "value": -82.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -52742,27 +53406,75 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": -11.0
+                            "value": -11.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 18,
-                            "value": -13.0
+                            "value": -13.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 36,
-                            "value": -11.0
+                            "value": -11.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 46,
-                            "value": 0.0
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
-                            "value": 1.0
+                            "value": 1.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 68,
-                            "value": -11.0
+                            "value": -11.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -52900,27 +53612,75 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 163.25
+                            "value": 163.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 18,
-                            "value": 165.5
+                            "value": 165.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 36,
-                            "value": 163.5
+                            "value": 163.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 46,
-                            "value": 162.0
+                            "value": 162.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
-                            "value": 163.0
+                            "value": 163.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 68,
-                            "value": 165.5
+                            "value": 165.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -53389,19 +54149,51 @@
                           },
                           {
                             "frame": 34,
-                            "value": -23.0
+                            "value": -23.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 41,
-                            "value": -49.0
+                            "value": -49.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 48,
-                            "value": -46.0
+                            "value": -46.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 54,
-                            "value": -49.0
+                            "value": -49.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
@@ -53418,19 +54210,51 @@
                           },
                           {
                             "frame": 34,
-                            "value": 0.0
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 41,
-                            "value": 9.0
+                            "value": 9.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 48,
-                            "value": 4.0
+                            "value": 4.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 54,
-                            "value": 9.0
+                            "value": 9.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
@@ -53508,19 +54332,51 @@
                           },
                           {
                             "frame": 34,
-                            "value": 0.0
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 41,
-                            "value": -26.0
+                            "value": -26.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 48,
-                            "value": -23.0
+                            "value": -23.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 54,
-                            "value": -26.0
+                            "value": -26.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
@@ -53894,7 +54750,15 @@
                           },
                           {
                             "frame": 35,
-                            "value": -18.0
+                            "value": -18.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 40,
@@ -53902,7 +54766,15 @@
                           },
                           {
                             "frame": 60,
-                            "value": -21.0
+                            "value": -21.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
@@ -53980,7 +54852,15 @@
                           },
                           {
                             "frame": 35,
-                            "value": -18.0
+                            "value": -18.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 40,
@@ -53988,7 +54868,15 @@
                           },
                           {
                             "frame": 60,
-                            "value": -21.0
+                            "value": -21.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
@@ -54473,31 +55361,87 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": -78.0
+                            "value": -78.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 14,
-                            "value": -77.0
+                            "value": -77.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 22,
-                            "value": -77.5
+                            "value": -77.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 36,
-                            "value": -74.0
+                            "value": -74.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 55,
-                            "value": -73.0
+                            "value": -73.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 60,
-                            "value": -80.0
+                            "value": -80.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 74,
-                            "value": -77.0
+                            "value": -77.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -54510,31 +55454,87 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 2.0
+                            "value": 2.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 14,
-                            "value": 7.0
+                            "value": 7.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 22,
-                            "value": 6.0
+                            "value": 6.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 36,
-                            "value": -6.0
+                            "value": -6.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 55,
-                            "value": -2.0
+                            "value": -2.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 60,
-                            "value": 3.0
+                            "value": 3.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 74,
-                            "value": -12.0
+                            "value": -12.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -54681,31 +55681,87 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 172.0
+                            "value": 172.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 14,
-                            "value": 173.0
+                            "value": 173.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 22,
-                            "value": 172.5
+                            "value": 172.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 36,
-                            "value": 177.0
+                            "value": 177.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 55,
-                            "value": 178.0
+                            "value": 178.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 60,
-                            "value": 171.0
+                            "value": 171.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 74,
-                            "value": 173.0
+                            "value": 173.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -54718,31 +55774,87 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 6.0
+                            "value": 6.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 14,
-                            "value": 8.0
+                            "value": 8.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 22,
-                            "value": 8.0
+                            "value": 8.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 36,
-                            "value": 19.0
+                            "value": 19.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 55,
-                            "value": 21.0
+                            "value": 21.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 60,
-                            "value": 6.0
+                            "value": 6.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 74,
-                            "value": 9.0
+                            "value": 9.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -55023,27 +56135,75 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 144.0
+                            "value": 144.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 15,
-                            "value": 154.0
+                            "value": 154.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 30,
-                            "value": 144.0
+                            "value": 144.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 45,
-                            "value": 154.0
+                            "value": 154.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 60,
-                            "value": 144.0
+                            "value": 144.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 75,
-                            "value": 154.0
+                            "value": 154.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -55116,27 +56276,75 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 154.0
+                            "value": 154.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 15,
-                            "value": 144.0
+                            "value": 144.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 30,
-                            "value": 154.0
+                            "value": 154.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 45,
-                            "value": 144.0
+                            "value": 144.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 60,
-                            "value": 154.0
+                            "value": 154.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 75,
-                            "value": 144.0
+                            "value": 144.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -55277,15 +56485,39 @@
                           },
                           {
                             "frame": 12,
-                            "value": 8.0
+                            "value": 8.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 18,
-                            "value": 26.0
+                            "value": 26.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
-                            "value": 22.0
+                            "value": 22.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
@@ -55359,39 +56591,111 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": -2.0
+                            "value": -2.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 13,
-                            "value": 3.0
+                            "value": 3.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 18,
-                            "value": 4.0
+                            "value": 4.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 25,
-                            "value": -4.0
+                            "value": -4.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 32,
-                            "value": 5.0
+                            "value": 5.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 40,
-                            "value": -4.0
+                            "value": -4.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 47,
-                            "value": 5.0
+                            "value": 5.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
-                            "value": 0.0
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": -2.0
+                            "value": -2.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -55413,39 +56717,111 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 3.0
+                            "value": 3.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 13,
-                            "value": 14.0
+                            "value": 14.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 18,
-                            "value": 18.0
+                            "value": 18.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 25,
-                            "value": 5.0
+                            "value": 5.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 32,
-                            "value": 15.0
+                            "value": 15.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 40,
-                            "value": 5.0
+                            "value": 5.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 47,
-                            "value": 15.0
+                            "value": 15.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
-                            "value": 9.0
+                            "value": 9.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": 5.0
+                            "value": 5.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -55523,7 +56899,15 @@
                           },
                           {
                             "frame": 14,
-                            "value": -14.0
+                            "value": -14.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 17,
@@ -55531,7 +56915,15 @@
                           },
                           {
                             "frame": 62,
-                            "value": -8.0
+                            "value": -8.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 67,
@@ -55609,7 +57001,15 @@
                           },
                           {
                             "frame": 14,
-                            "value": -16.0
+                            "value": -16.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 17,
@@ -55617,7 +57017,15 @@
                           },
                           {
                             "frame": 62,
-                            "value": -13.0
+                            "value": -13.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 67,
@@ -56280,43 +57688,123 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": -84.0
+                            "value": -84.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 12,
-                            "value": -80.0
+                            "value": -80.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 18,
-                            "value": -84.0
+                            "value": -84.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 25,
-                            "value": -82.0
+                            "value": -82.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 32,
-                            "value": -83.5
+                            "value": -83.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 40,
-                            "value": -82.0
+                            "value": -82.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 47,
-                            "value": -83.5
+                            "value": -83.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
-                            "value": -82.0
+                            "value": -82.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": -84.0
+                            "value": -84.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 80,
-                            "value": -83.0
+                            "value": -83.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -56329,43 +57817,123 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": -2.0
+                            "value": -2.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 12,
-                            "value": 9.0
+                            "value": 9.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 18,
-                            "value": -11.0
+                            "value": -11.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 25,
-                            "value": -1.0
+                            "value": -1.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 32,
-                            "value": -13.0
+                            "value": -13.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 40,
-                            "value": -2.0
+                            "value": -2.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 47,
-                            "value": -12.0
+                            "value": -12.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
-                            "value": -7.0
+                            "value": -7.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": 3.0
+                            "value": 3.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 80,
-                            "value": 0.0
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -56503,39 +58071,111 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 110.0
+                            "value": 110.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 12,
-                            "value": 110.0
+                            "value": 110.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 18,
-                            "value": 115.0
+                            "value": 115.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 25,
-                            "value": 114.0
+                            "value": 114.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 32,
-                            "value": 115.0
+                            "value": 115.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 40,
-                            "value": 114.0
+                            "value": 114.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 47,
-                            "value": 115.0
+                            "value": 115.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
-                            "value": 114.0
+                            "value": 114.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": 110.0
+                            "value": 110.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -56548,43 +58188,123 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 163.25
+                            "value": 163.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 12,
-                            "value": 165.0
+                            "value": 165.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 18,
-                            "value": 167.5
+                            "value": 167.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 25,
-                            "value": 166.0
+                            "value": 166.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 32,
-                            "value": 168.0
+                            "value": 168.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 40,
-                            "value": 166.0
+                            "value": 166.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 47,
-                            "value": 168.0
+                            "value": 168.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
-                            "value": 167.0
+                            "value": 167.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": 163.25
+                            "value": 163.25,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 80,
-                            "value": 164.5
+                            "value": 164.5,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
@@ -56597,43 +58317,123 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": -3.0
+                            "value": -3.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 12,
-                            "value": 4.0
+                            "value": 4.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 18,
-                            "value": -11.0
+                            "value": -11.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 25,
-                            "value": -9.0
+                            "value": -9.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 32,
-                            "value": -12.0
+                            "value": -12.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 40,
-                            "value": -9.0
+                            "value": -9.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 47,
-                            "value": -12.0
+                            "value": -12.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 58,
-                            "value": -10.0
+                            "value": -10.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 70,
-                            "value": -5.0
+                            "value": -5.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 80,
-                            "value": -6.0
+                            "value": -6.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
                             "frame": 89,
