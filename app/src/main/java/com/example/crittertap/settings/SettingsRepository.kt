@@ -27,6 +27,11 @@ class SettingsRepository(private val prefs: SharedPreferences) {
         context.applicationContext.getSharedPreferences(FILE, Context.MODE_PRIVATE)
     )
 
+    // Above the properties, because itemCounts reads what this writes.
+    init {
+        carryOverOldCount()
+    }
+
     var language by mutableStateOf(Language.fromTag(prefs.getString(KEY_LANGUAGE, null)))
         private set
 
@@ -80,16 +85,20 @@ class SettingsRepository(private val prefs: SharedPreferences) {
 
     private fun readItemCount(category: Category): Int {
         val available = CritterCatalog.of(category).size
-        val count = clampCount(prefs.getInt(keyFor(category), available), available)
-        // Older versions saved everything as a number.
-        if (count == available) prefs.edit().remove(keyFor(category)).apply()
-        return count
+        return clampCount(prefs.getInt(keyFor(category), available), available)
     }
 
-    // Animals keeps the key from before categories, so the saved number carries over.
-    private fun keyFor(category: Category) =
-        if (category == Category.Animals) KEY_CATALOG_SIZE
-        else "${KEY_CATALOG_SIZE}_${category.name.lowercase()}"
+    /** Moves the number saved before categories to Animals, once. */
+    private fun carryOverOldCount() {
+        val old = prefs.getInt(KEY_CATALOG_SIZE, -1)
+        if (old == -1) return
+        val edit = prefs.edit().remove(KEY_CATALOG_SIZE)
+        // Everything was saved as a number then; now it is no number, so animals added since play too.
+        if (old < OLD_CATALOG_SIZE) edit.putInt(keyFor(Category.Animals), old)
+        edit.apply()
+    }
+
+    private fun keyFor(category: Category) = "${KEY_CATALOG_SIZE}_${category.name.lowercase()}"
 
     companion object {
         const val VOLUME_STEP = 0.1f
@@ -103,6 +112,9 @@ class SettingsRepository(private val prefs: SharedPreferences) {
         private const val KEY_LANGUAGE = "language"
         private const val KEY_VOLUME = "volume"
         private const val KEY_CATALOG_SIZE = "catalog_size"
+
+        /** How many animals there were when [KEY_CATALOG_SIZE] was last written without a category. */
+        private const val OLD_CATALOG_SIZE = 120
         private const val KEY_SHUFFLING_MODE = "shuffling_mode"
         private const val KEY_SPEAK_LABEL_ONLY = "speak_label_only"
         private const val DEFAULT_VOLUME = 0.9f
