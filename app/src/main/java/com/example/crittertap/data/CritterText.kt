@@ -242,6 +242,7 @@ object CritterTexts {
         "actions/wake_up" to CritterText("Wake Up", "Wake Up. He sits up in bed, opens his eyes and stretches.", ""),
         "feelings/grumpy" to CritterText("Grumpy", "Grumpy. He frowns, sticks out his lip and turns his back.", "Humph!"),
         "feelings/disappointed" to CritterText("Disappointed", "Disappointed. She drops her shoulders and lets out a big sigh.", "Aw!"),
+        "feelings/guilty" to CritterText("Guilty", "Guilty. He hides his hands behind his back and looks up shyly.", "Oops!"),
         "actions/cry" to CritterText("Cry", "Cry. She rubs her eyes and big tears fall.", "Waah! Waah!"),
         "actions/smile" to CritterText("Smile", "Smile. He shows his teeth in a great big smile.", ""),
     )
@@ -474,6 +475,7 @@ object CritterTexts {
         "actions/wake_up" to CritterText("Despertar", "Despertar. Se sienta en la cama, abre los ojos y se estira.", ""),
         "feelings/grumpy" to CritterText("Gruñón", "Gruñón. Frunce el ceño, saca el labio y da la espalda.", "¡Jum!"),
         "feelings/disappointed" to CritterText("Decepcionada", "Decepcionada. Deja caer los hombros y suelta un gran suspiro.", "¡Oh, no!"),
+        "feelings/guilty" to CritterText("Culpable", "Culpable. Esconde las manos tras la espalda y mira hacia arriba.", "¡Uy!"),
         "actions/cry" to CritterText("Llorar", "Llorar. Se frota los ojos y le caen lágrimas grandes.", "¡Buaaa! ¡Buaaa!"),
         "actions/smile" to CritterText("Sonreír", "Sonreír. Enseña los dientes con una sonrisa enorme.", ""),
     )
