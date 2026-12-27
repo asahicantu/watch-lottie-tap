@@ -312,6 +312,7 @@ object CritterTexts {
         "actions/kiss" to CritterText("Kiss", "Kiss. He blows a kiss from his hand.", "Mwah!"),
         "actions/climb" to CritterText("Climb", "Climb. She climbs up a ladder, hand over hand.", ""),
         "actions/crawl" to CritterText("Crawl", "Crawl. He moves on his hands and knees.", ""),
+        "actions/swim" to CritterText("Swim", "Swim. She kicks and moves her arms through the water.", "Splash!"),
     )
 
     private val spanish = mapOf(
@@ -612,6 +613,7 @@ object CritterTexts {
         "actions/kiss" to CritterText("Besar", "Besar. Lanza un beso con la mano.", "¡Muac!"),
         "actions/climb" to CritterText("Trepar", "Trepar. Sube por una escalera, una mano y luego la otra.", ""),
         "actions/crawl" to CritterText("Gatear", "Gatear. Avanza apoyando las manos y las rodillas.", ""),
+        "actions/swim" to CritterText("Nadar", "Nadar. Patalea y mueve los brazos en el agua.", "¡Chapuzón!"),
     )
 
     private val norwegian = mapOf(
@@ -911,6 +913,7 @@ object CritterTexts {
         "actions/kiss" to CritterText("Kysse", "Kysse. Han sender et slengkyss med hånden.", "Nuss!"),
         "actions/climb" to CritterText("Klatre", "Klatre. Hun klatrer opp en stige, én hånd om gangen.", ""),
         "actions/crawl" to CritterText("Krabbe", "Krabbe. Han krabber på hender og knær.", ""),
+        "actions/swim" to CritterText("Svømme", "Svømme. Hun sparker med beina og tar svømmetak med armene.", "Plask!"),
     )
 
     private fun table(language: Language) = when (language) {
