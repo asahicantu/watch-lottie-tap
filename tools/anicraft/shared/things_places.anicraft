@@ -1,0 +1,3503 @@
+{
+  "format": "anicraft",
+  "version": 3,
+  "generator": "AniCraft 0.3.0",
+  "paths": [
+    "M-103 -9L103 -9C107.970566 -9 112 -4.970563 112 0L112 0C112 4.970563 107.970566 9 103 9L-103 9C-107.970566 9 -112 4.970563 -112 0L-112 0C-112 -4.970563 -107.970566 -9 -103 -9Z",
+    "M-15 -31L15 -31L15 31L-15 31Z",
+    "M-18 -7L18 -7C19.656855 -7 21 -5.6568546 21 -4L21 4C21 5.6568546 19.656855 7 18 7L-18 7C-19.656855 7 -21 5.6568546 -21 4L-21 -4C-21 -5.6568546 -19.656855 -7 -18 -7Z",
+    "M-88 -68L88 -68L88 68L-88 68Z",
+    "M-21 -21L21 -21L21 21L-21 21Z",
+    "M-21 -21L21 -21L21 21L-21 21Z",
+    "M-53 -20L-53 20M-73 0L-33 0M53 -20L53 20M33 0L73 0",
+    "M-24 -39L24 -39L24 39L-24 39Z",
+    "M-21 -21L21 -21L21 21L-21 21Z",
+    "M0 -20L0 20M-20 0L20 0",
+    "M-24 -39L24 -39L24 39L-24 39Z",
+    "M5 0C5 1.3260825 4.473216 2.5978518 3.535534 3.535534C2.5978518 4.473216 1.3260823 5 -0.00000021855695 5C-1.3260827 5 -2.5978518 4.473216 -3.535534 3.535534C-4.473216 2.5978518 -5 1.326082 -5 -0.0000004371139C-5 -1.326083 -4.473215 -2.5978527 -3.5355332 -3.5355344C-2.5978513 -4.473216 -1.3260825 -5 0.000000059624405 -5C1.3260825 -5 2.5978537 -4.4732146 3.535535 -3.5355327C4.4732165 -2.5978506 5 -1.3260816 5 0Z",
+    "M-110 47L0 -47L110 47L-110 47Z",
+    "M-33 28L33 -28",
+    "M11 0C11 2.652165 9.841075 5.1957035 7.7781744 7.071068C5.715274 8.946432 2.9173813 10 -0.0000004808253 10C-2.9173818 10 -5.715274 8.946432 -7.7781744 7.071068C-9.841075 5.1957035 -11 2.652164 -11 -0.0000008742278C-11 -2.652166 -9.841074 -5.1957054 -7.778173 -7.071069C-5.7152724 -8.946432 -2.9173815 -10 0.00000013117369 -10C2.9173815 -10 5.7152777 -8.946429 7.7781773 -7.0710654C9.841076 -5.195701 11 -2.6521633 11 0Z",
+    "M0 -60C-4 -20 4 20 0 60",
+    "M0 -60C-4 -20 4 20 0 60",
+    "M38 22C10 28 -26 14 -38 -18C-4 -28 30 -12 38 22Z",
+    "M26 13C10 3 -8 -5 -26 -13",
+    "M-38 22C-10 28 26 14 38 -18C4 -28 -30 -12 -38 22Z",
+    "M-26 13C-10 3 8 -5 26 -13",
+    "M0 40C-38 20 -38 -40 0 -40C38 -40 38 20 0 40Z",
+    "M-43.300003 25C-45 -17.900002 7 -47.9 26 -15C45 17.900002 -7 47.899994 -43.300003 25Z",
+    "M-43.300003 -25C-7 -47.9 45 -17.900002 26 15C7 47.899994 -45 17.899994 -43.300003 -25Z",
+    "M0 -40C38 -20 38 40 0 40C-38 40 -38 -20 0 -40Z",
+    "M43.300003 -25C45 17.899994 -7 47.899994 -26 15C-44.999996 -17.900002 7 -47.9 43.300003 -25Z",
+    "M43.300003 25C7 47.899994 -44.999996 17.900002 -26 -15C-7 -47.9 45 -17.900002 43.300003 25Z",
+    "M-5.5 12.5C-7.5 0.5 -1.5 -9.5 7.5 -12.5",
+    "M30 0C30 7.956495 26.839296 15.5871105 21.213203 21.213203C15.5871105 26.839296 7.9564943 30 -0.0000013113416 30C-7.956496 30 -15.5871105 26.839296 -21.213203 21.213203C-26.839296 15.5871105 -30 7.9564924 -30 -0.0000026226833C-30 -7.9564977 -26.839293 -15.587116 -21.2132 -21.213207C-15.587107 -26.839298 -7.956495 -30 0.00000035774642 -30C7.956495 -30 15.587121 -26.839289 21.213211 -21.213196C26.839298 -15.587103 30 -7.9564896 30 0Z",
+    "M-7 6C-5 -2 1 -6 7 -6",
+    "M0 -57C30 -35 48 -3 42 23C36 47 18 57 0 57C-18 57 -36 47 -42 23C-48 -3 -30 -35 0 -57Z",
+    "M0 -52C-14 -22 -18 18 -8 52M0 -52C14 -22 18 18 8 52",
+    "M-40 -22C-30 -12 -20 -12 -14 -20C-10 -2 -4 0 0 -10C4 0 10 -2 14 -20C20 -12 30 -12 40 -22C42 8 24 22 0 22C-24 22 -42 8 -40 -22Z"
+  ],
+  "document": {
+    "stage": {
+      "width": 300,
+      "height": 300,
+      "fps": 30.0,
+      "background": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      }
+    },
+    "scenes": [
+      {
+        "name": "things/house",
+        "timeline": {
+          "layers": [
+            {
+              "id": 49,
+              "name": "Smoke 3",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 89,
+                  "elements": [
+                    {
+                      "id": 50,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          211.0,
+                          37.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 44,
+                          "loop_mode": "Loop",
+                          "first_frame": 24
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 89,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 50,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          211.0,
+                          37.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 44,
+                          "loop_mode": "Loop",
+                          "first_frame": 24
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 47,
+              "name": "Smoke 2",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.41960785,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 89,
+                  "elements": [
+                    {
+                      "id": 48,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          211.0,
+                          37.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 44,
+                          "loop_mode": "Loop",
+                          "first_frame": 14
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 89,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 48,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          211.0,
+                          37.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 44,
+                          "loop_mode": "Loop",
+                          "first_frame": 14
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 39,
+              "name": "Smoke 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 89,
+                  "elements": [
+                    {
+                      "id": 46,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          211.0,
+                          37.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 44,
+                          "loop_mode": "Loop",
+                          "first_frame": 4
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 89,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 46,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          211.0,
+                          37.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 44,
+                          "loop_mode": "Loop",
+                          "first_frame": 4
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 33,
+              "name": "Roof",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.5411765,
+                "b": 0.39607844,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 38,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          87.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 36,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 27,
+              "name": "Door",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.3019608,
+                "g": 0.8156863,
+                "b": 0.88235295,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 32,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          217.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 30,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": -24.0,
+                            "y": 39.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 32,
+                    "tracks": [
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 18,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 25.0
+                          },
+                          {
+                            "frame": 58,
+                            "value": 25.0
+                          },
+                          {
+                            "frame": 70,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 21,
+              "name": "Window light",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.7294118,
+                "g": 0.40784314,
+                "b": 0.78431374,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 26,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          203.0,
+                          173.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 24,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 26,
+                    "tracks": [
+                      {
+                        "property": "alpha",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 10,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 11,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 42,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 43,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 12,
+              "name": "Walls",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.8352941,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 20,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          190.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 18,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 6,
+              "name": "Chimney",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 11,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          211.0,
+                          85.25
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 9,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 1,
+              "name": "Grass",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 5,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          263.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 3,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "things/flower",
+        "timeline": {
+          "layers": [
+            {
+              "id": 86,
+              "name": "Bud",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.5411765,
+                "b": 0.39607844,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 92,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          102.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 90,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": 0.0,
+                            "y": 47.25
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 92,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 150.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": 145.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 155.0
+                          },
+                          {
+                            "frame": 75,
+                            "value": 145.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 17,
+                            "value": 35.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 96.0
+                          },
+                          {
+                            "frame": 50,
+                            "value": 35.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 17,
+                            "value": 35.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 104.0
+                          },
+                          {
+                            "frame": 50,
+                            "value": 35.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "alpha",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 16,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 17,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 50,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 51,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 80,
+              "name": "Flower heart",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.3019608,
+                "g": 0.8156863,
+                "b": 0.88235295,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 85,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          108.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 83,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 85,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 150.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": 145.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 155.0
+                          },
+                          {
+                            "frame": 75,
+                            "value": 145.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 150.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 45.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 45.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 45.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 45.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 69,
+              "name": "Petals",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.7294118,
+                "g": 0.40784314,
+                "b": 0.78431374,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 79,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          108.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 77,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 79,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 150.0
+                          },
+                          {
+                            "frame": 15,
+                            "value": 145.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 155.0
+                          },
+                          {
+                            "frame": 75,
+                            "value": 145.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 150.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 40.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 40.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 64,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 40.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": 40.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": 108.0
+                          },
+                          {
+                            "frame": 64,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": -30.0
+                          },
+                          {
+                            "frame": 40,
+                            "value": -30.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 63,
+              "name": "Leaf right",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.8352941,
+                "b": 0.2901961,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 68,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          190.0,
+                          208.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 66,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": -38.0,
+                            "y": 22.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 68,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 9.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": -3.0
+                          },
+                          {
+                            "frame": 68,
+                            "value": 9.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 57,
+              "name": "Leaf left",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 62,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          110.0,
+                          222.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 60,
+                          "loop_mode": "Loop",
+                          "first_frame": 0,
+                          "pivot": {
+                            "x": 38.0,
+                            "y": 22.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 62,
+                    "tracks": [
+                      {
+                        "property": "rotation",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": -9.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 3.0
+                          },
+                          {
+                            "frame": 68,
+                            "value": -9.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 51,
+              "name": "Stem",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 56,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          150.0,
+                          210.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 54,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "library": [
+      {
+        "id": 3,
+        "name": "House grass",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 4,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 2,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.4862745,
+                              "g": 0.79607844,
+                              "b": 0.35686275,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.24313726,
+                              "g": 0.49019608,
+                              "b": 0.16470589,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 9,
+        "name": "Chimney",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 10,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 7,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          3.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 1,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.7882353,
+                              "g": 0.39215687,
+                              "b": 0.2901961,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.49411765,
+                              "g": 0.18431373,
+                              "b": 0.10980392,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 8,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          -28.25
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 2,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.9098039,
+                              "g": 0.5411765,
+                              "b": 0.41568628,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.49411765,
+                              "g": 0.18431373,
+                              "b": 0.10980392,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 18,
+        "name": "House walls",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 19,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 13,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 3,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.67058825,
+                              "b": 0.5686275,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.6627451,
+                              "g": 0.3137255,
+                              "b": 0.22745098,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 14,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -53.0,
+                          -17.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 4,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.49803922,
+                              "g": 0.7137255,
+                              "b": 0.8784314,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9647059,
+                              "b": 0.8784314,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 15,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          53.0,
+                          -17.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 5,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.49803922,
+                              "g": 0.7137255,
+                              "b": 0.8784314,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9647059,
+                              "b": 0.8784314,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 16,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          -17.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 6,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9647059,
+                              "b": 0.8784314,
+                              "a": 1.0
+                            },
+                            "width": 4.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 17,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          27.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 7,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.84705883,
+                              "b": 0.3019608,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.43137255,
+                              "g": 0.24705882,
+                              "b": 0.105882354,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 24,
+        "name": "Lit window",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 25,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 22,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 8,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.8980392,
+                              "b": 0.36078432,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9647059,
+                              "b": 0.8784314,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 23,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 9,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9647059,
+                              "b": 0.8784314,
+                              "a": 1.0
+                            },
+                            "width": 4.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 30,
+        "name": "House door",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 31,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 28,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 10,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.6627451,
+                              "g": 0.4117647,
+                              "b": 0.18431373,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.43137255,
+                              "g": 0.24705882,
+                              "b": 0.105882354,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 29,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          14.0,
+                          2.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 11,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.84705883,
+                              "b": 0.3019608,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.7254902,
+                              "g": 0.5411765,
+                              "b": 0.101960786,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 36,
+        "name": "Roof",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 37,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 34,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 12,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.8980392,
+                              "g": 0.28627452,
+                              "b": 0.24705882,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.5568628,
+                              "g": 0.12156863,
+                              "b": 0.15686275,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 35,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -45.0,
+                          2.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 13,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.6039216,
+                              "b": 0.57254905,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 41,
+        "name": "Smoke puff",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 42,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 40,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 14,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.8901961,
+                              "g": 0.91764706,
+                              "b": 0.9411765,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.6627451,
+                              "g": 0.7254902,
+                              "b": 0.78431374,
+                              "a": 1.0
+                            },
+                            "width": 3.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 44,
+        "name": "Smoke rising",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 45,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 30,
+                  "elements": [
+                    {
+                      "id": 43,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 41,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 43,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 18.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 12.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": -14.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 20.0
+                          },
+                          {
+                            "frame": 9,
+                            "value": 90.0
+                          },
+                          {
+                            "frame": 21,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 20.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 20.0
+                          },
+                          {
+                            "frame": 9,
+                            "value": 90.0
+                          },
+                          {
+                            "frame": 21,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 29,
+                            "value": 20.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 54,
+        "name": "Flower stem",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 55,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 52,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 15,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.24313726,
+                              "g": 0.49019608,
+                              "b": 0.16470589,
+                              "a": 1.0
+                            },
+                            "width": 18.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 53,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 16,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.4862745,
+                              "g": 0.79607844,
+                              "b": 0.35686275,
+                              "a": 1.0
+                            },
+                            "width": 9.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 60,
+        "name": "Flower leaf left",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 61,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 58,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 17,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.4862745,
+                              "g": 0.79607844,
+                              "b": 0.35686275,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.24313726,
+                              "g": 0.49019608,
+                              "b": 0.16470589,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 59,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          6.0,
+                          3.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 18,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.24313726,
+                              "g": 0.49019608,
+                              "b": 0.16470589,
+                              "a": 1.0
+                            },
+                            "width": 4.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 66,
+        "name": "Flower leaf right",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 67,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 64,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 19,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.4862745,
+                              "g": 0.79607844,
+                              "b": 0.35686275,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.24313726,
+                              "g": 0.49019608,
+                              "b": 0.16470589,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 65,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -6.0,
+                          3.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 20,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.24313726,
+                              "g": 0.49019608,
+                              "b": 0.16470589,
+                              "a": 1.0
+                            },
+                            "width": 4.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 77,
+        "name": "Flower petals",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 78,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 70,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          -40.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 21,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.5019608,
+                              "b": 0.67058825,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.72156864,
+                              "g": 0.22745098,
+                              "b": 0.41568628,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 71,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          43.300003,
+                          -25.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 22,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.5019608,
+                              "b": 0.67058825,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.72156864,
+                              "g": 0.22745098,
+                              "b": 0.41568628,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 72,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          43.300003,
+                          25.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 23,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.5019608,
+                              "b": 0.67058825,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.72156864,
+                              "g": 0.22745098,
+                              "b": 0.41568628,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 73,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          40.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 24,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.5019608,
+                              "b": 0.67058825,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.72156864,
+                              "g": 0.22745098,
+                              "b": 0.41568628,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 74,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -43.300003,
+                          25.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 25,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.5019608,
+                              "b": 0.67058825,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.72156864,
+                              "g": 0.22745098,
+                              "b": 0.41568628,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 75,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -43.300003,
+                          -25.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 26,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.5019608,
+                              "b": 0.67058825,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.72156864,
+                              "g": 0.22745098,
+                              "b": 0.41568628,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 76,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -10.5,
+                          -54.5
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 27,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.8156863,
+                              "b": 0.8784314,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 83,
+        "name": "Flower heart",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 84,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 81,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 28,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.84705883,
+                              "b": 0.3019608,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.7254902,
+                              "g": 0.5411765,
+                              "b": 0.101960786,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 82,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          -9.0,
+                          -14.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 29,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 1.0,
+                              "g": 0.9490196,
+                              "b": 0.72156864,
+                              "a": 1.0
+                            },
+                            "width": 7.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 90,
+        "name": "Flower bud",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 91,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.6392157,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 87,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          -1.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 30,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.5019608,
+                              "b": 0.67058825,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.72156864,
+                              "g": 0.22745098,
+                              "b": 0.41568628,
+                              "a": 1.0
+                            },
+                            "width": 6.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 88,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          -0.75
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 31,
+                          "fill": null,
+                          "stroke": {
+                            "color": {
+                              "r": 0.72156864,
+                              "g": 0.22745098,
+                              "b": 0.41568628,
+                              "a": 1.0
+                            },
+                            "width": 4.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 89,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          37.25
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 32,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.4862745,
+                              "g": 0.79607844,
+                              "b": 0.35686275,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.24313726,
+                              "g": 0.49019608,
+                              "b": 0.16470589,
+                              "a": 1.0
+                            },
+                            "width": 5.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "next_id": 93
+  }
+}
