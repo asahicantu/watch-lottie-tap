@@ -310,6 +310,7 @@ object CritterTexts {
         "actions/wave" to CritterText("Wave", "Wave. He lifts his hand and waves it side to side.", "Bye-bye!"),
         "actions/hug" to CritterText("Hug", "Hug. She wraps both arms around a teddy bear.", "Aww!"),
         "actions/kiss" to CritterText("Kiss", "Kiss. He blows a kiss from his hand.", "Mwah!"),
+        "actions/climb" to CritterText("Climb", "Climb. She climbs up a ladder, hand over hand.", ""),
     )
 
     private val spanish = mapOf(
@@ -608,6 +609,7 @@ object CritterTexts {
         "actions/wave" to CritterText("Saludar", "Saludar. Levanta la mano y la mueve de lado a lado.", "¡Hola!"),
         "actions/hug" to CritterText("Abrazar", "Abrazar. Rodea a su osito con los dos brazos.", "¡Ayyy!"),
         "actions/kiss" to CritterText("Besar", "Besar. Lanza un beso con la mano.", "¡Muac!"),
+        "actions/climb" to CritterText("Trepar", "Trepar. Sube por una escalera, una mano y luego la otra.", ""),
     )
 
     private val norwegian = mapOf(
@@ -905,6 +907,7 @@ object CritterTexts {
         "actions/wave" to CritterText("Vinke", "Vinke. Han løfter hånden og vinker frem og tilbake.", "Ha det!"),
         "actions/hug" to CritterText("Klemme", "Klemme. Hun legger begge armene rundt en bamse.", "Åhh!"),
         "actions/kiss" to CritterText("Kysse", "Kysse. Han sender et slengkyss med hånden.", "Nuss!"),
+        "actions/climb" to CritterText("Klatre", "Klatre. Hun klatrer opp en stige, én hånd om gangen.", ""),
     )
 
     private fun table(language: Language) = when (language) {
