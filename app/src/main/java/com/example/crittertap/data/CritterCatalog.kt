@@ -230,6 +230,7 @@ object CritterCatalog {
         critter("things/train", 0xFFE57373),
         critter("things/airplane", 0xFF90CAF9),
         critter("things/bicycle", 0xFF66BB6A),
+        critter("things/computer", 0xFFB0BEC5),
         critter("things/toothbrush", 0xFF40E0D0),
         critter("things/soap", 0xFFB2EBF2),
         critter("things/umbrella", 0xFFBA68C8),
@@ -297,6 +298,8 @@ object CritterCatalog {
         critter("things/traffic_light", 0xFF66BB6A),
         critter("things/bridge", 0xFFBCAAA4),
         critter("things/building", 0xFFA1B5C8),
+        critter("things/map", 0xFFE6D3A3),
+        critter("things/globe", 0xFF4FC3F7),
         critter("things/microphone", 0xFFB388FF),
         critter("things/headphones", 0xFFEA80FC),
     )
