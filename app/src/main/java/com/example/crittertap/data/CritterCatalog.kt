@@ -287,6 +287,8 @@ object CritterCatalog {
         critter("things/frying_pan", 0xFF90A4AE),
         critter("things/fridge", 0xFFCFE8F3),
         critter("things/washing_machine", 0xFF81D4FA),
+        critter("things/vacuum_cleaner", 0xFFB39DDB),
+        critter("things/shower", 0xFF4FC3F7),
         critter("things/stairs", 0xFFD7A86E),
         critter("things/traffic_light", 0xFF66BB6A),
         critter("things/bridge", 0xFFBCAAA4),
