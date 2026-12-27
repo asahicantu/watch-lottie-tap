@@ -49,6 +49,15 @@ class CritterTextTest {
     }
 
     @Test
+    fun `norwegian is actually translated, not a copy of english`() {
+        val identical = ids.filter { id ->
+            CritterTexts.of(id, Language.NORWEGIAN).description ==
+                CritterTexts.of(id, Language.ENGLISH).description
+        }
+        assertEquals(emptyList<String>(), identical)
+    }
+
+    @Test
     fun `labels are unique within a category`() {
         Language.entries.forEach { language ->
             Category.entries.forEach { category ->

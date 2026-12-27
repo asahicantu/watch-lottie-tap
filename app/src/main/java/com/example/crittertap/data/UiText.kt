@@ -81,8 +81,30 @@ object UiText {
         actions = "Acciones",
     )
 
+    private val norwegian = UiStrings(
+        settings = "Innstillinger",
+        volume = "Volum",
+        language = "Språk",
+        muted = "Dempet",
+        noVoice = "ingen talemotor",
+        noAudio = "ingen høyttaler/hodetelefoner",
+        voiceMissing = "Denne klokken har ikke norsk stemme installert.",
+        catalogSize = "Katalogstørrelse",
+        order = "Rekkefølge",
+        random = "Tilfeldig",
+        sequential = "Sekvensiell",
+        voiceDetail = "Taledetaljer",
+        labelOnly = "Navn",
+        fullDescription = "Full",
+        animals = "Dyr",
+        feelings = "Følelser",
+        things = "Ting",
+        actions = "Handlinger",
+    )
+
     fun of(language: Language): UiStrings = when (language) {
         Language.ENGLISH -> english
         Language.SPANISH -> spanish
+        Language.NORWEGIAN -> norwegian
     }
 }

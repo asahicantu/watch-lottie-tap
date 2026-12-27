@@ -5,7 +5,8 @@ import java.util.Locale
 /** The languages the app speaks and writes in. */
 enum class Language(val tag: String, val label: String) {
     ENGLISH("en-US", "English"),
-    SPANISH("es-ES", "Español");
+    SPANISH("es-ES", "Español"),
+    NORWEGIAN("nb-NO", "Norsk");
 
     val locale: Locale get() = Locale.forLanguageTag(tag)
 
