@@ -5316,6 +5316,35 @@
                     "target": 387,
                     "tracks": [
                       {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 136.0
+                          },
+                          {
+                            "frame": 36,
+                            "value": 136.0
+                          },
+                          {
+                            "frame": 39,
+                            "value": 120.0
+                          },
+                          {
+                            "frame": 42,
+                            "value": 136.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 128.0
+                          },
+                          {
+                            "frame": 46,
+                            "value": 136.0
+                          }
+                        ]
+                      },
+                      {
                         "property": "alpha",
                         "keys": [
                           {
