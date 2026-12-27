@@ -9,6 +9,8 @@ it renders identically on a watch as it does in lottie-web.
   lottie_kit.py      Bodymovin JSON primitives
   critter_parts.py   shared features: idle bob, blinking eyes, wiggling ears
   critters/          one file per animal, named after it
+  anicraft_art_*.py  the redraws; an animal found there wins over critters/
+  gen_anicraft.py    cleans up the motion, for these files and AniCraft's alike
 """
 
 import json
@@ -17,8 +19,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+import gen_anicraft  # noqa: E402  (first: it patches the parts the animals import)
 import critters  # noqa: E402
-from critter_parts import critter  # noqa: E402
 from lottie_kit import write  # noqa: E402
 
 OUT_DIR = os.path.join(
@@ -26,17 +28,19 @@ OUT_DIR = os.path.join(
     "app", "src", "main", "assets", "animations",
 )
 
-CRITTERS = critters.load_all()
+CRITTERS = critters.names()
 
 
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     total = 0
     names = []
-    for name in sorted(CRITTERS):
+    animations_data = {}
+    for name in CRITTERS:
         out = os.path.join(OUT_DIR, name + ".json")
         try:
-            write(critter(name, CRITTERS[name]()), out)
+            animations_data[name] = gen_anicraft.lottie(name)
+            write(animations_data[name], out)
             size = os.path.getsize(out)
             total += size
             names.append(name)
@@ -55,9 +59,6 @@ def main():
 
     # Also write a JS file for the gallery (avoids CORS issues when opening file://)
     names_js_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "preview", "animations_data.js")
-    animations_data = {}
-    for name in sorted(CRITTERS):
-        animations_data[name] = critter(name, CRITTERS[name]())
 
     with open(names_js_path, "w") as f:
         f.write("const ANIMATIONS = ")

@@ -64,6 +64,9 @@ parrot
 
 ## Build
 
+Every command below is also a task in `taskfile.yaml`: run `task` to list them,
+or `task deploy` to build, install and open the app ([Task](https://taskfile.dev)).
+
 ```bash
 ./gradlew :app:assembleDebug
 ```
@@ -226,6 +229,13 @@ tools/critters/<name>.py  one file per animal, named after it: gorilla.py
 tools/gen_critters.py     the runner
 tools/live_preview.py     the edit loop: rebuilds the animal you are editing
                           and pushes it to the browser as you save it
+tools/gen_anicraft.py     builds tools/anicraft/<name>.anicraft, an editable
+                          AniCraft document per animal. Files that exist are
+                          kept; naming one with --force discards its edits
+tools/anicraft_kit.py     bodies, faces and actions the AniCraft redraws share
+tools/anicraft_art_*.py   the redraws, one function per animal. A redraw wins over
+                          critters/<name>.py, in the app and in AniCraft.
+                          Edits made in AniCraft itself do not reach the app
 ```
 
 While working on an animal, run the live preview instead of regenerating by

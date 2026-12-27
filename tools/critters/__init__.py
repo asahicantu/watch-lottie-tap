@@ -29,7 +29,9 @@ if TOOLS not in sys.path:
 
 # reloaded alongside the animals, because an animal binds the names it
 # imports at import time and would otherwise keep the stale ones
-SHARED = ("critter_parts", "lottie_kit", "lottie_bounds")
+SHARED = ("critter_parts", "lottie_kit", "lottie_bounds", "gen_anicraft",
+          "anicraft_kit", "anicraft_art_mammals", "anicraft_art_more",
+          "anicraft_art_others")
 
 
 def names():

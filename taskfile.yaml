@@ -1,0 +1,284 @@
+# Tap a Critter: every command this repo uses. Needs Task: https://taskfile.dev
+#
+#   task                    list the tasks
+#   task --summary install  the full notes for one task
+#   task gen-anicraft -- fox --force     anything after -- goes to the command
+#
+# Everyday use
+#   Change an animal   task preview, edit tools/, then task gen
+#   Check the build    task check
+#   Put it on a watch  task pair (first time), task connect, then task deploy
+#
+# Several devices attached? Name one:  task deploy DEVICE=192.168.1.20:5555
+# (task devices lists the names.)
+#
+# Needs JDK 17+, the Android SDK with platform 36, Python 3, and adb on the PATH.
+# The gen-anicraft task also needs AniCraft installed.
+
+version: "3"
+
+vars:
+  GRADLE: '{{if eq OS "windows"}}.\\gradlew.bat{{else}}sh ./gradlew{{end}}'
+  PYTHON: '{{.PYTHON | default "python"}}'
+  DEVICE: '{{.DEVICE | default ""}}'
+  ADB: 'adb{{if .DEVICE}} -s {{.DEVICE}}{{end}}'
+  APP_ID: com.asahicantu.crittertap
+  ACTIVITY: com.example.crittertap.MainActivity
+  DEBUG_APK: app/build/outputs/apk/debug/app-debug.apk
+  RELEASE_APK: app/build/outputs/apk/release/app-release.apk
+
+tasks:
+  default:
+    desc: List the tasks
+    silent: true
+    cmds:
+      - task --list
+
+  # ---- build and test ------------------------------------------------------ #
+
+  build:
+    desc: Build the debug app
+    summary: |
+      Build the debug app into app/build/outputs/apk/debug/app-debug.apk.
+      It is large (about 40 MB) because debug builds are not minified.
+    cmds:
+      - "{{.GRADLE}} :app:assembleDebug"
+
+  build-release:
+    desc: Build the small, minified release app
+    summary: |
+      Build the minified app into app/build/outputs/apk/release/app-release.apk.
+
+      app/build.gradle.kts signs it with the debug key. That is fine for your own
+      watch, but Google Play does not accept it.
+    cmds:
+      - "{{.GRADLE}} :app:assembleRelease"
+
+  bundle:
+    desc: Build the release bundle (.aab)
+    summary: |
+      Build app/build/outputs/bundle/release/app-release.aab, the format Google
+      Play takes. Before uploading, switch the release build in
+      app/build.gradle.kts to the release signing key and raise versionCode.
+    cmds:
+      - "{{.GRADLE}} :app:bundleRelease"
+
+  test:
+    desc: Run the unit tests (no device needed)
+    cmds:
+      - "{{.GRADLE}} :app:testDebugUnitTest"
+
+  test-device:
+    desc: Run the gesture tests on a watch or virtual watch
+    summary: |
+      Run the gesture tests on every attached device, or on DEVICE if given.
+      Gradle can remove the app from the device afterwards, and its saved
+      settings with it. Run "task deploy" to put it back.
+    cmds:
+      - "{{if .DEVICE}}ANDROID_SERIAL={{.DEVICE}} {{end}}{{.GRADLE}} :app:connectedDebugAndroidTest"
+
+  check:
+    desc: Run the unit tests and generator self-check, and build the app
+    cmds:
+      - "{{.PYTHON}} tools/gen_anicraft.py --check"
+      - "{{.GRADLE}} :app:testDebugUnitTest :app:assembleDebug"
+
+  clean:
+    desc: Delete the build output
+    cmds:
+      - "{{.GRADLE}} clean"
+
+  # ---- watch --------------------------------------------------------------- #
+
+  devices:
+    desc: List attached watches and virtual watches
+    cmds:
+      - adb devices -l
+
+  pair:
+    desc: Pair with a watch, once per watch (ADDR=ip:pairing-port)
+    summary: |
+      Pair this computer with a watch. Needed once per watch, and not at all on
+      Wear OS 3 (Galaxy Watch 4).
+
+        task pair ADDR=192.168.1.20:37123
+
+      1. Settings > About watch > Software: tap the software version or build
+         number until developer options unlock.
+      2. Settings > Developer options: turn on ADB debugging, then Wireless
+         debugging.
+      3. Tap "Pair new device". Use the address and port shown there, and type
+         the pairing code when asked.
+
+      The watch and the computer must be on the same Wi-Fi; a phone hotspot
+      works. See DEPLOY_TO_WATCH.md.
+    interactive: true
+    requires:
+      vars: [ADDR]
+    cmds:
+      - adb pair {{.ADDR}}
+
+  connect:
+    desc: Connect to a paired watch (ADDR=ip:port)
+    summary: |
+      Connect to a watch over Wi-Fi. Needed each session.
+
+        task connect ADDR=192.168.1.20:41235
+
+      Use the address on the main Wireless debugging screen. Its port is not the
+      pairing port.
+    requires:
+      vars: [ADDR]
+    cmds:
+      - adb connect {{.ADDR}}
+      - adb devices
+
+  disconnect:
+    desc: Disconnect every watch connected over Wi-Fi
+    cmds:
+      - adb disconnect
+
+  adb-restart:
+    desc: Restart adb when a connection is stuck
+    cmds:
+      - adb kill-server
+      - adb start-server
+
+  emulator:
+    desc: Start a virtual watch (AVD=name)
+    summary: |
+      Start a virtual watch and keep running until it is closed.
+
+        task emulator AVD=Wear_OS_Large_Round
+
+      Virtual watches have no speech engine, so the app is silent there and says
+      so at the top of the play screen.
+    vars:
+      AVD: '{{.AVD | default "Wear_OS_XL_Round"}}'
+      SDK: '{{.ANDROID_HOME | default (printf "%s/Android/Sdk" (.LOCALAPPDATA | default .HOME))}}'
+    cmds:
+      - '"{{.SDK | toSlash}}/emulator/emulator" -avd {{.AVD}}'
+
+  install:
+    desc: Install the debug app that is already built, with adb
+    summary: |
+      Install app-debug.apk with adb, without building it. An installed copy is
+      updated and keeps its settings.
+
+        task install
+        task install DEVICE=192.168.1.20:41235
+
+      INSTALL_FAILED_UPDATE_INCOMPATIBLE means the watch has a copy signed with
+      another key. "task uninstall" clears it, along with its settings.
+    preconditions:
+      - sh: test -f {{.DEBUG_APK}}
+        msg: 'No debug app built yet. Run "task build" first.'
+    cmds:
+      - "{{.ADB}} install -r {{.DEBUG_APK}}"
+
+  install-release:
+    desc: Install the release app that is already built, with adb
+    preconditions:
+      - sh: test -f {{.RELEASE_APK}}
+        msg: 'No release app built yet. Run "task build-release" first.'
+    cmds:
+      - "{{.ADB}} install -r {{.RELEASE_APK}}"
+
+  launch:
+    desc: Open the app on the watch
+    cmds:
+      - "{{.ADB}} shell am start -n {{.APP_ID}}/{{.ACTIVITY}}"
+
+  deploy:
+    desc: Build the debug app, install it and open it
+    cmds:
+      - task: build
+      - task: install
+      - task: launch
+
+  deploy-release:
+    desc: Build the release app, install it and open it
+    cmds:
+      - task: build-release
+      - task: install-release
+      - task: launch
+
+  uninstall:
+    desc: Remove the app and its settings from the watch
+    prompt: This removes the app and its saved settings from the watch. Continue?
+    cmds:
+      - "{{.ADB}} uninstall {{.APP_ID}}"
+
+  # ---- animations ---------------------------------------------------------- #
+
+  gen:
+    desc: Write every animation into the app
+    summary: |
+      Rebuild app/src/main/assets/animations/*.json and the gallery data from the
+      drawings in tools/. Takes about 25 seconds.
+
+      A redraw in tools/anicraft_art_*.py wins over tools/critters/<name>.py.
+      Edits made by hand in AniCraft are not picked up.
+    cmds:
+      - "{{.PYTHON}} tools/gen_critters.py"
+
+  preview:
+    desc: Live preview that redraws an animal as you save it
+    summary: |
+      Open http://localhost:8765/ on the animal you edited last. Nothing is
+      written into the app; run "task gen" for that. Ctrl-C stops it.
+
+        task preview -- gorilla
+        task preview -- --port 9000
+    cmds:
+      - "{{.PYTHON}} tools/live_preview.py {{.CLI_ARGS}}"
+
+  gallery:
+    desc: Serve the gallery of all the animations in the app
+    summary: |
+      Serve the repo to this computer only, then open
+      http://127.0.0.1:8099/tools/preview/gallery.html
+      Ctrl-C stops it.
+    cmds:
+      - "{{.PYTHON}} -m http.server 8099 --bind 127.0.0.1"
+
+  gen-anicraft:
+    desc: Build the editable AniCraft files that do not exist yet
+    summary: |
+      Build tools/anicraft/<name>.anicraft for each animal that has none.
+
+        task gen-anicraft -- fox duck
+        task gen-anicraft -- fox --force
+
+      --force rebuilds the named animals and DISCARDS edits made in AniCraft.
+      Set ANICRAFT_CLI if anicraft-cli.exe is not in its usual folder.
+    cmds:
+      - "{{.PYTHON}} tools/gen_anicraft.py {{.CLI_ARGS}}"
+
+  # ---- sounds -------------------------------------------------------------- #
+
+  sounds-fetch:
+    desc: Download freely licensed animal sounds to listen to
+    summary: |
+      Search Wikimedia Commons and save clips in sounds/, which git ignores.
+
+        task sounds-fetch -- --report              search only
+        task sounds-fetch -- --only rooster        just these animals
+        task sounds-fetch -- --candidates 5        five each, to choose from
+        task sounds-fetch -- --max-seconds 20      accept longer clips
+        task sounds-fetch -- --verbose             say why clips were skipped
+
+      Listen to them, and save the one you pick as sounds/<name>.<ext>.
+    cmds:
+      - "{{.PYTHON}} tools/fetch_sounds.py {{.CLI_ARGS}}"
+
+  sounds-wire:
+    desc: Copy the chosen sounds into the app
+    summary: |
+      Copy sounds/<name>.<ext> into app/src/main/res/raw/ and add it to
+      CritterCatalog.kt.
+
+        task sounds-wire -- --dry-run         show the changes only
+        task sounds-wire -- --only cat dog    just these animals
+    cmds:
+      - "{{.PYTHON}} tools/wire_sounds.py {{.CLI_ARGS}}"

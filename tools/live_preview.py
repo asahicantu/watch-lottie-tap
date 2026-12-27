@@ -5,14 +5,15 @@
     python tools/live_preview.py --port 9000
 
 It serves one page on http://localhost:8765/ that rebuilds the animal you are
-looking at straight from `tools/critters/<name>.py` every time the file
+looking at straight from `tools/critters/<name>.py`, or from its redraw in
+`tools/anicraft_art_*.py` when it has one, every time the file
 changes on disk - no restart, no regenerating all 120, no writing anything
 into the repo. Saving a file with a syntax error puts the traceback on the
 page and keeps the last good frame up, so a broken edit costs you nothing.
 
 Editing a different animal switches the page to it, which means the preview
-follows you around as you work. `critter_parts.py` and `lottie_kit.py` are
-watched too, so a change to a shared feature rebuilds whatever is on screen.
+follows you around as you work. The redraws, `critter_parts.py` and
+`lottie_kit.py` are watched too, so a change to a shared feature rebuilds whatever is on screen.
 
 The page also has an inspector: a tree of every named layer/group in the
 animation (an eye, a pupil, a tuft - whatever `critter_parts.py` named its
@@ -45,7 +46,7 @@ sys.path.insert(0, TOOLS)
 import critters  # noqa: E402
 
 CRITTER_DIR = os.path.join(TOOLS, "critters")
-SHARED_FILES = ("critter_parts.py", "lottie_kit.py", "lottie_bounds.py")
+SHARED_FILES = tuple(m + ".py" for m in critters.SHARED)
 POLL_SECONDS = 0.25
 
 
@@ -72,8 +73,7 @@ class Build(object):
         try:
             # forget the cached modules, so the file on disk is what runs
             critters.reset()
-            critter_parts = importlib.import_module("critter_parts")
-            animation = critter_parts.critter(name, critters.load(name)())
+            animation = importlib.import_module("gen_anicraft").lottie(name)
         except Exception:
             error = traceback.format_exc()
         with self.lock:
