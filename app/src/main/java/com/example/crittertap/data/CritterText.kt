@@ -296,6 +296,11 @@ object CritterTexts {
         "actions/laugh" to CritterText("Laugh", "Laugh. She holds her tummy and laughs out loud.", "Ha ha ha!"),
         "actions/talk" to CritterText("Talk", "Talk. He moves his mouth and hands as he talks.", "Blah, blah!"),
         "actions/sing" to CritterText("Sing", "Sing. She sings into a microphone and music notes float up.", "La la la!"),
+        "actions/dance" to CritterText("Dance", "Dance. He sways, spins his arms and taps his feet.", ""),
+        "actions/clap" to CritterText("Clap", "Clap. She claps her hands together.", "Clap, clap!"),
+        "actions/wave" to CritterText("Wave", "Wave. He lifts his hand and waves it side to side.", "Bye-bye!"),
+        "actions/hug" to CritterText("Hug", "Hug. She wraps both arms around a teddy bear.", "Aww!"),
+        "actions/kiss" to CritterText("Kiss", "Kiss. He blows a kiss from his hand.", "Mwah!"),
     )
 
     private val spanish = mapOf(
@@ -580,6 +585,11 @@ object CritterTexts {
         "actions/laugh" to CritterText("Reír", "Reír. Se agarra la barriga y suelta una carcajada.", "¡Ja, ja, ja!"),
         "actions/talk" to CritterText("Hablar", "Hablar. Mueve la boca y las manos mientras conversa.", "¡Bla, bla!"),
         "actions/sing" to CritterText("Cantar", "Cantar. Entona una canción en un micrófono y salen notas.", "¡La, la, la!"),
+        "actions/dance" to CritterText("Bailar", "Bailar. Se mece, gira los brazos y mueve los pies.", ""),
+        "actions/clap" to CritterText("Aplaudir", "Aplaudir. Junta las palmas una y otra vez.", "¡Plas, plas!"),
+        "actions/wave" to CritterText("Saludar", "Saludar. Levanta la mano y la mueve de lado a lado.", "¡Hola!"),
+        "actions/hug" to CritterText("Abrazar", "Abrazar. Rodea a su osito con los dos brazos.", "¡Ayyy!"),
+        "actions/kiss" to CritterText("Besar", "Besar. Lanza un beso con la mano.", "¡Muac!"),
     )
 
     private val norwegian = mapOf(
@@ -863,6 +873,11 @@ object CritterTexts {
         "actions/laugh" to CritterText("Le", "Le. Hun holder seg på magen og ler høyt.", "Ha ha ha!"),
         "actions/talk" to CritterText("Snakke", "Snakke. Han beveger munnen og hendene mens han snakker.", "Bla, bla!"),
         "actions/sing" to CritterText("Synge", "Synge. Hun synger i en mikrofon og noter flyter opp.", "La la la!"),
+        "actions/dance" to CritterText("Danse", "Danse. Han vugger, svinger armene rundt og tripper med føttene.", ""),
+        "actions/clap" to CritterText("Klappe", "Klappe. Hun klapper i hendene.", "Klapp, klapp!"),
+        "actions/wave" to CritterText("Vinke", "Vinke. Han løfter hånden og vinker frem og tilbake.", "Ha det!"),
+        "actions/hug" to CritterText("Klemme", "Klemme. Hun legger begge armene rundt en bamse.", "Åhh!"),
+        "actions/kiss" to CritterText("Kysse", "Kysse. Han sender et slengkyss med hånden.", "Nuss!"),
     )
 
     private fun table(language: Language) = when (language) {
