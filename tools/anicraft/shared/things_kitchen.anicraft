@@ -1813,152 +1813,6 @@
         "timeline": {
           "layers": [
             {
-              "id": 100,
-              "name": "Strawberry",
-              "kind": "Normal",
-              "visible": true,
-              "locked": false,
-              "outline": false,
-              "color": {
-                "r": 0.4,
-                "g": 0.73333335,
-                "b": 0.41568628,
-                "a": 1.0
-              },
-              "keyframes": [
-                {
-                  "start": 0,
-                  "duration": 90,
-                  "elements": [
-                    {
-                      "id": 106,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          106.0,
-                          191.5
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Symbol": {
-                          "symbol": 104,
-                          "loop_mode": "Loop",
-                          "first_frame": 0
-                        }
-                      }
-                    }
-                  ],
-                  "tween": null,
-                  "motion": {
-                    "target": 106,
-                    "tracks": [
-                      {
-                        "property": "x",
-                        "keys": [
-                          {
-                            "frame": 0,
-                            "value": 103.0
-                          },
-                          {
-                            "frame": 12,
-                            "value": 103.0
-                          },
-                          {
-                            "frame": 24,
-                            "value": 103.0
-                          },
-                          {
-                            "frame": 32,
-                            "value": 95.0
-                          },
-                          {
-                            "frame": 36,
-                            "value": 95.0
-                          },
-                          {
-                            "frame": 40,
-                            "value": 95.0
-                          },
-                          {
-                            "frame": 59,
-                            "value": 95.0
-                          },
-                          {
-                            "frame": 74,
-                            "value": 103.0
-                          },
-                          {
-                            "frame": 89,
-                            "value": 103.0
-                          }
-                        ]
-                      },
-                      {
-                        "property": "y",
-                        "keys": [
-                          {
-                            "frame": 0,
-                            "value": 201.0
-                          },
-                          {
-                            "frame": 12,
-                            "value": 195.0
-                          },
-                          {
-                            "frame": 24,
-                            "value": 201.0
-                          },
-                          {
-                            "frame": 32,
-                            "value": 234.0
-                          },
-                          {
-                            "frame": 36,
-                            "value": 223.0
-                          },
-                          {
-                            "frame": 40,
-                            "value": 234.0
-                          },
-                          {
-                            "frame": 59,
-                            "value": 234.0
-                          },
-                          {
-                            "frame": 74,
-                            "value": 201.0
-                          },
-                          {
-                            "frame": 82,
-                            "value": 195.0
-                          },
-                          {
-                            "frame": 89,
-                            "value": 201.0
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  "label": ""
-                }
-              ]
-            },
-            {
               "id": 94,
               "name": "Fork",
               "kind": "Normal",
@@ -1981,12 +1835,12 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          150.0,
-                          148.0
+                          0.76604444,
+                          0.6427876,
+                          -0.6427876,
+                          0.76604444,
+                          178.0,
+                          112.0
                         ]
                       },
                       "color": {
@@ -2017,39 +1871,55 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 178.0
+                            "value": 181.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
-                            "frame": 12,
-                            "value": 178.0
+                            "frame": 8,
+                            "value": 183.0
                           },
                           {
-                            "frame": 24,
-                            "value": 178.0
+                            "frame": 18,
+                            "value": 159.0
                           },
                           {
-                            "frame": 40,
-                            "value": 178.0
+                            "frame": 22,
+                            "value": 157.0
                           },
                           {
-                            "frame": 52,
-                            "value": 169.0
+                            "frame": 26,
+                            "value": 159.0
                           },
                           {
-                            "frame": 55,
-                            "value": 164.0
+                            "frame": 30,
+                            "value": 159.0
                           },
                           {
-                            "frame": 59,
-                            "value": 169.0
+                            "frame": 60,
+                            "value": 159.0
                           },
                           {
-                            "frame": 74,
-                            "value": 178.0
+                            "frame": 72,
+                            "value": 159.0
+                          },
+                          {
+                            "frame": 76,
+                            "value": 159.0
+                          },
+                          {
+                            "frame": 86,
+                            "value": 181.0
                           },
                           {
                             "frame": 89,
-                            "value": 178.0
+                            "value": 181.0
                           }
                         ]
                       },
@@ -2058,43 +1928,81 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 112.0
+                            "value": 106.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
                           },
                           {
-                            "frame": 12,
-                            "value": 106.0
+                            "frame": 8,
+                            "value": 101.0
                           },
                           {
-                            "frame": 24,
-                            "value": 112.0
+                            "frame": 18,
+                            "value": 152.0
                           },
                           {
-                            "frame": 40,
-                            "value": 112.0
+                            "frame": 22,
+                            "value": 156.0
+                          },
+                          {
+                            "frame": 26,
+                            "value": 152.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 152.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 102.0
                           },
                           {
                             "frame": 52,
-                            "value": 145.0
+                            "value": 98.0
                           },
                           {
-                            "frame": 55,
-                            "value": 150.0
+                            "frame": 60,
+                            "value": 102.0
                           },
                           {
-                            "frame": 59,
-                            "value": 145.0
+                            "frame": 72,
+                            "value": 152.0
                           },
                           {
-                            "frame": 74,
-                            "value": 112.0
+                            "frame": 76,
+                            "value": 152.0
                           },
                           {
-                            "frame": 82,
+                            "frame": 86,
                             "value": 106.0
                           },
                           {
                             "frame": 89,
-                            "value": 112.0
+                            "value": 106.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 82.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 82.0
                           }
                         ]
                       },
@@ -2103,7 +2011,141 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 40.0
+                            "value": 36.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 100,
+              "name": "Strawberry",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 90,
+                  "elements": [
+                    {
+                      "id": 106,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          103.0,
+                          201.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 104,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 106,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 89,
+                            "value": 100.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 232.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.37,
+                                0.0,
+                                0.63,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 18,
+                            "value": 232.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 234.0
+                          },
+                          {
+                            "frame": 26,
+                            "value": 232.0
+                          },
+                          {
+                            "frame": 30,
+                            "value": 232.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 184.0
+                          },
+                          {
+                            "frame": 52,
+                            "value": 180.0
+                          },
+                          {
+                            "frame": 60,
+                            "value": 184.0
+                          },
+                          {
+                            "frame": 72,
+                            "value": 232.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 232.0
                           }
                         ]
                       }
