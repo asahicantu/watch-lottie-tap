@@ -48,7 +48,6 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.wear.compose.material3.MaterialTheme
-import androidx.wear.compose.material3.Text
 import androidx.wear.tooling.preview.devices.WearDevices
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -225,16 +224,17 @@ fun PlayScreen(
                     ) { openAudioSettings() },
                 contentAlignment = Alignment.TopCenter,
             ) {
-                // It lies over the animation, so it brings its own background.
-                Text(
+                // It lies over the animation, so it brings its own background and stays on one line.
+                FittedText(
                     text = when (voiceStatus) {
                         CritterVoice.Status.NoEngine -> strings.noVoice
                         CritterVoice.Status.NoAudioOutput -> strings.noAudio
                         else -> ""
                     },
-                    style = MaterialTheme.typography.labelSmall,
-                    color = CritterColors.UnselectedContent,
-                    textAlign = TextAlign.Center,
+                    style = MaterialTheme.typography.labelSmall.copy(
+                        color = CritterColors.UnselectedContent,
+                        textAlign = TextAlign.Center,
+                    ),
                     modifier = Modifier
                         .padding(top = 16.dp)
                         .widthIn(max = 128.dp)
