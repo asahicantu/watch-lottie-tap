@@ -326,6 +326,8 @@ object CritterCatalog {
         critter("things/traffic_light", 0xFF66BB6A),
         critter("things/bridge", 0xFFBCAAA4),
         critter("things/building", 0xFFA1B5C8),
+        critter("things/castle", 0xFFC5B4E3),
+        critter("things/lighthouse", 0xFFFF8A80),
         critter("things/map", 0xFFE6D3A3),
         critter("things/globe", 0xFF4FC3F7),
         critter("things/notebook", 0xFF7986CB),
