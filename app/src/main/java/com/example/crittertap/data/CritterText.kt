@@ -365,6 +365,7 @@ object CritterTexts {
         "actions/write" to CritterText("Write", "Write. He moves a pencil across a page.", ""),
         "actions/read" to CritterText("Read", "Read. She holds an open book and turns the page.", ""),
         "actions/build" to CritterText("Build", "Build. He stacks blocks into a tall tower.", "Click, clack!"),
+        "actions/cook" to CritterText("Cook", "Cook. She wears a chef hat and holds a pan.", "Sizzle!"),
         "actions/stir" to CritterText("Stir", "Stir. He moves a spoon round and round in a bowl.", ""),
     )
 
@@ -719,6 +720,7 @@ object CritterTexts {
         "actions/write" to CritterText("Escribir", "Escribir. Mueve un lápiz sobre una hoja.", ""),
         "actions/read" to CritterText("Leer", "Leer. Sostiene un libro abierto y pasa la página.", ""),
         "actions/build" to CritterText("Construir", "Construir. Apila bloques y hace una torre alta.", "¡Clic, clac!"),
+        "actions/cook" to CritterText("Cocinar", "Cocinar. Usa un gorro de chef y sostiene una sartén.", "¡Chsss!"),
         "actions/stir" to CritterText("Revolver", "Revolver. Da vueltas con una cuchara dentro de un tazón.", ""),
     )
 
@@ -1072,6 +1074,7 @@ object CritterTexts {
         "actions/write" to CritterText("Skrive", "Skrive. Han skriver med blyant på et ark.", ""),
         "actions/read" to CritterText("Lese", "Lese. Hun holder en åpen bok og blar om.", ""),
         "actions/build" to CritterText("Bygge", "Bygge. Han stabler klosser til et høyt tårn.", "Klikk, klakk!"),
+        "actions/cook" to CritterText("Lage mat", "Lage mat. Hun har på seg kokkelue og holder en stekepanne.", "Fres!"),
         "actions/stir" to CritterText("Røre", "Røre. Han rører rundt og rundt i en bolle med en skje.", ""),
     )
 
