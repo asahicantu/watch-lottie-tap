@@ -307,6 +307,7 @@ object CritterCatalog {
         critter("things/couch", 0xFFEF9A9A),
         critter("things/bench", 0xFFD7A86E),
         critter("things/desk", 0xFFBC9A7A),
+        critter("things/curtain", 0xFFBA68C8),
         critter("things/stairs", 0xFFD7A86E),
         critter("things/crane", 0xFFFFC107),
         critter("things/motorcycle", 0xFFFF6E6E),
@@ -328,6 +329,8 @@ object CritterCatalog {
         critter("things/headphones", 0xFFEA80FC),
         critter("things/napkin", 0xFFF8BBD0),
         critter("things/knife", 0xFFCFD8DC),
+        critter("things/quilt", 0xFF9CCC65),
+        critter("things/hammock", 0xFF4DB6AC),
         critter("things/wheel", 0xFF9E9E9E),
     )
     private val actions: List<Critter> = listOf(
