@@ -323,7 +323,8 @@ private fun CritterStage(
             text = text.label,
             style = nameStyle.copy(
                 fontWeight = FontWeight.SemiBold,
-                color = critter.accent.copy(alpha = labelAlpha),
+                // Gone at once while the next drawing loads; only its return is faded.
+                color = critter.accent.copy(alpha = if (composition == null) 0f else labelAlpha),
                 textAlign = TextAlign.Center,
             ),
             modifier = Modifier
