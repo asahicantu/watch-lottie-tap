@@ -724,7 +724,7 @@ object CritterTexts {
         "actions/build" to CritterText("Construir", "Construir. Apila bloques y hace una torre alta.", "¡Clic, clac!"),
         "actions/cook" to CritterText("Cocinar", "Cocinar. Usa un gorro de chef y sostiene una sartén.", "¡Chsss!"),
         "actions/stir" to CritterText("Revolver", "Revolver. Da vueltas con una cuchara dentro de un tazón.", ""),
-        "actions/pour" to CritterText("Verter", "Verter. Inclina una jarra y llena un vaso.", "¡Gluglú!"),
+        "actions/pour" to CritterText("Verter", "Verter. Inclina una jarra y llena una taza.", "¡Gluglú!"),
         "actions/wash" to CritterText("Lavar", "Lavar. Se frota las manos con jabón bajo el agua.", "¡Chof, chof!"),
     )
 
