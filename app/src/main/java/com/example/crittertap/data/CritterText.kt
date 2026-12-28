@@ -369,6 +369,7 @@ object CritterTexts {
         "actions/stir" to CritterText("Stir", "Stir. He moves a spoon round and round in a bowl.", ""),
         "actions/pour" to CritterText("Pour", "Pour. She tips a jug and fills a cup.", "Glug, glug!"),
         "actions/wash" to CritterText("Wash", "Wash. He rubs his soapy hands under the water.", "Splish, splash!"),
+        "actions/brush_teeth" to CritterText("Brush Teeth", "Brush Teeth. She brushes her teeth up and down with foam.", "Scrub, scrub!"),
     )
 
     private val spanish = mapOf(
@@ -726,6 +727,7 @@ object CritterTexts {
         "actions/stir" to CritterText("Revolver", "Revolver. Da vueltas con una cuchara dentro de un tazón.", ""),
         "actions/pour" to CritterText("Verter", "Verter. Inclina una jarra y llena una taza.", "¡Gluglú!"),
         "actions/wash" to CritterText("Lavar", "Lavar. Se frota las manos con jabón bajo el agua.", "¡Chof, chof!"),
+        "actions/brush_teeth" to CritterText("Cepillar dientes", "Cepillar dientes. Pasa el cepillo arriba y abajo con mucha espuma.", "¡Chiqui, chiqui!"),
     )
 
     private val norwegian = mapOf(
@@ -1082,6 +1084,7 @@ object CritterTexts {
         "actions/stir" to CritterText("Røre", "Røre. Han rører rundt og rundt i en bolle med en skje.", ""),
         "actions/pour" to CritterText("Helle", "Helle. Hun heller fra en mugge og fyller en kopp.", "Glugg, glugg!"),
         "actions/wash" to CritterText("Vaske", "Vaske. Han gnir hendene med såpe under vannet.", "Splisj, splasj!"),
+        "actions/brush_teeth" to CritterText("Pusse tenner", "Pusse tenner. Hun pusser tennene opp og ned med masse skum.", "Skrubb, skrubb!"),
     )
 
     private fun table(language: Language) = when (language) {
