@@ -384,6 +384,7 @@ object CritterTexts {
         "actions/bathe" to CritterText("Bathe", "Bathe. She sits in a bathtub full of bubbles.", "Splash, splash!"),
         "actions/get_dressed" to CritterText("Get Dressed", "Get Dressed. He pulls a shirt over his head.", ""),
         "actions/sweep" to CritterText("Sweep", "Sweep. She moves a broom from side to side.", "Swish, swish!"),
+        "actions/dig" to CritterText("Dig", "Dig. He scoops sand with a small shovel.", ""),
     )
 
     private val spanish = mapOf(
@@ -756,6 +757,7 @@ object CritterTexts {
         "actions/bathe" to CritterText("Bañarse", "Bañarse. Está en la bañera llena de burbujas.", "¡Chapuzón!"),
         "actions/get_dressed" to CritterText("Vestirse", "Vestirse. Se mete la camiseta por la cabeza.", ""),
         "actions/sweep" to CritterText("Barrer", "Barrer. Mueve la escoba de un lado a otro.", "¡Ras, ras!"),
+        "actions/dig" to CritterText("Cavar", "Cavar. Saca arena con una pala pequeña.", ""),
     )
 
     private val norwegian = mapOf(
@@ -1127,6 +1129,7 @@ object CritterTexts {
         "actions/bathe" to CritterText("Bade", "Bade. Hun sitter i et badekar fullt av bobler.", "Plask, plask!"),
         "actions/get_dressed" to CritterText("Kle på seg", "Kle på seg. Han drar en T-skjorte over hodet.", ""),
         "actions/sweep" to CritterText("Feie", "Feie. Hun feier med en kost fra side til side.", "Svisj, svisj!"),
+        "actions/dig" to CritterText("Grave", "Grave. Han graver i sanden med en liten spade.", ""),
     )
 
     private fun table(language: Language) = when (language) {
