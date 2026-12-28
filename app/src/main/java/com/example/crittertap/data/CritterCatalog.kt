@@ -328,6 +328,8 @@ object CritterCatalog {
         critter("things/building", 0xFFA1B5C8),
         critter("things/castle", 0xFFC5B4E3),
         critter("things/lighthouse", 0xFFFF8A80),
+        critter("things/tent", 0xFFFFA726),
+        critter("things/fence", 0xFFDCC48E),
         critter("things/map", 0xFFE6D3A3),
         critter("things/globe", 0xFF4FC3F7),
         critter("things/notebook", 0xFF7986CB),

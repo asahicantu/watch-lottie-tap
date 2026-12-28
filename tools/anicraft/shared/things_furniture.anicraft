@@ -13723,7 +13723,7 @@
                 },
                 {
                   "start": 89,
-                  "duration": 18,
+                  "duration": 1,
                   "elements": [
                     {
                       "id": 971,
@@ -13986,7 +13986,7 @@
                 },
                 {
                   "start": 89,
-                  "duration": 18,
+                  "duration": 1,
                   "elements": [
                     {
                       "id": 985,
@@ -14249,7 +14249,7 @@
                 },
                 {
                   "start": 89,
-                  "duration": 18,
+                  "duration": 1,
                   "elements": [
                     {
                       "id": 969,
@@ -14512,7 +14512,7 @@
                 },
                 {
                   "start": 89,
-                  "duration": 18,
+                  "duration": 1,
                   "elements": [
                     {
                       "id": 968,
@@ -14775,7 +14775,7 @@
                 },
                 {
                   "start": 89,
-                  "duration": 18,
+                  "duration": 1,
                   "elements": [
                     {
                       "id": 967,
@@ -15038,7 +15038,7 @@
                 },
                 {
                   "start": 89,
-                  "duration": 18,
+                  "duration": 1,
                   "elements": [
                     {
                       "id": 966,
@@ -15301,7 +15301,7 @@
                 },
                 {
                   "start": 89,
-                  "duration": 18,
+                  "duration": 1,
                   "elements": [
                     {
                       "id": 965,
@@ -15564,7 +15564,7 @@
                 },
                 {
                   "start": 89,
-                  "duration": 18,
+                  "duration": 1,
                   "elements": [
                     {
                       "id": 964,
@@ -15827,7 +15827,7 @@
                 },
                 {
                   "start": 89,
-                  "duration": 18,
+                  "duration": 1,
                   "elements": [
                     {
                       "id": 963,
@@ -16090,7 +16090,7 @@
                 },
                 {
                   "start": 89,
-                  "duration": 18,
+                  "duration": 1,
                   "elements": [
                     {
                       "id": 982,
@@ -16353,7 +16353,7 @@
                 },
                 {
                   "start": 89,
-                  "duration": 18,
+                  "duration": 1,
                   "elements": [
                     {
                       "id": 962,
@@ -16416,7 +16416,7 @@
               "keyframes": [
                 {
                   "start": 0,
-                  "duration": 107,
+                  "duration": 90,
                   "elements": [
                     {
                       "id": 1002,
