@@ -1025,7 +1025,46 @@
                 },
                 {
                   "start": 57,
-                  "duration": 33,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 315,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          0.9,
+                          151.0,
+                          110.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 83,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 58,
+                  "duration": 32,
                   "elements": [],
                   "tween": null,
                   "label": ""
@@ -3311,7 +3350,46 @@
                 },
                 {
                   "start": 57,
-                  "duration": 33,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 309,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          0.9,
+                          151.0,
+                          110.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 77,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                },
+                {
+                  "start": 58,
+                  "duration": 32,
                   "elements": [],
                   "tween": null,
                   "label": ""
@@ -3664,6 +3742,10 @@
                           },
                           {
                             "frame": 57,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 58,
                             "value": 100.0
                           }
                         ]
@@ -3857,6 +3939,10 @@
                           },
                           {
                             "frame": 57,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 58,
                             "value": 100.0
                           }
                         ]
