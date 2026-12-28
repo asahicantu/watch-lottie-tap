@@ -355,6 +355,7 @@ object CritterCatalog {
         critter("actions/push", 0xFFB39DDB),
         critter("actions/pull", 0xFFCE93D8),
         critter("actions/carry", 0xFFD7A86E),
+        critter("actions/cut", 0xFFEF9A9A),
     )
 
     // Below the four lists: an object initialises top to bottom.
