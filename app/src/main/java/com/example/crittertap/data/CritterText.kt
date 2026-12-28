@@ -400,6 +400,7 @@ object CritterTexts {
         "actions/point" to CritterText("Point", "Point. She stretches out one finger to show a star.", "Look!"),
         "actions/listen" to CritterText("Listen", "Listen. He cups his hand behind his ear.", ""),
         "actions/look" to CritterText("Look", "Look. She peers through her hands like binoculars.", ""),
+        "actions/whisper" to CritterText("Whisper", "Whisper. He cups his mouth and speaks very softly.", "Psst!"),
     )
 
     private val spanish = mapOf(
@@ -788,6 +789,7 @@ object CritterTexts {
         "actions/point" to CritterText("Señalar", "Señalar. Estira un dedo para mostrar una estrella.", "¡Mira!"),
         "actions/listen" to CritterText("Escuchar", "Escuchar. Pone la mano detrás de la oreja.", ""),
         "actions/look" to CritterText("Mirar", "Mirar. Se pone las manos como unos prismáticos.", ""),
+        "actions/whisper" to CritterText("Susurrar", "Susurrar. Se tapa un lado de la boca y habla muy bajito.", "¡Chsss!"),
     )
 
     private val norwegian = mapOf(
@@ -1175,6 +1177,7 @@ object CritterTexts {
         "actions/point" to CritterText("Peke", "Peke. Hun strekker ut en finger og peker på en stjerne.", "Se!"),
         "actions/listen" to CritterText("Lytte", "Lytte. Han holder hånden bak øret.", ""),
         "actions/look" to CritterText("Se", "Se. Hun lager en kikkert med hendene og ser gjennom den.", ""),
+        "actions/whisper" to CritterText("Hviske", "Hviske. Han holder hånden ved munnen og snakker veldig lavt.", "Pssst!"),
     )
 
     private fun table(language: Language) = when (language) {
