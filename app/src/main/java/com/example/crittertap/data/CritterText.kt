@@ -1064,7 +1064,7 @@ object CritterTexts {
         "actions/carry" to CritterText("Bære", "Bære. Han går med en stor eske i armene.", ""),
         "actions/cut" to CritterText("Klippe", "Klippe. Hun klipper i papir med en rund barnesaks.", "Klipp, klipp!"),
         "actions/draw" to CritterText("Tegne", "Tegne. Han tegner en sol med en fargestift.", ""),
-        "actions/paint" to CritterText("Male", "Male. Hun maler med sterke farger på et stort ark.", ""),
+        "actions/paint" to CritterText("Male", "Male. Hun maler med sterk farge på et stort ark.", ""),
         "actions/write" to CritterText("Skrive", "Skrive. Han skriver med blyant på et ark.", ""),
         "actions/read" to CritterText("Lese", "Lese. Hun holder en åpen bok og blar om.", ""),
     )
