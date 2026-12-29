@@ -371,6 +371,8 @@ object CritterCatalog {
         critter("things/button", 0xFF81C784),
         critter("things/zipper", 0xFFB0BEC5),
         critter("things/belt", 0xFFCD853F),
+        critter("things/skirt", 0xFFCE93D8),
+        critter("things/coat", 0xFFE08E6D),
         critter("things/napkin", 0xFFF8BBD0),
         critter("things/knife", 0xFFCFD8DC),
         critter("things/quilt", 0xFF9CCC65),
