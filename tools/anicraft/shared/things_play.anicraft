@@ -8658,6 +8658,51 @@
                             "value": 99.0
                           }
                         ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 11,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 34,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 57,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 78,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 79,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 89,
+                            "value": 100.0
+                          }
+                        ]
                       }
                     ]
                   },
@@ -8845,6 +8890,51 @@
                           },
                           {
                             "frame": 79,
+                            "value": 0.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 10,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 11,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 34,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 35,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 55,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 56,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 79,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 80,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 89,
                             "value": 0.0
                           }
                         ]
