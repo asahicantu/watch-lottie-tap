@@ -64,7 +64,7 @@ class CritterTextTest {
                 assertNotEquals("$id/$language", text.description, text.noise)
                 assertTrue(
                     "$id/$language description should be a sentence",
-                    text.description.trimEnd().endsWith("."),
+                    text.description.last() in ".!",
                 )
             }
         }

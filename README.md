@@ -2,7 +2,8 @@
 
 A standalone Wear OS app for Samsung Galaxy Watch. It plays a Lottie animation
 in the middle of the screen and speaks it aloud: first a sentence about it, then
-its noise. **446 items**: 150 animals, 36 feelings, 200 things and 60 actions, in
+its noise. **453 items**: 150 animals, 36 feelings, 200 things, 60 actions
+and 7 of Pebble the penguin, in
 **English**, **Spanish** or **Norwegian**.
 
 ## Screens
@@ -205,7 +206,12 @@ animals in `animals.anicraft` and the menu pictures in `menu.anicraft`, one
 scene per picture. They are exported in the same way; menu pictures go to
 `animations/menu/`.
 
-Limits: 300 x 300, 30 fps, 90 frames, at most 300 kB (things 100 kB), and no motion inside a
+Pebble comes from a project of its own (`pebble.anicraft`, 600 x 600, 48 fps). Its
+exports were converted for this app: 300 x 300, 30 fps at the same speed, enlarged
+to fill the picture, and with a cream edge, or the dark blue is lost on the black
+screen.
+
+Limits: 300 x 300, 30 fps, 90 frames (Pebble's loops are shorter), at most 300 kB (things 100 kB), and no motion inside a
 moving symbol. The rig is parented layers (not bones). The children stand at
 normal size; a constant scale on `Torso` enlarges them (cry 1.2, smile 1.9).
 

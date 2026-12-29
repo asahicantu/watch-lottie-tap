@@ -4515,6 +4515,84 @@
           }
         }
       ]
+    },
+    {
+      "id": "pebble",
+      "color": "#0F6E78",
+      "icon": "animations/pebble/walk.json",
+      "names": { "english": "Pebble", "spanish": "Pebble", "norwegian": "Pebble" },
+      "items": [
+        {
+          "id": "walk",
+          "animation": "animations/pebble/walk.json",
+          "color": "#7FC8F8",
+          "texts": {
+            "english": { "name": "Walk", "description": "Pebble is walking. Waddle, waddle!", "noise": "Pat, pat, pat!" },
+            "spanish": { "name": "Caminar", "description": "Pebble está caminando. ¡Paso a paso!", "noise": "¡Pas, pas, pas!" },
+            "norwegian": { "name": "Gå", "description": "Pebble går. Vagg, vagg!", "noise": "Tripp, tripp, tripp!" }
+          }
+        },
+        {
+          "id": "run",
+          "animation": "animations/pebble/run.json",
+          "color": "#5EE0A0",
+          "texts": {
+            "english": { "name": "Run", "description": "Pebble is running really fast!", "noise": "Zoom!" },
+            "spanish": { "name": "Correr", "description": "¡Pebble corre muy rápido!", "noise": "¡Zum!" },
+            "norwegian": { "name": "Løpe", "description": "Pebble løper kjempefort!", "noise": "Svisj!" }
+          }
+        },
+        {
+          "id": "talk",
+          "animation": "animations/pebble/talk.json",
+          "color": "#FFD166",
+          "texts": {
+            "english": { "name": "Talk", "description": "Pebble is talking. Hello, friend!", "noise": "Gak gak gak!" },
+            "spanish": { "name": "Hablar", "description": "Pebble está hablando. ¡Hola, amigo!", "noise": "¡Gak, gak, gak!" },
+            "norwegian": { "name": "Snakke", "description": "Pebble snakker. Hei, venn!", "noise": "Gakk, gakk, gakk!" }
+          }
+        },
+        {
+          "id": "shout",
+          "animation": "animations/pebble/shout.json",
+          "color": "#FF6B6B",
+          "texts": {
+            "english": { "name": "Shout", "description": "Pebble is shouting. Hooray!", "noise": "Aaawk!" },
+            "spanish": { "name": "Gritar", "description": "Pebble está gritando. ¡Hurra!", "noise": "¡Aaauk!" },
+            "norwegian": { "name": "Rope", "description": "Pebble roper. Hurra!", "noise": "Aaakk!" }
+          }
+        },
+        {
+          "id": "jump",
+          "animation": "animations/pebble/jump.json",
+          "color": "#B39DFF",
+          "texts": {
+            "english": { "name": "Jump", "description": "Pebble is jumping up high!", "noise": "Boing!" },
+            "spanish": { "name": "Saltar", "description": "¡Pebble salta muy alto!", "noise": "¡Boing!" },
+            "norwegian": { "name": "Hoppe", "description": "Pebble hopper høyt!", "noise": "Boing!" }
+          }
+        },
+        {
+          "id": "eat",
+          "animation": "animations/pebble/eat.json",
+          "color": "#FF9F1C",
+          "texts": {
+            "english": { "name": "Eat", "description": "Pebble is eating a fish. Yum, yum!", "noise": "Chomp, chomp!" },
+            "spanish": { "name": "Comer", "description": "Pebble come un pescado. ¡Ñam, ñam!", "noise": "¡Ñam, ñam!" },
+            "norwegian": { "name": "Spise", "description": "Pebble spiser en fisk. Nam, nam!", "noise": "Nam, nam!" }
+          }
+        },
+        {
+          "id": "drink",
+          "animation": "animations/pebble/drink.json",
+          "color": "#4FA9E0",
+          "texts": {
+            "english": { "name": "Drink", "description": "Pebble is drinking water. Ahh!", "noise": "Glug, glug!" },
+            "spanish": { "name": "Beber", "description": "Pebble bebe agua. ¡Ahh!", "noise": "¡Glu, glu!" },
+            "norwegian": { "name": "Drikke", "description": "Pebble drikker vann. Ahh!", "noise": "Glugg, glugg!" }
+          }
+        }
+      ]
     }
   ]
 }
