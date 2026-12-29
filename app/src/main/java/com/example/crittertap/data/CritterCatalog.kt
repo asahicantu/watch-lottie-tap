@@ -373,6 +373,8 @@ object CritterCatalog {
         critter("things/hammock", 0xFF4DB6AC),
         critter("things/vase", 0xFF82B1FF),
         critter("things/picture", 0xFFE6C35C),
+        critter("things/trash_can", 0xFF90A4AE),
+        critter("things/mop", 0xFF80DEEA),
         critter("things/leaf", 0xFF8BC34A),
         critter("things/wheel", 0xFF9E9E9E),
     )
