@@ -8491,7 +8491,7 @@
               "keyframes": [
                 {
                   "start": 0,
-                  "duration": 90,
+                  "duration": 11,
                   "elements": [
                     {
                       "id": 495,
@@ -8667,8 +8667,12 @@
                             "value": 100.0
                           },
                           {
-                            "frame": 11,
+                            "frame": 10,
                             "value": 100.0
+                          },
+                          {
+                            "frame": 11,
+                            "value": 0.0
                           },
                           {
                             "frame": 12,
@@ -8680,11 +8684,19 @@
                           },
                           {
                             "frame": 34,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 35,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 55,
                             "value": 100.0
                           },
                           {
                             "frame": 56,
-                            "value": 100.0
+                            "value": 0.0
                           },
                           {
                             "frame": 57,
@@ -8696,10 +8708,554 @@
                           },
                           {
                             "frame": 79,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 80,
                             "value": 100.0
                           },
                           {
                             "frame": 89,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 11,
+                  "duration": 24,
+                  "elements": [],
+                  "tween": null,
+                  "motion": {
+                    "target": 495,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 162.0
+                          },
+                          {
+                            "frame": 23,
+                            "value": 138.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 34,
+                            "value": 150.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 45,
+                            "value": 162.0
+                          },
+                          {
+                            "frame": 68,
+                            "value": 138.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 78,
+                            "value": 149.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 23,
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 34,
+                            "value": 100.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 45,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 68,
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 78,
+                            "value": 99.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 1,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 23,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 24,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 46,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 68,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 69,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 78,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 35,
+                  "duration": 21,
+                  "elements": [
+                    {
+                      "id": 495,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.14251791,
+                          0.0,
+                          0.0,
+                          1.0,
+                          138.10916,
+                          146.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 493,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 495,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 138.10916,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 10,
+                            "value": 150.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 21,
+                            "value": 162.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 138.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 54,
+                            "value": 149.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 14.251791,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 10,
+                            "value": 100.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 21,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 54,
+                            "value": 99.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 20,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 21,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 43,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 54,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 56,
+                  "duration": 24,
+                  "elements": [],
+                  "tween": null,
+                  "motion": {
+                    "target": 495,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 162.0
+                          },
+                          {
+                            "frame": 23,
+                            "value": 138.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 33,
+                            "value": 149.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 23,
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 33,
+                            "value": 99.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 1,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 23,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 24,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 33,
+                            "value": 100.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 80,
+                  "duration": 10,
+                  "elements": [
+                    {
+                      "id": 495,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.15512024,
+                          0.0,
+                          0.0,
+                          1.0,
+                          138.12132,
+                          146.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 493,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 495,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 138.12132,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 9,
+                            "value": 149.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 15.512024,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 9,
+                            "value": 99.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 9,
                             "value": 100.0
                           }
                         ]
@@ -8726,40 +9282,8 @@
               "keyframes": [
                 {
                   "start": 0,
-                  "duration": 90,
-                  "elements": [
-                    {
-                      "id": 484,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          150.0,
-                          146.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Symbol": {
-                          "symbol": 482,
-                          "loop_mode": "Loop",
-                          "first_frame": 0
-                        }
-                      }
-                    }
-                  ],
+                  "duration": 12,
+                  "elements": [],
                   "tween": null,
                   "motion": {
                     "target": 484,
@@ -8907,11 +9431,19 @@
                           },
                           {
                             "frame": 11,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 12,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 33,
                             "value": 100.0
                           },
                           {
                             "frame": 34,
-                            "value": 100.0
+                            "value": 0.0
                           },
                           {
                             "frame": 35,
@@ -8923,11 +9455,19 @@
                           },
                           {
                             "frame": 56,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 57,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 78,
                             "value": 100.0
                           },
                           {
                             "frame": 79,
-                            "value": 100.0
+                            "value": 0.0
                           },
                           {
                             "frame": 80,
@@ -8935,6 +9475,530 @@
                           },
                           {
                             "frame": 89,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 12,
+                  "duration": 22,
+                  "elements": [
+                    {
+                      "id": 484,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.14251791,
+                          0.0,
+                          0.0,
+                          1.0,
+                          138.10916,
+                          146.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 482,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 484,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 138.10916,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 10,
+                            "value": 150.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 22,
+                            "value": 162.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 138.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 55,
+                            "value": 150.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 67,
+                            "value": 162.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 14.251791,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 10,
+                            "value": 100.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 55,
+                            "value": 100.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 67,
+                            "value": 0.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 21,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 23,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 43,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 66,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 67,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 68,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 77,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 34,
+                  "duration": 23,
+                  "elements": [],
+                  "tween": null,
+                  "motion": {
+                    "target": 484,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 162.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 138.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 33,
+                            "value": 150.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 45,
+                            "value": 162.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 33,
+                            "value": 100.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 45,
+                            "value": 0.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 1,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 21,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 23,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 44,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 45,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 46,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 55,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 57,
+                  "duration": 22,
+                  "elements": [
+                    {
+                      "id": 484,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.14251791,
+                          0.0,
+                          0.0,
+                          1.0,
+                          138.10916,
+                          146.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 482,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "motion": {
+                    "target": 484,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 138.10916,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 10,
+                            "value": 150.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 22,
+                            "value": 162.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 14.251791,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.572,
+                                0.636,
+                                1.0
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 10,
+                            "value": 100.0,
+                            "ease": {
+                              "CubicBezier": [
+                                0.364,
+                                0.0,
+                                0.636,
+                                0.428
+                              ]
+                            }
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 21,
+                            "value": 100.0
+                          },
+                          {
+                            "frame": 22,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 23,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 32,
+                            "value": 0.0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 79,
+                  "duration": 11,
+                  "elements": [],
+                  "tween": null,
+                  "motion": {
+                    "target": 484,
+                    "tracks": [
+                      {
+                        "property": "x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 162.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_x",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          }
+                        ]
+                      },
+                      {
+                        "property": "scale_y",
+                        "keys": [
+                          {
+                            "frame": 0,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 1,
+                            "value": 0.0
+                          },
+                          {
+                            "frame": 10,
                             "value": 0.0
                           }
                         ]
@@ -24720,7 +25784,7 @@
             },
             {
               "id": 932,
-              "name": "Green table",
+              "name": "Tan mat",
               "kind": "Normal",
               "visible": true,
               "locked": false,
@@ -24764,17 +25828,17 @@
                           "path": 198,
                           "fill": {
                             "Solid": {
-                              "r": 0.18431373,
-                              "g": 0.49019608,
-                              "b": 0.41960785,
+                              "r": 0.9137255,
+                              "g": 0.7490196,
+                              "b": 0.50980395,
                               "a": 1.0
                             }
                           },
                           "stroke": {
                             "color": {
-                              "r": 0.56078434,
-                              "g": 0.8392157,
-                              "b": 0.76862746,
+                              "r": 0.6627451,
+                              "g": 0.45490196,
+                              "b": 0.22745098,
                               "a": 1.0
                             },
                             "width": 5.0
@@ -24855,7 +25919,7 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 150.0
+                            "value": 258.0
                           }
                         ]
                       },
@@ -24864,7 +25928,7 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 72.0
+                            "value": 206.0
                           }
                         ]
                       },
@@ -24983,7 +26047,7 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 54.0
+                            "value": 38.0
                           }
                         ]
                       },
@@ -24992,7 +26056,7 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 64.0
+                            "value": 46.0
                           }
                         ]
                       },
@@ -25111,7 +26175,7 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 254.0
+                            "value": 262.0
                           }
                         ]
                       },
@@ -25120,7 +26184,7 @@
                         "keys": [
                           {
                             "frame": 0,
-                            "value": 50.0
+                            "value": 44.0
                           }
                         ]
                       },
