@@ -404,6 +404,8 @@ object CritterCatalog {
         critter("things/guitar", 0xFFE09F5B),
         critter("things/whistle", 0xFFFFD740),
         critter("things/dice", 0xFFF5F5F5),
+        critter("things/jigsaw_puzzle", 0xFF4FC3F7),
+        critter("things/robot", 0xFFB0BEC5),
     )
     private val actions: List<Critter> = listOf(
         critter("actions/run", 0xFFFF8A65),
