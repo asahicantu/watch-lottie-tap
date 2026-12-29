@@ -4525,6 +4525,7 @@
         {
           "id": "walk",
           "animation": "animations/pebble/walk.json",
+          "sound": "sounds/pebble/walk.ogg",
           "color": "#7FC8F8",
           "texts": {
             "english": { "name": "Walk", "description": "Pebble is walking. Waddle, waddle!", "noise": "Pat, pat, pat!" },
@@ -4535,6 +4536,7 @@
         {
           "id": "run",
           "animation": "animations/pebble/run.json",
+          "sound": "sounds/pebble/run.ogg",
           "color": "#5EE0A0",
           "texts": {
             "english": { "name": "Run", "description": "Pebble is running really fast!", "noise": "Zoom!" },
@@ -4545,6 +4547,7 @@
         {
           "id": "talk",
           "animation": "animations/pebble/talk.json",
+          "sound": "sounds/pebble/talk.ogg",
           "color": "#FFD166",
           "texts": {
             "english": { "name": "Talk", "description": "Pebble is talking. Hello, friend!", "noise": "Gak gak gak!" },
@@ -4555,6 +4558,7 @@
         {
           "id": "shout",
           "animation": "animations/pebble/shout.json",
+          "sound": "sounds/pebble/shout.ogg",
           "color": "#FF6B6B",
           "texts": {
             "english": { "name": "Shout", "description": "Pebble is shouting. Hooray!", "noise": "Aaawk!" },
@@ -4565,6 +4569,7 @@
         {
           "id": "jump",
           "animation": "animations/pebble/jump.json",
+          "sound": "sounds/pebble/jump.ogg",
           "color": "#B39DFF",
           "texts": {
             "english": { "name": "Jump", "description": "Pebble is jumping up high!", "noise": "Boing!" },
@@ -4575,6 +4580,7 @@
         {
           "id": "eat",
           "animation": "animations/pebble/eat.json",
+          "sound": "sounds/pebble/eat.ogg",
           "color": "#FF9F1C",
           "texts": {
             "english": { "name": "Eat", "description": "Pebble is eating a fish. Yum, yum!", "noise": "Chomp, chomp!" },
@@ -4585,6 +4591,7 @@
         {
           "id": "drink",
           "animation": "animations/pebble/drink.json",
+          "sound": "sounds/pebble/drink.ogg",
           "color": "#4FA9E0",
           "texts": {
             "english": { "name": "Drink", "description": "Pebble is drinking water. Ahh!", "noise": "Glug, glug!" },
