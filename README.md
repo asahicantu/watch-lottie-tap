@@ -1,15 +1,15 @@
 # Tap a Critter — a Lottie toy for Wear OS
 
 A standalone Wear OS app for Samsung Galaxy Watch. It plays a Lottie animation
-in the middle of the screen and speaks it aloud: first a sentence describing the
-animal, then the noise the animal makes. **Thirty** critters, in **English** or
-**Spanish**.
+in the middle of the screen and speaks it aloud: first a sentence about it, then
+its noise. **446 items**: 150 animals, 36 feelings, 200 things and 60 actions, in
+**English**, **Spanish** or **Norwegian**.
 
 ## Screens
 
 | Screen | What it does |
 | --- | --- |
-| **Menu** | One button per category, and Settings. Swipe right anywhere to come back here. |
+| **Menu** | One button with a moving picture per category, and Settings. Swipe right anywhere to come back here. |
 | **Play** | The toy itself. |
 | **Settings** | Volume (0–100% in 10% steps), how many items each category plays, their order, how much the voice says, and language. All persist. |
 
@@ -44,12 +44,10 @@ critter as dealt too, so the round stays honest.
 
 [`CritterShuffler`]: app/src/main/java/com/example/crittertap/data/CritterShuffler.kt
 
-## The critters
+## The items
 
-cat · dog · cow · duck · frog · lion · bee · sheep · owl · pig · horse ·
-elephant · monkey · penguin · tiger · bear · rabbit · mouse · fox · wolf ·
-rooster · goat · donkey · panda · koala · giraffe · hippo · crocodile · snake ·
-parrot
+`CritterCatalog.kt` lists all of them, and `CritterText.kt` has their words. The
+original thirty animals are still the first ones in the list.
 
 ---
 
@@ -60,7 +58,7 @@ parrot
 * A Galaxy Watch 4 or newer (`minSdk = 30`, Wear OS 3+), or the
   `Wear_OS_Large_Round` emulator
 
-`local.properties` already points at `C:/Users/NOACA3/AppData/Local/Android/Sdk`.
+`local.properties` holds the path of your Android SDK. It is not in git.
 
 ## Build
 
@@ -72,14 +70,14 @@ or `task deploy` to build, install and open the app ([Task](https://taskfile.dev
 ```
 
 The debug APK lands in `app/build/outputs/apk/debug/app-debug.apk`. It is ~37 MB
-because debug builds skip R8; the minified release APK is **2.3 MB**:
+because debug builds skip R8; the minified release APK is about **7.6 MB**:
 
 ```bash
 ./gradlew :app:assembleRelease
 ```
 
-Release is unsigned — add a `signingConfigs` block with your own keystore before
-distributing it.
+The release build is signed with the debug key. Choose your own key in
+`app/build.gradle.kts` before you distribute it.
 
 ```bash
 ./gradlew :app:testDebugUnitTest
@@ -102,7 +100,7 @@ The gesture tests need a running watch emulator or a connected watch:
 ```
 
 Note: the Wear OS emulator image has **no text-to-speech engine installed**, so
-the app runs silently there and shows a small `no voice engine` note at the top
+the app runs silently there and shows a small `no voice engine` or `no speaker/headset` note at the top
 of the play screen. That note does not appear on a real Galaxy Watch, which
 ships with Samsung/Google TTS.
 
@@ -137,6 +135,9 @@ on its charger and on the same Wi-Fi as the PC.
 
 ## Adding a critter
 
+This is for an animal. For the other categories read *Categories and the
+children* too.
+
 1. Drop `<id>.json` into `app/src/main/assets/animations/` (or add
    `tools/critters/<id>.py` defining a function of the same name, and
    regenerate — see *Where the animations come from*).
@@ -147,7 +148,7 @@ on its charger and on the same Wi-Fi as the PC.
    critter("otter", 0xFF8A6446),
    ```
 
-3. Add the wording to **both** language maps in `CritterTexts`:
+3. Add the wording to **all three** language maps in `CritterTexts`:
 
    ```kotlin
    "otter" to CritterText("Otter", "An otter. It floats on its back.", "Chirp! Chirp!"),
@@ -160,8 +161,7 @@ category share a label — so a half-finished addition will not slip through.
 ## Categories and the children
 
 The menu offers each category that has items: Animals, Feelings, Things and
-Actions. Things appears once it has some. Each category has its own number of
-items in Settings. Things runs A to Z by name in the chosen language.
+Actions. Each category has its own number of items in Settings. Things runs A to Z by name in the chosen language.
 
 An id outside Animals carries its category (`feelings/happy`), and its file is
 `app/src/main/assets/animations/<id>.json`. An empty noise means nothing is said
@@ -187,15 +187,20 @@ AniCraft:
   itself, which the watch needs to draw the file.
 * **Never edit the JSON by hand:** the next export would lose the change.
 
-Limits: 300 x 300, 30 fps, 90 frames, at most 300 kB, and no motion inside a
+The things are in `tools/anicraft/shared/things_*.anicraft`, the thirty newest
+animals in `animals.anicraft` and the menu pictures in `menu.anicraft`, one
+scene per picture. They are exported in the same way; menu pictures go to
+`animations/menu/`.
+
+Limits: 300 x 300, 30 fps, 90 frames, at most 300 kB (things 100 kB), and no motion inside a
 moving symbol. The rig is parented layers (not bones). The children stand at
 normal size; a constant scale on `Torso` enlarges them (cry 1.2, smile 1.9).
 
 ## Adding a language
 
 1. Add a case to `Language` with its BCP-47 tag.
-2. Add a `UiStrings` block to `UiText` — the ten on-screen phrases.
-3. Add a map to `CritterTexts` — all thirty critters.
+2. Add a `UiStrings` block to `UiText` — all on-screen phrases.
+3. Add a map to `CritterTexts` — every item of every category.
 
 The wording lives in Kotlin rather than `strings.xml` on purpose: the language
 is chosen **inside the app**, not by the watch's system locale, and the critter
@@ -208,9 +213,10 @@ silently reading Spanish with an English voice.
 
 ## Where the animations come from
 
-The children are drawn in AniCraft (see *Categories and the children*). The
-animals are **generated**, not downloaded, so there are no third-party licence
-strings attached to them:
+The feelings, actions, things, menu pictures and the thirty newest animals are
+drawn in AniCraft (see *Categories and the children*). The other 120 animals are
+**generated**. Nothing is downloaded, so there are no third-party licence strings
+attached:
 
 ```bash
 python tools/gen_critters.py
@@ -249,12 +255,11 @@ It watches `tools/critters/*.py`, rebuilds in ~30 ms on save, switches the page
 to whichever animal you are editing, and shows the traceback in the page
 instead of dying if the file does not compile.
 
-Each animal is 300×300, 30 fps, 3 s, one shape layer, no image assets, no
-expressions, no fonts — the subset that renders fastest on a watch. All thirty
-together come to about 500 kB.
+Each generated animal is 300×300, 30 fps, 3 s, with no image assets, no
+expressions and no fonts — the subset that renders fastest on a watch.
 
 `critter()` measures the finished geometry with `tools/lottie_bounds.py` and
-applies one corrective scale-and-offset, so every critter ends up exactly 272
+applies one corrective scale-and-offset, so every generated critter ends up exactly 272
 units across its longer axis and centred on the canvas. Without it, hand-placed
 features drift outside the canvas and get clipped — the rabbit's ears used to
 overflow the top by 70 units — and an elephant would arrive on screen nearly
@@ -276,8 +281,9 @@ and check each file's licence before shipping it.
 ## Sound
 
 `CritterVoice` speaks in two parts: the description, a 280 ms silence, then the
-noise. Nothing is bundled, so the words always match the catalog and the chosen
-language.
+noise. 22 animals have a recording in `app/src/main/res/raw/`, which plays in
+place of the spoken noise. Everything else is spoken, so the words always match
+the catalog and the chosen language.
 
 It talks to a `SpeechEngine` interface rather than to `TextToSpeech` directly.
 That split exists because **the Wear emulator ships no text-to-speech engine at
@@ -285,8 +291,8 @@ all**, so the order of the two parts, the volume, the language switch and the
 recording hand-off cannot be confirmed by listening — `CritterVoiceTest` drives
 a fake engine and asserts them instead.
 
-To use real recordings instead, put them in `app/src/main/res/raw/` and point
-the catalog entry at one:
+To use a real recording for another item, put it in `app/src/main/res/raw/` and point
+the catalog entry at it:
 
 ```kotlin
 Critter(id = "cat", …, soundRes = R.raw.cat)
@@ -299,20 +305,22 @@ in place of the spoken noise. Volume from the settings screen applies to both.
 
 ```
 app/src/main/
-  assets/animations/*.json           the thirty Lottie files
+  assets/animations/*.json           the animals; other categories and menu in subfolders
   java/com/example/crittertap/
     MainActivity.kt                  keeps the screen awake, sets the content
     ui/CritterApp.kt                 the three destinations and swipe-back
-    ui/MenuScreen.kt                 one button per category / settings
+    ui/MenuScreen.kt                 one button per category, with its picture / settings
     ui/PlayScreen.kt                 tap, double tap, rotary, and the animation
     ui/SettingsScreen.kt             volume, item counts, order, voice detail, language
+    ui/PlayViewModel.kt              which item is shown, and what comes next
+    ui/FittedText.kt                 one line of text that shrinks to fit
     ui/theme/Theme.kt                black-background Wear Material 3 theme
     data/Category.kt                 the four categories, in menu order
     data/Critter.kt                  id, asset, accent colour, optional recording
-    data/CritterCatalog.kt           the list of thirty
+    data/CritterCatalog.kt           all items, one list per category
     data/CritterShuffler.kt          the shuffled deck that deals them
     data/CritterText.kt              label / description / noise, per language
-    data/Language.kt                 English, Spanish
+    data/Language.kt                 English, Spanish, Norwegian
     data/UiText.kt                   on-screen wording, per language
     settings/SettingsRepository.kt   all of the settings, in shared preferences
     audio/CritterVoice.kt            what to say and in what order (no android.*)

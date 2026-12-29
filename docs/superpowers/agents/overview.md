@@ -1,7 +1,7 @@
 # How the work was organised
 
 This describes how Claude Code built the categories (Animals, Feelings, Things, Actions) from 25 December 2026 on.
-State: 27 December 2026, work still going on. The exact prompts are in [prompts.md](prompts.md).
+State: 29 December 2026, all 446 items are in the app. The exact prompts are in [prompts.md](prompts.md).
 
 ## Levels
 
@@ -11,10 +11,10 @@ There are two levels below the owner. Agents never start other agents; the rules
 | --- | --- | --- |
 | Owner | You | Decides what is built, answers open questions, tries the app |
 | Coordinator | The main Claude Code session, Claude Opus 5.6 | Plans, writes prompts and rules, chooses models, looks at every picture sheet, rules on doubts, keeps the ledger, reports to the owner |
-| Agents | 82 agents so far, each started for one task | Draw, write code, review, or test on Android; hand back a short report |
+| Agents | 143 agents, each started for one task | Draw, write code, review, or test on Android; hand back a short report |
 
 The owner asked for this split on 25 December: delegate to competent agents, and only coordinate.
-One exception: the coordinator made one small text fix itself (commit `bdd9d0e`).
+Exceptions: the coordinator made a few small fixes in texts and on the play screen itself (for example `bdd9d0e`, `551285a`, `c9fe20a`) and wrote the README and these pages.
 
 ## Roles
 
@@ -23,9 +23,9 @@ One exception: the coordinator made one small text fix itself (commit `bdd9d0e`)
 | Planner | pilot plan | Turns the approved design into tasks | The plan |
 | App developer | Tasks 1-4, 5b, 14; A1 | Kotlin and Gradle | Its own code files |
 | Writer | W1 | Names, sentences, noises, colours in English and Spanish | The word list |
-| Artist | M (menu), N and FN (animals), F (feelings), C (actions), T (things) | Drawing and animating in AniCraft | Its drawings, exports, and their catalog and text lines |
+| Artist | M (menu), N and FN (animals), F (feelings), C (actions), T and R1-R2 (things) | Drawing and animating in AniCraft | Its drawings, exports, and their catalog and text lines |
 | Reviewer | R + the batch, for example RF2 | Finds faults in a fixed commit | Nothing |
-| Android tester | Task 13b; RA1-RA3 | The app on its own virtual watch | Nothing |
+| Android tester | Task 13b; RA1-RA7 | The app on its own virtual watch | Nothing |
 
 One review, RT1, also included the Android run.
 
@@ -33,8 +33,8 @@ One review, RT1, also included the Android run.
 
 | Model | Agents | Used for |
 | --- | --- | --- |
-| Claude Opus 5.6 | 47 | Children (feelings, actions), the first of every new kind, app design work, reviews of the children |
-| Claude Sonnet 5.6 | 35 | Animals and things once an Opus agent had written a working recipe, wording, their reviews, later Android runs |
+| Claude Opus 5.6 | 82 | Children (feelings, actions), the first of every new kind, app design work, reviews of the children; from 28 December also the things, because too many had to be drawn again |
+| Claude Sonnet 5.6 | 61 | Animals and things once an Opus agent had written a working recipe, wording, their reviews, later Android runs |
 
 No agent was given a special effort level or an isolated worktree through the Agent tool. Testers made their own temporary worktree where they needed one.
 
@@ -75,7 +75,7 @@ After a usage limit, the same agent is resumed with a message, so it keeps its m
 | `superpowers:writing-plans` | Skill | Coordinator, pilot plan |
 | `superpowers:subagent-driven-development` | Skill | Coordinator; source of the "one agent per task, then a fresh reviewer" cycle |
 | `superpowers:using-superpowers`, `ponytail` | Loaded by plugins at session start | Coordinator |
-| `general-purpose` | Built-in agent type | All 82 agents |
+| `general-purpose` | Built-in agent type | All 143 agents |
 | AniCraft | MCP server | All drawing and animation |
 | Playwright | MCP server (plugin) | Artists, to look at the exported files |
 
@@ -90,4 +90,4 @@ The agents themselves loaded no skills.
 | Drawings that can be edited | `tools/anicraft/shared/` | Yes |
 | Ledger, reports, findings, picture sheets | `.superpowers/sdd/` | No |
 
-`prompts.md` ends with the follow-up to T7 on 27 December. Agents started later are not in it.
+`prompts.md` ends with the last Android run, RA7, on 29 December.
