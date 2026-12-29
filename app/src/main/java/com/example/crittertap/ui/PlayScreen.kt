@@ -41,6 +41,7 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.rotary.onRotaryScrollEvent
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontWeight
@@ -77,6 +78,7 @@ import kotlin.math.sqrt
 
 private val NAME_BOTTOM = 12.dp
 private val NAME_GAP = 2.dp
+private val NOTICE_TOP = 16.dp
 
 /** Where drawings may reach on their 300 unit canvas, measured from its centre. */
 internal const val DRAWING_TOP = 138f
@@ -214,6 +216,7 @@ fun PlayScreen(
             exit = fadeOut(tween(200)),
             modifier = Modifier.align(Alignment.TopCenter),
         ) {
+            val radius = LocalConfiguration.current.screenWidthDp / 2f
             // The place to tap is taller than the notice, which hides as little as it can.
             Box(
                 modifier = Modifier
@@ -236,8 +239,9 @@ fun PlayScreen(
                         textAlign = TextAlign.Center,
                     ),
                     modifier = Modifier
-                        .padding(top = 16.dp)
-                        .widthIn(max = 128.dp)
+                        .padding(top = NOTICE_TOP)
+                        // Its rounded corners stay inside the screen 4 dp below its top edge.
+                        .widthIn(max = chord(radius, radius - NOTICE_TOP.value - 4).dp)
                         .background(CritterColors.Container, RoundedCornerShape(12.dp))
                         .padding(horizontal = 8.dp, vertical = 2.dp),
                 )
