@@ -351,6 +351,7 @@ object CritterCatalog {
         critter("things/microphone", 0xFFB388FF),
         critter("things/headphones", 0xFFEA80FC),
         critter("things/telescope", 0xFF82B1FF),
+        critter("things/magnifying_glass", 0xFF80CBC4),
         critter("things/magnet", 0xFFFF5A5F),
         critter("things/battery", 0xFFC0CA33),
         critter("things/light_bulb", 0xFFFFF176),
