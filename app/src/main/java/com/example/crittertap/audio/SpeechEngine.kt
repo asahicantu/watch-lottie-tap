@@ -37,7 +37,8 @@ interface SpeechEngine {
 
 /** Plays a bundled recording in place of the spoken noise. */
 interface SoundPlayer {
-    fun play(resId: Int, volume: Float)
+    /** [asset] is a path inside `src/main/assets`. */
+    fun play(asset: String, volume: Float)
     fun setVolume(volume: Float)
     fun stop()
 }

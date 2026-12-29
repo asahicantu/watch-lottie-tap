@@ -63,12 +63,11 @@ import com.airbnb.lottie.compose.animateLottieCompositionAsState
 import com.airbnb.lottie.compose.rememberLottieComposition
 import com.example.crittertap.audio.CritterVoice
 import com.example.crittertap.data.Critter
-import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.CritterText
-import com.example.crittertap.data.CritterTexts
 import com.example.crittertap.data.Language
 import com.example.crittertap.data.UiStrings
 import com.example.crittertap.data.UiText
+import com.example.crittertap.data.loadCatalog
 import com.example.crittertap.settings.ShufflingMode
 import com.example.crittertap.ui.theme.CritterColors
 import com.example.crittertap.ui.theme.CritterTapTheme
@@ -308,7 +307,7 @@ private fun CritterStage(
             composition = composition,
             progress = {
                 val frames = composition?.durationFrames
-                if (frames != null && '/' in critter.id) wholeFrame(progress, frames) else progress
+                if (frames != null && !critter.smooth) wholeFrame(progress, frames) else progress
             },
             modifier = Modifier
                 .offset(y = -lift.dp)
@@ -387,8 +386,8 @@ internal fun wholeFrame(progress: Float, durationFrames: Float): Float =
 @Preview(device = WearDevices.LARGE_ROUND, showSystemUi = true)
 @Composable
 private fun PlayScreenPreview() {
-    val sampleCritter = CritterCatalog.all.first()
-    val sampleText = CritterTexts.of(sampleCritter.id, Language.ENGLISH)
+    val sampleCritter = loadCatalog(LocalContext.current).first().items.first()
+    val sampleText = sampleCritter.texts.getValue(Language.ENGLISH)
     CritterTapTheme {
         PlayScreen(
             uiState = PlayUiState(

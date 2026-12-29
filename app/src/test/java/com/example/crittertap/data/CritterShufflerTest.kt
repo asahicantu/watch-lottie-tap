@@ -9,7 +9,7 @@ import kotlin.random.Random
 
 class CritterShufflerTest {
 
-    private val size = CritterCatalog.all.size
+    private val size = allItems.size
 
     @Test
     fun `one round shows every critter exactly once`() {

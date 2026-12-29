@@ -8,36 +8,32 @@ Picks up `sounds/<id>.<ext>` — the single file you have already chosen by ear
 as the winner (when `fetch_sounds.py` ran with `--candidates N > 1`, the
 candidates land in `sounds/<id>/` for audition; save the one you pick as
 `sounds/<id>.<ext>` before running this). Copies it into
-`app/src/main/sounds/animals/raw/<id>.<ext>` and adds `soundRes = R.raw.<id>` to that
-critter's entry in CritterCatalog.kt.
+`app/src/main/assets/sounds/animals/<id>.<ext>` and names it as the `sound` of that
+animal in `app/src/main/assets/catalog.json`.
 
 A `sounds/<id>/` directory of un-auditioned candidates is left alone — this
 script only ever touches a critter once a single winning file exists for it.
 """
 
 import argparse
+import json
 import os
 import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOUNDS_DIR = os.path.join(ROOT, "sounds")
-RAW_DIR = os.path.join(ROOT, "app", "src", "main", "sounds",
-                       "animals", "raw")
-CATALOG = os.path.join(ROOT, "app", "src", "main", "java", "com", "example",
-                        "crittertap", "data", "CritterCatalog.kt")
+ASSETS_DIR = os.path.join(ROOT, "app", "src", "main", "assets")
+OUT_DIR = os.path.join(ASSETS_DIR, "sounds", "animals")
+CATALOG = os.path.join(ASSETS_DIR, "catalog.json")
 
 # Same formats fetch_sounds.py can produce (see extension_for() there).
 AUDIO_EXTENSIONS = (".ogg", ".mp3", ".wav", ".flac", ".oga", ".m4a")
 
-CRITTER_LINE = re.compile(
-    r'critter\(\s*"(?P<id>[a-z0-9_]+)"\s*,\s*(?P<accent>0x[0-9A-Fa-f]+)\s*'
-    r'(?P<rest>(?:,[^)]*)?)\)'
-)
-
 
 def catalog_ids(text):
-    return [m.group("id") for m in CRITTER_LINE.finditer(text)]
+    animals = next(c for c in json.loads(text)["categories"] if c["id"] == "animals")
+    return [item["id"] for item in animals["items"]]
 
 
 def find_source(critter_id):
@@ -49,29 +45,28 @@ def find_source(critter_id):
     return None
 
 
-def existing_raw(critter_id):
-    if not os.path.isdir(RAW_DIR):
+def existing_sounds(critter_id):
+    if not os.path.isdir(OUT_DIR):
         return []
-    return [os.path.join(RAW_DIR, name) for name in os.listdir(RAW_DIR)
+    return [os.path.join(OUT_DIR, name) for name in os.listdir(OUT_DIR)
             if os.path.splitext(name)[0] == critter_id]
 
 
-def copy_into_raw(critter_id, source, dry_run):
+def copy_into_app(critter_id, source, dry_run):
     """
-    Android raw resources are named by stripping the extension, so a stale
-    `cat.mp3` left behind by an earlier pick would collide with a fresh
-    `cat.ogg` at build time. Whatever else is filed under this id goes first.
+    A stale `cat.mp3` left behind by an earlier pick would stay in the app next
+    to a fresh `cat.ogg`. Whatever else is filed under this id goes first.
     """
     ext = os.path.splitext(source)[1].lower()
-    dest = os.path.join(RAW_DIR, critter_id + ext)
-    stale = [path for path in existing_raw(critter_id) if path != dest]
+    dest = os.path.join(OUT_DIR, critter_id + ext)
+    stale = [path for path in existing_sounds(critter_id) if path != dest]
     if dry_run:
         for path in stale:
             print("  would remove %s" % os.path.relpath(path, ROOT))
         print("  would copy %s -> %s" % (os.path.relpath(source, ROOT),
                                           os.path.relpath(dest, ROOT)))
         return dest
-    os.makedirs(RAW_DIR, exist_ok=True)
+    os.makedirs(OUT_DIR, exist_ok=True)
     for path in stale:
         os.remove(path)
     with open(source, "rb") as handle:
@@ -81,46 +76,15 @@ def copy_into_raw(critter_id, source, dry_run):
     return dest
 
 
-def wire_factory(text):
-    """Extends the `critter(id, accent)` helper to take an optional soundRes."""
-    old = (
-        "    private fun critter(id: String, accent: Long) =\n"
-        '        Critter(id = id, assetPath = "animations/$id.json", accent = Color(accent))'
-    )
-    new = (
-        "    private fun critter(id: String, accent: Long, @RawRes soundRes: Int? = null) =\n"
-        '        Critter(id = id, assetPath = "animations/$id.json", accent = Color(accent),\n'
-        "                soundRes = soundRes)"
-    )
-    if old not in text:
-        return text, False
-    text = text.replace(old, new, 1)
-    if "import androidx.annotation.RawRes" not in text:
-        text = text.replace(
-            "import androidx.compose.ui.graphics.Color",
-            "import androidx.annotation.RawRes\nimport androidx.compose.ui.graphics.Color",
-            1,
+def wire_catalog(text, sounds):
+    """Names each sound under the animation of its animal. Edits the text, so the layout stays."""
+    for critter_id, name in sounds.items():
+        text = re.sub(
+            r'(\n *)("animation": "animations/animals/%s\.json",)(\n *"sound": "[^"]*",)?' % critter_id,
+            lambda m: '%s%s%s"sound": "sounds/animals/%s",' % (m.group(1), m.group(2), m.group(1), name),
+            text,
         )
-    return text, True
-
-
-def wire_catalog(text, wired_ids):
-    """Adds `soundRes = R.raw.<id>` to each listed critter's entry."""
-    if "import com.example.crittertap.R" not in text:
-        text = text.replace(
-            "import androidx.compose.ui.graphics.Color",
-            "import androidx.compose.ui.graphics.Color\nimport com.example.crittertap.R",
-            1,
-        )
-
-    def replace(match):
-        critter_id = match.group("id")
-        if critter_id not in wired_ids or "soundRes" in match.group("rest"):
-            return match.group(0)          # not ours, or already wired
-        return 'critter("%s", %s%s, soundRes = R.raw.%s)' % (
-            critter_id, match.group("accent"), match.group("rest"), critter_id)
-
-    return CRITTER_LINE.sub(replace, text)
+    return text
 
 
 def main():
@@ -135,10 +99,10 @@ def main():
     ids = catalog_ids(original)
     wanted = args.only or ids
 
-    wired, un_auditioned, no_sound = [], [], []
+    wired, un_auditioned, no_sound = {}, [], []
     for critter_id in wanted:
         if critter_id not in ids:
-            print("%-11s not in CritterCatalog.kt, skipping" % critter_id)
+            print("%-11s not in catalog.json, skipping" % critter_id)
             continue
         source = find_source(critter_id)
         if source is None:
@@ -147,19 +111,18 @@ def main():
             else:
                 no_sound.append(critter_id)
             continue
-        dest = copy_into_raw(critter_id, source, args.dry_run)
+        dest = copy_into_app(critter_id, source, args.dry_run)
         print("%-11s %s -> %s" % (critter_id, os.path.relpath(source, ROOT),
                                     os.path.relpath(dest, ROOT)))
-        wired.append(critter_id)
+        wired[critter_id] = os.path.basename(dest)
 
     if wired:
-        text, changed_factory = wire_factory(original)
-        text = wire_catalog(text, set(wired))
+        text = wire_catalog(original, wired)
         if text != original:
             if args.dry_run:
                 print("\nwould update %s" % os.path.relpath(CATALOG, ROOT))
             else:
-                with open(CATALOG, "w", encoding="utf-8") as handle:
+                with open(CATALOG, "w", encoding="utf-8", newline="\n") as handle:
                     handle.write(text)
                 print("\nupdated %s" % os.path.relpath(CATALOG, ROOT))
         else:

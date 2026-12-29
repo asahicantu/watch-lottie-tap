@@ -7,7 +7,6 @@ import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.example.crittertap.data.Category
-import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.Language
 
 enum class ShufflingMode { Sequential, Random }
@@ -21,10 +20,13 @@ enum class ShufflingMode { Sequential, Random }
  * Backed by Compose state, so a screen reading [language] or [volume]
  * recomposes as soon as the settings screen changes it.
  */
-class SettingsRepository(private val prefs: SharedPreferences) {
+class SettingsRepository(
+    private val prefs: SharedPreferences,
+    categories: List<Category>,
+) {
 
-    constructor(context: Context) : this(
-        context.applicationContext.getSharedPreferences(FILE, Context.MODE_PRIVATE)
+    constructor(context: Context, categories: List<Category>) : this(
+        context.applicationContext.getSharedPreferences(FILE, Context.MODE_PRIVATE), categories
     )
 
     // Above the properties, because itemCounts reads what this writes.
@@ -39,8 +41,8 @@ class SettingsRepository(private val prefs: SharedPreferences) {
     var volume by mutableFloatStateOf(prefs.getFloat(KEY_VOLUME, DEFAULT_VOLUME))
         private set
 
-    /** How many items each category plays. */
-    var itemCounts by mutableStateOf(Category.entries.associateWith(::readItemCount))
+    /** How many items each category plays, in menu order. */
+    var itemCounts by mutableStateOf(categories.associateWith(::readItemCount))
         private set
 
     var shufflingMode by mutableStateOf(
@@ -63,7 +65,7 @@ class SettingsRepository(private val prefs: SharedPreferences) {
     }
 
     fun updateItemCount(category: Category, value: Int) {
-        val available = CritterCatalog.of(category).size
+        val available = category.items.size
         val clamped = clampCount(value, available)
         itemCounts = itemCounts + (category to clamped)
         // Everything is saved as no number, so items added later play too.
@@ -84,7 +86,7 @@ class SettingsRepository(private val prefs: SharedPreferences) {
     fun nudgeVolume(delta: Float) = updateVolume(volume + delta)
 
     private fun readItemCount(category: Category): Int {
-        val available = CritterCatalog.of(category).size
+        val available = category.items.size
         return clampCount(prefs.getInt(keyFor(category), available), available)
     }
 
@@ -94,11 +96,11 @@ class SettingsRepository(private val prefs: SharedPreferences) {
         if (old == -1) return
         val edit = prefs.edit().remove(KEY_CATALOG_SIZE)
         // Everything was saved as a number then; now it is no number, so animals added since play too.
-        if (old < OLD_CATALOG_SIZE) edit.putInt(keyFor(Category.Animals), old)
+        if (old < OLD_CATALOG_SIZE) edit.putInt("${KEY_CATALOG_SIZE}_animals", old)
         edit.apply()
     }
 
-    private fun keyFor(category: Category) = "${KEY_CATALOG_SIZE}_${category.name.lowercase()}"
+    private fun keyFor(category: Category) = "${KEY_CATALOG_SIZE}_${category.id}"
 
     companion object {
         const val VOLUME_STEP = 0.1f

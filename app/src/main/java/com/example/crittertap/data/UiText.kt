@@ -1,13 +1,11 @@
 package com.example.crittertap.data
 
 /**
- * Every piece of on-screen wording, per language.
+ * The wording of the settings and messages, per language. What the items and
+ * categories are called and say is in `assets/catalog.json`.
  *
- * These live in Kotlin rather than `strings.xml` because the language is chosen
- * inside the app rather than by the watch's system locale — the critter names
- * and descriptions have to switch with it, and keeping all of the text in one
- * place means a new language is one object, not a new resource folder plus a
- * parallel catalog.
+ * Neither is in `strings.xml`, because the language is chosen inside the app
+ * rather than by the watch's system locale.
  */
 data class UiStrings(
     val settings: String,
@@ -24,18 +22,7 @@ data class UiStrings(
     val voiceDetail: String,
     val labelOnly: String,
     val fullDescription: String,
-    val animals: String,
-    val feelings: String,
-    val things: String,
-    val actions: String,
 )
-
-fun UiStrings.nameOf(category: Category): String = when (category) {
-    Category.Animals -> animals
-    Category.Feelings -> feelings
-    Category.Things -> things
-    Category.Actions -> actions
-}
 
 object UiText {
 
@@ -54,10 +41,6 @@ object UiText {
         voiceDetail = "Voice Detail",
         labelOnly = "Label",
         fullDescription = "Full",
-        animals = "Animals",
-        feelings = "Feelings",
-        things = "Things",
-        actions = "Actions",
     )
 
     private val spanish = UiStrings(
@@ -75,10 +58,6 @@ object UiText {
         voiceDetail = "Detalle de voz",
         labelOnly = "Etiqueta",
         fullDescription = "Completo",
-        animals = "Animales",
-        feelings = "Emociones",
-        things = "Cosas",
-        actions = "Acciones",
     )
 
     private val norwegian = UiStrings(
@@ -96,10 +75,6 @@ object UiText {
         voiceDetail = "Hva som sies",
         labelOnly = "Navn",
         fullDescription = "Alt",
-        animals = "Dyr",
-        feelings = "Følelser",
-        things = "Ting",
-        actions = "Handlinger",
     )
 
     fun of(language: Language): UiStrings = when (language) {

@@ -1,10 +1,10 @@
 package com.example.crittertap.audio
 
 import com.example.crittertap.data.Critter
-import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.CritterText
-import com.example.crittertap.data.CritterTexts
 import com.example.crittertap.data.Language
+import com.example.crittertap.data.item
+import com.example.crittertap.data.text
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
@@ -17,12 +17,12 @@ import org.junit.Test
  */
 class CritterVoiceTest {
 
-    // .copy(soundRes = null): these tests exercise the spoken-noise path, which
+    // .copy(sound = null): these tests exercise the spoken-noise path, which
     // only runs for critters with no bundled recording. Forcing it here keeps
     // the tests correct regardless of which critters get a real recording
-    // wired up in CritterCatalog.
-    private val cat = CritterCatalog["cat"].copy(soundRes = null)
-    private val text = CritterTexts.of("cat", Language.ENGLISH)
+    // wired up in the catalog.
+    private val cat = item("animals/cat").copy(sound = null)
+    private val text = item("animals/cat").text(Language.ENGLISH)
 
     private fun voice(
         engine: FakeSpeechEngine = FakeSpeechEngine(),
@@ -82,36 +82,36 @@ class CritterVoiceTest {
         val engine = FakeSpeechEngine()
         val player = FakeSoundPlayer()
         val v = CritterVoice(engine, player)
-        val withSound = Critter(id = "cat", assetPath = cat.assetPath, accent = cat.accent, soundRes = 99)
+        val withSound = cat.copy(sound = "99.ogg")
 
         v.say(withSound, text)
         assertEquals(CritterVoice.Status.Starting, v.status)
-        assertEquals(emptyList<Pair<Int, Float>>(), player.played)
+        assertEquals(emptyList<Pair<String, Float>>(), player.played)
 
         engine.becomeReady(false)
         assertEquals(CritterVoice.Status.NoEngine, v.status)
-        assertEquals(listOf(99 to 1f), player.played)
+        assertEquals(listOf("99.ogg" to 1f), player.played)
     }
 
     @Test
     fun `a watch with no engine and no recording goes quiet instead of crashing`() {
         val (v, engine, player) = voice(ready = false)
-        val noRecording = Critter(id = "cat", assetPath = cat.assetPath, accent = cat.accent)
+        val noRecording = cat
         v.say(noRecording, text)
         assertEquals(CritterVoice.Status.NoEngine, v.status)
         assertEquals(emptyList<String>(), engine.spoken)
-        assertEquals(emptyList<Pair<Int, Float>>(), player.played)
+        assertEquals(emptyList<Pair<String, Float>>(), player.played)
     }
 
     @Test
     fun `a bundled recording plays even with no text-to-speech engine at all`() {
         val (v, engine, player) = voice(ready = false)
-        val withSound = Critter(id = "cat", assetPath = cat.assetPath, accent = cat.accent, soundRes = 4242)
+        val withSound = cat.copy(sound = "4242.ogg")
         v.say(withSound, text)
         assertEquals(CritterVoice.Status.NoEngine, v.status)
         assertEquals("no engine means no spoken description", emptyList<String>(), engine.spoken)
         assertEquals("the recording needs no engine, so it still plays",
-            listOf(4242 to 1f), player.played)
+            listOf("4242.ogg" to 1f), player.played)
     }
 
     @Test
@@ -171,16 +171,15 @@ class CritterVoiceTest {
         val v = CritterVoice(engine, player)
         engine.becomeReady()
 
-        val withSound = Critter(
-            id = "cat", assetPath = cat.assetPath, accent = cat.accent, soundRes = 4242)
+        val withSound = cat.copy(sound = "4242.ogg")
         v.say(withSound, text)
 
         assertEquals("only the description is spoken", listOf(text.description), engine.spoken)
-        assertEquals("the recording waits for the description", emptyList<Pair<Int, Float>>(),
+        assertEquals("the recording waits for the description", emptyList<Pair<String, Float>>(),
             player.played)
 
-        engine.finish("cat${CritterVoice.DESCRIBE_SUFFIX}")
-        assertEquals(listOf(4242 to 1f), player.played)
+        engine.finish("animals/cat${CritterVoice.DESCRIBE_SUFFIX}")
+        assertEquals(listOf("4242.ogg" to 1f), player.played)
     }
 
     @Test
@@ -189,11 +188,11 @@ class CritterVoiceTest {
         val player = FakeSoundPlayer()
         val v = CritterVoice(engine, player)
         engine.becomeReady()
-        v.say(Critter("cat", cat.assetPath, cat.accent, soundRes = 7), text)
+        v.say(cat.copy(sound = "7.ogg"), text)
 
-        engine.finish("cat-noise")
-        engine.finish("cat-gap")
-        assertEquals(emptyList<Pair<Int, Float>>(), player.played)
+        engine.finish("animals/cat-noise")
+        engine.finish("animals/cat-gap")
+        assertEquals(emptyList<Pair<String, Float>>(), player.played)
     }
 
     @Test
@@ -201,7 +200,7 @@ class CritterVoiceTest {
         val (v, engine, player) = voice()
         v.say(cat, text)
         val before = player.stops
-        v.say(CritterCatalog["dog"], CritterTexts.of("dog", Language.ENGLISH))
+        v.say(item("animals/dog"), item("animals/dog").text(Language.ENGLISH))
 
         assertTrue("the engine should be stopped first",
             engine.calls.any { it is FakeSpeechEngine.Call.Stop })
@@ -231,15 +230,15 @@ class CritterVoiceTest {
     @Test
     fun `replay says the name, then plays the recording once the name is done`() {
         val (v, engine, player) = voice()
-        val withSound = Critter(id = "cat", assetPath = cat.assetPath, accent = cat.accent, soundRes = 55)
+        val withSound = cat.copy(sound = "55.ogg")
         v.replay(withSound, text)
         assertEquals("a recording replaces the spoken noise",
             listOf(text.label), engine.spoken)
-        assertEquals("the recording waits for the name", emptyList<Pair<Int, Float>>(),
+        assertEquals("the recording waits for the name", emptyList<Pair<String, Float>>(),
             player.played)
 
-        engine.finish("cat${CritterVoice.NAME_SUFFIX}")
-        assertEquals(listOf(55 to 1f), player.played)
+        engine.finish("animals/cat${CritterVoice.NAME_SUFFIX}")
+        assertEquals(listOf("55.ogg" to 1f), player.played)
     }
 
     @Test
@@ -256,10 +255,10 @@ class CritterVoiceTest {
     @Test
     fun `replay plays a bundled recording even with no text-to-speech engine at all`() {
         val (v, engine, player) = voice(ready = false)
-        val withSound = Critter(id = "cat", assetPath = cat.assetPath, accent = cat.accent, soundRes = 55)
+        val withSound = cat.copy(sound = "55.ogg")
         v.replay(withSound, text)
         assertEquals(emptyList<String>(), engine.spoken)
-        assertEquals(listOf(55 to 1f), player.played)
+        assertEquals(listOf("55.ogg" to 1f), player.played)
     }
 
     @Test
@@ -267,7 +266,7 @@ class CritterVoiceTest {
         val (v, engine, player) = voice(ready = false)
         v.replay(cat, text)
         assertEquals(emptyList<String>(), engine.spoken)
-        assertEquals(emptyList<Pair<Int, Float>>(), player.played)
+        assertEquals(emptyList<Pair<String, Float>>(), player.played)
     }
 
     @Test
@@ -276,7 +275,7 @@ class CritterVoiceTest {
         v.setVolume(0f)
         v.replay(cat, text)
         assertEquals(emptyList<String>(), engine.spoken)
-        assertEquals(emptyList<Pair<Int, Float>>(), player.played)
+        assertEquals(emptyList<Pair<String, Float>>(), player.played)
     }
 
     @Test
@@ -298,8 +297,8 @@ class CritterVoiceTest {
             engine.becomeReady()
             v.setLanguage(language)
 
-            val expected: CritterText = CritterTexts.of("cow", language)
-            v.say(CritterCatalog["cow"].copy(soundRes = null), expected)
+            val expected: CritterText = item("animals/cow").text(language)
+            v.say(item("animals/cow").copy(sound = null), expected)
             assertEquals(listOf(expected.description, expected.noise), engine.spoken)
         }
     }
@@ -352,8 +351,8 @@ class CritterVoiceTest {
     @Test
     fun `a recording still plays when the noise is empty`() {
         val (v, engine, player) = voice()
-        v.say(cat.copy(soundRes = 7), quiet)
-        engine.finish("cat${CritterVoice.DESCRIBE_SUFFIX}")
-        assertEquals(listOf(7 to 1f), player.played)
+        v.say(cat.copy(sound = "7.ogg"), quiet)
+        engine.finish("animals/cat${CritterVoice.DESCRIBE_SUFFIX}")
+        assertEquals(listOf("7.ogg" to 1f), player.played)
     }
 }

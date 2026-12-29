@@ -14,8 +14,8 @@ import com.example.crittertap.audio.AndroidSoundPlayer
 import com.example.crittertap.audio.AndroidSpeechEngine
 import com.example.crittertap.audio.CritterVoice
 import com.example.crittertap.data.Category
-import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.UiText
+import com.example.crittertap.data.loadCatalog
 import com.example.crittertap.settings.SettingsRepository
 
 object Routes {
@@ -24,7 +24,7 @@ object Routes {
     const val SETTINGS = "settings"
 
     /** The address of [PLAY] for one category. */
-    fun play(category: Category): String = "play/${category.name}"
+    fun play(category: Category): String = "play/${category.id}"
 }
 
 /**
@@ -35,7 +35,8 @@ object Routes {
 @Composable
 fun CritterApp() {
     val context = LocalContext.current
-    val settings = remember { SettingsRepository(context) }
+    val categories = remember { loadCatalog(context) }
+    val settings = remember { SettingsRepository(context, categories) }
     val voice = remember {
         CritterVoice(AndroidSpeechEngine(context), AndroidSoundPlayer(context))
     }
@@ -69,20 +70,19 @@ fun CritterApp() {
         composable(Routes.MENU) {
             MenuScreen(
                 strings = UiText.of(settings.language),
-                categories = CritterCatalog.available,
+                language = settings.language,
+                categories = categories,
                 onPlay = { leaveMenuFor(Routes.play(it)) },
                 onSettings = { leaveMenuFor(Routes.SETTINGS) },
             )
         }
         composable(Routes.PLAY) { entry ->
-            val category = Category.valueOf(entry.arguments?.getString("category")!!)
+            val id = entry.arguments?.getString("category")
+            // An app update can bring back a screen whose category is gone.
+            val category = categories.find { it.id == id } ?: categories.first()
             val playViewModel: PlayViewModel = viewModel(
                 factory = PlayViewModel.factory(
-                    CritterCatalog.deck(
-                        category,
-                        settings.itemCounts.getValue(category),
-                        settings.language,
-                    ),
+                    category.deck(settings.itemCounts.getValue(category), settings.language),
                     settings.shufflingMode,
                 )
             )

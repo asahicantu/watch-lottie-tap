@@ -13,6 +13,7 @@ import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
 import android.util.Log
 import androidx.core.content.getSystemService
+import java.io.IOException
 import java.util.Locale
 
 /** [SpeechEngine] backed by the watch's own text-to-speech engine. */
@@ -135,14 +136,22 @@ class AndroidSoundPlayer(context: Context) : SoundPlayer {
     private var player: MediaPlayer? = null
     private var volume = 1f
 
-    override fun play(resId: Int, volume: Float) {
+    override fun play(asset: String, volume: Float) {
         this.volume = volume
         main.post {
             stop()
-            player = MediaPlayer.create(appContext, resId)?.apply {
-                setVolume(volume, volume)
-                setOnCompletionListener { stop() }
-                start()
+            val next = MediaPlayer()
+            player = next
+            try {
+                appContext.assets.openFd(asset).use(next::setDataSource)
+                next.prepare()
+                next.setVolume(volume, volume)
+                next.setOnCompletionListener { stop() }
+                next.start()
+            } catch (e: IOException) {
+                // A recording that will not play is only silence, not a reason to stop the toy.
+                Log.w("AndroidSoundPlayer", "Cannot play $asset", e)
+                stop()
             }
         }
     }

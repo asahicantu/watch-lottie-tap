@@ -11,29 +11,17 @@ import org.junit.Test
  */
 class CritterTextTest {
 
-    private val ids = CritterCatalog.all.map { it.id }
-
-    @Test
-    fun `every language covers every critter`() {
-        Language.entries.forEach { language ->
-            assertEquals(
-                "missing ${language.tag} wording",
-                emptyList<String>(),
-                CritterTexts.missingIn(language, ids),
-            )
-        }
-    }
-
     @Test
     fun `no wording is left blank`() {
         Language.entries.forEach { language ->
-            ids.forEach { id ->
-                val text = CritterTexts.of(id, language)
+            allItems.forEach { item ->
+                val id = item.id
+                val text = item.text(language)
                 assertTrue("$id/$language label", text.label.isNotBlank())
                 assertTrue("$id/$language description", text.description.isNotBlank())
             }
-            CritterCatalog.of(Category.Animals).forEach {
-                val noise = CritterTexts.of(it.id, language).noise
+            category("animals").items.forEach {
+                val noise = it.text(language).noise
                 assertTrue("${it.id}/$language noise", noise.isNotBlank())
             }
         }
@@ -41,27 +29,27 @@ class CritterTextTest {
 
     @Test
     fun `spanish is actually translated, not a copy of english`() {
-        val identical = ids.filter { id ->
-            CritterTexts.of(id, Language.SPANISH).description ==
-                CritterTexts.of(id, Language.ENGLISH).description
+        val identical = allItems.filter { item ->
+            item.text(Language.SPANISH).description ==
+                item.text(Language.ENGLISH).description
         }
-        assertEquals(emptyList<String>(), identical)
+        assertEquals(emptyList<Critter>(), identical)
     }
 
     @Test
     fun `norwegian is actually translated, not a copy of english`() {
-        val identical = ids.filter { id ->
-            CritterTexts.of(id, Language.NORWEGIAN).description ==
-                CritterTexts.of(id, Language.ENGLISH).description
+        val identical = allItems.filter { item ->
+            item.text(Language.NORWEGIAN).description ==
+                item.text(Language.ENGLISH).description
         }
-        assertEquals(emptyList<String>(), identical)
+        assertEquals(emptyList<Critter>(), identical)
     }
 
     @Test
     fun `labels are unique within a category`() {
         Language.entries.forEach { language ->
-            Category.entries.forEach { category ->
-                val labels = CritterCatalog.of(category).map { CritterTexts.of(it.id, language).label }
+            catalog.forEach { category ->
+                val labels = category.items.map { it.text(language).label }
                 assertEquals("duplicate labels in ${language.tag} $category", labels.size, labels.toSet().size)
             }
         }
@@ -70,8 +58,9 @@ class CritterTextTest {
     @Test
     fun `the description leads with the animal and the noise is separate`() {
         Language.entries.forEach { language ->
-            ids.forEach { id ->
-                val text = CritterTexts.of(id, language)
+            allItems.forEach { item ->
+                val id = item.id
+                val text = item.text(language)
                 assertNotEquals("$id/$language", text.description, text.noise)
                 assertTrue(
                     "$id/$language description should be a sentence",
@@ -88,7 +77,7 @@ class CritterTextTest {
             listOf(
                 strings.settings, strings.volume, strings.language, strings.muted,
                 strings.noVoice, strings.noAudio, strings.voiceMissing,
-                *Category.entries.map { strings.nameOf(it) }.toTypedArray(),
+                *catalog.map { it.names.getValue(language) }.toTypedArray(),
             ).forEach { assertTrue("blank string for ${language.tag}", it.isNotBlank()) }
         }
     }

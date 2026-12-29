@@ -13,6 +13,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
@@ -28,11 +29,10 @@ import androidx.wear.compose.material3.MaterialTheme
 import androidx.wear.compose.material3.Text
 import androidx.wear.tooling.preview.devices.WearDevices
 import com.example.crittertap.data.Category
-import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.Language
 import com.example.crittertap.data.UiStrings
 import com.example.crittertap.data.UiText
-import com.example.crittertap.data.nameOf
+import com.example.crittertap.data.loadCatalog
 import com.example.crittertap.settings.SettingsRepository
 import com.example.crittertap.settings.ShufflingMode
 import com.example.crittertap.ui.theme.CritterColors
@@ -87,10 +87,10 @@ fun SettingsScreen(
         }
 
         item { SectionLabel(strings.catalogSize) }
-        CritterCatalog.available.forEach { category ->
+        itemCounts.forEach { (category, count) ->
             item {
                 Text(
-                    text = strings.nameOf(category),
+                    text = category.names.getValue(language),
                     style = MaterialTheme.typography.labelSmall,
                     color = CritterColors.Hint,
                     modifier = Modifier.padding(top = 6.dp),
@@ -98,8 +98,8 @@ fun SettingsScreen(
             }
             item {
                 CatalogSizeRow(
-                    size = itemCounts.getValue(category),
-                    max = CritterCatalog.of(category).size,
+                    size = count,
+                    max = category.items.size,
                     onSize = { onItemCount(category, it) },
                 )
             }
@@ -273,7 +273,7 @@ private fun SettingsScreenPreview() {
             strings = UiText.of(Language.ENGLISH),
             language = Language.ENGLISH,
             volume = 0.7f,
-            itemCounts = Category.entries.associateWith { 30 },
+            itemCounts = loadCatalog(LocalContext.current).associateWith { 30 },
             shufflingMode = ShufflingMode.Random,
             speakLabelOnly = false,
             onLanguage = {},

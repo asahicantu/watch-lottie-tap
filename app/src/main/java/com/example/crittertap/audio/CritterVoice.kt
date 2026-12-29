@@ -12,7 +12,7 @@ import com.example.crittertap.data.Language
  *
  * A critter's first appearance calls for [say]: the sentence describing it,
  * then the noise it makes, with a short silence between them so they do not
- * run together. A critter carrying a [Critter.soundRes] recording gets the
+ * run together. A critter carrying a [Critter.sound] recording gets the
  * recording in place of the spoken noise, started when the description ends.
  * An empty noise means nothing follows the words.
  *
@@ -21,7 +21,7 @@ import com.example.crittertap.data.Language
  *
  * Engines initialise asynchronously, so a request made before one is ready is
  * held in [pending]. Watches with no engine at all end up in
- * [Status.NoEngine] and the screen says so; a [Critter.soundRes] recording
+ * [Status.NoEngine] and the screen says so; a [Critter.sound] recording
  * needs no engine, though, so it still plays even then.
  *
  * Deliberately free of `android.*` imports: the sequencing is the part worth
@@ -43,7 +43,7 @@ class CritterVoice(
         private set
 
     private var pending: Utterance? = null
-    private var queuedRecording: Int? = null
+    private var queuedRecording: String? = null
     private var language = Language.ENGLISH
     private var volume = 1f
     private var speakLabelOnly = false
@@ -78,12 +78,12 @@ class CritterVoice(
             // No text-to-speech engine (the emulator, some watches) means the
             // description can't be spoken, but a bundled recording needs no
             // engine at all and can still play.
-            Status.NoEngine, Status.NoAudioOutput -> critter.soundRes?.let { player.play(it, volume) }
+            Status.NoEngine, Status.NoAudioOutput -> critter.sound?.let { player.play(it, volume) }
             Status.Ready -> {
-                queuedRecording = critter.soundRes
+                queuedRecording = critter.sound
                 val introText = if (speakLabelOnly) text.label else text.description
                 engine.speak(introText, volume, describeId(critter), flush = true)
-                if (critter.soundRes == null && text.noise.isNotEmpty()) {
+                if (critter.sound == null && text.noise.isNotEmpty()) {
                     engine.silence(GAP_MILLIS, gapId(critter))
                     engine.speak(text.noise, volume, noiseId(critter), flush = false)
                 }
@@ -106,11 +106,11 @@ class CritterVoice(
         if (volume <= 0f) return
         when (status) {
             Status.Starting -> pending = Utterance(critter, text, nameOnly = true)
-            Status.NoEngine, Status.NoAudioOutput -> critter.soundRes?.let { player.play(it, volume) }
+            Status.NoEngine, Status.NoAudioOutput -> critter.sound?.let { player.play(it, volume) }
             Status.Ready -> {
-                queuedRecording = critter.soundRes
+                queuedRecording = critter.sound
                 engine.speak(text.label, volume, nameId(critter), flush = true)
-                if (critter.soundRes == null && text.noise.isNotEmpty()) {
+                if (critter.sound == null && text.noise.isNotEmpty()) {
                     engine.silence(GAP_MILLIS, gapId(critter))
                     engine.speak(text.noise, volume, noiseId(critter), flush = false)
                 }

@@ -46,8 +46,10 @@ critter as dealt too, so the round stays honest.
 
 ## The items
 
-`CritterCatalog.kt` lists all of them, and `CritterText.kt` has their words. The
-original thirty animals are still the first ones in the list.
+[`catalog.json`](app/src/main/assets/catalog.json) is the whole app in one file:
+every category and item, with its animation, recording, colour and words in all
+three languages. The app reads it when it starts. The original thirty animals are
+still the first ones in the list.
 
 ---
 
@@ -141,31 +143,42 @@ children* too.
 1. Drop `<id>.json` into `app/src/main/assets/animations/animals/` (or add
    `tools/critters/<id>.py` defining a function of the same name, and
    regenerate — see *Where the animations come from*).
-2. Add one line to `CritterCatalog` with the id and an accent colour:
+2. Add a block to the `items` of `animals` in `app/src/main/assets/catalog.json`:
 
-   ```kotlin
-   // app/src/main/java/com/example/crittertap/data/CritterCatalog.kt
-   critter("otter", 0xFF8A6446),
+   ```json
+   {
+     "id": "otter",
+     "animation": "animations/animals/otter.json",
+     "color": "#795548",
+     "texts": {
+       "english": { "name": "Otter", "description": "An otter. It floats on its back.", "noise": "Chirp! Chirp!" },
+       "spanish": { "name": "…", "description": "…", "noise": "…" },
+       "norwegian": { "name": "…", "description": "…", "noise": "…" }
+     }
+   }
    ```
 
-3. Add the wording to **all three** language maps in `CritterTexts`:
-
-   ```kotlin
-   "otter" to CritterText("Otter", "An otter. It floats on its back.", "Chirp! Chirp!"),
-   ```
-
-`CritterTextTest` fails if any language is missing an entry, if a Spanish
-description is a copy of the English one, or if two critters in the same
-category share a label — so a half-finished addition will not slip through.
+No Kotlin changes. Every build runs `checkCatalog` first, which stops and lists
+each mistake with the item's name: a missing text or file, an id used twice, a
+misspelt field, a stray comma. The unit tests also fail if a description is a copy
+of the English one, or if two items in a category share a name.
 
 ## Categories and the children
 
-The menu offers each category that has items: Animals, Feelings, Things and
-Actions. Each category has its own number of items in Settings. Things runs A to Z by name in the chosen language.
+The menu shows the categories in the order of `catalog.json`. Each has its own
+number of items in Settings. To add one, add a block with these fields:
 
-An id outside Animals carries its category (`feelings/happy`), and its file is
-`app/src/main/assets/animations/<id>.json`. An empty noise means nothing is said
-after the words.
+| Field | Meaning |
+|---|---|
+| `id` | small letters; do not change it later, the saved settings use it |
+| `color` | the menu button |
+| `icon` | the picture on the button |
+| `names` | the name in each language |
+| `sortByName` | optional, `true` plays the items A to Z in the chosen language (Things) |
+| `smoothMotion` | optional, `true` also draws between whole frames (Animals); art with parts that jump, like the children, comes apart there |
+| `items` | its items; the animations go in `animations/<category id>/` |
+
+An empty `noise` means nothing is said after the words.
 
 The feelings and actions are two children, a girl and a boy, drawn in
 AniCraft:
@@ -200,12 +213,13 @@ normal size; a constant scale on `Torso` enlarges them (cry 1.2, smile 1.9).
 
 1. Add a case to `Language` with its BCP-47 tag.
 2. Add a `UiStrings` block to `UiText` — all on-screen phrases.
-3. Add a map to `CritterTexts` — every item of every category.
+3. Add its section, the name of the case in small letters, to every `names` and
+   `texts` in `catalog.json`, and to `languages` in `checkCatalog`
+   (`app/build.gradle.kts`).
 
-The wording lives in Kotlin rather than `strings.xml` on purpose: the language
+The wording lives in these two places rather than `strings.xml` on purpose: the language
 is chosen **inside the app**, not by the watch's system locale, and the critter
-names have to switch with it. One object per language keeps the UI text and the
-catalog text together, and the tests can then check them for gaps.
+names have to switch with it.
 
 Whether the watch actually *speaks* a new language depends on its TTS engine
 having that voice. If it does not, the settings screen says so instead of
@@ -274,7 +288,7 @@ python -m http.server 8099
 then open `http://127.0.0.1:8099/tools/preview/index.html`.
 
 **Using files from lottiefiles.com instead** works the same way: download the
-`.json`, drop it in `assets/animations/animals/`, add the catalog line. Prefer
+`.json`, drop it in `assets/animations/animals/`, add its block to the catalog. Prefer
 shape-only animations — image assets, masks and mattes are heavier on a watch —
 and check each file's licence before shipping it.
 
@@ -282,7 +296,7 @@ and check each file's licence before shipping it.
 
 `CritterVoice` speaks in two parts: the description, a 280 ms silence, then the
 noise. 22 animals have a recording in
-`app/src/main/sounds/animals/raw/`, which plays in
+`app/src/main/assets/sounds/animals/`, which plays in
 place of the spoken noise. Everything else is spoken, so the words always match
 the catalog and the chosen language.
 
@@ -293,10 +307,11 @@ recording hand-off cannot be confirmed by listening — `CritterVoiceTest` drive
 a fake engine and asserts them instead.
 
 To use a real recording for another item, put it in
-`app/src/main/sounds/animals/raw/` and point the catalog entry at it:
+`app/src/main/assets/sounds/<category id>/` and name it in the item's block in
+`catalog.json`:
 
-```kotlin
-Critter(id = "cat", …, soundRes = R.raw.cat)
+```json
+"sound": "sounds/animals/cat.ogg",
 ```
 
 The description is still spoken first; the recording starts when it finishes,
@@ -306,7 +321,9 @@ in place of the spoken noise. Volume from the settings screen applies to both.
 
 ```
 app/src/main/
+  assets/catalog.json                every category and item, with all of its words
   assets/animations/                 one folder per category, plus menu
+  assets/sounds/                     the recordings, one folder per category
   java/com/example/crittertap/
     MainActivity.kt                  keeps the screen awake, sets the content
     ui/CritterApp.kt                 the three destinations and swipe-back
@@ -316,13 +333,12 @@ app/src/main/
     ui/PlayViewModel.kt              which item is shown, and what comes next
     ui/FittedText.kt                 one line of text that shrinks to fit
     ui/theme/Theme.kt                black-background Wear Material 3 theme
-    data/Category.kt                 the four categories, in menu order
-    data/Critter.kt                  id, asset, accent colour, optional recording
-    data/CritterCatalog.kt           all items, one list per category
+    data/Catalog.kt                  reads catalog.json
+    data/Category.kt                 one menu button and the items it plays
+    data/Critter.kt                  one item: animation, colour, words, optional recording
     data/CritterShuffler.kt          the shuffled deck that deals them
-    data/CritterText.kt              label / description / noise, per language
     data/Language.kt                 English, Spanish, Norwegian
-    data/UiText.kt                   on-screen wording, per language
+    data/UiText.kt                   settings and messages, per language
     settings/SettingsRepository.kt   all of the settings, in shared preferences
     audio/CritterVoice.kt            what to say and in what order (no android.*)
     audio/SpeechEngine.kt            the engine + player interfaces it talks to

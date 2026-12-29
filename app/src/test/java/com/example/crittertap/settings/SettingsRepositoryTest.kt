@@ -1,20 +1,21 @@
 package com.example.crittertap.settings
 
-import com.example.crittertap.data.Category
-import com.example.crittertap.data.CritterCatalog
+import com.example.crittertap.data.catalog
+import com.example.crittertap.data.category
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class SettingsRepositoryTest {
 
-    private val allAnimals = CritterCatalog.of(Category.Animals).size
+    private val animals = category("animals")
+    private val allAnimals = animals.items.size
 
     @Test
     fun `the number saved before categories carries over to animals, once`() {
         val prefs = FakePreferences(mapOf("catalog_size" to 40))
         repeat(2) {
-            assertEquals(40, SettingsRepository(prefs).itemCounts[Category.Animals])
+            assertEquals(40, SettingsRepository(prefs, catalog).itemCounts[animals])
             assertEquals(mapOf<String, Any>("catalog_size_animals" to 40), prefs.values)
         }
     }
@@ -23,7 +24,7 @@ class SettingsRepositoryTest {
     fun `all 120 animals of an older version become everything there is now`() {
         val prefs = FakePreferences(mapOf("catalog_size" to 120))
         repeat(2) {
-            assertEquals(allAnimals, SettingsRepository(prefs).itemCounts[Category.Animals])
+            assertEquals(allAnimals, SettingsRepository(prefs, catalog).itemCounts[animals])
             assertTrue(prefs.values.isEmpty())
         }
     }
@@ -31,17 +32,17 @@ class SettingsRepositoryTest {
     @Test
     fun `a new choice of 120 animals survives a restart`() {
         val prefs = FakePreferences(mapOf("catalog_size" to 120))
-        SettingsRepository(prefs).updateItemCount(Category.Animals, 120)
-        assertEquals(120, SettingsRepository(prefs).itemCounts[Category.Animals])
+        SettingsRepository(prefs, catalog).updateItemCount(animals, 120)
+        assertEquals(120, SettingsRepository(prefs, catalog).itemCounts[animals])
         assertEquals(mapOf<String, Any>("catalog_size_animals" to 120), prefs.values)
     }
 
     @Test
     fun `every category starts at everything and saves nothing by itself`() {
         val prefs = FakePreferences()
-        val settings = SettingsRepository(prefs)
-        Category.entries.forEach {
-            assertEquals("$it", CritterCatalog.of(it).size, settings.itemCounts[it])
+        val settings = SettingsRepository(prefs, catalog)
+        catalog.forEach {
+            assertEquals("$it", it.items.size, settings.itemCounts[it])
         }
         assertTrue(prefs.values.isEmpty())
     }
@@ -49,22 +50,22 @@ class SettingsRepositoryTest {
     @Test
     fun `changing one category leaves the others alone`() {
         val prefs = FakePreferences(mapOf("catalog_size_animals" to 40))
-        val settings = SettingsRepository(prefs)
-        settings.updateItemCount(Category.Feelings, 10)
+        val settings = SettingsRepository(prefs, catalog)
+        settings.updateItemCount(category("feelings"), 10)
         assertEquals(40, prefs.values["catalog_size_animals"])
-        settings.updateItemCount(Category.Animals, 30)
+        settings.updateItemCount(animals, 30)
         assertEquals(30, prefs.values["catalog_size_animals"])
-        assertEquals(30, settings.itemCounts[Category.Animals])
+        assertEquals(30, settings.itemCounts[animals])
     }
 
     @Test
     fun `each category has its own key`() {
-        Category.entries.forEach { category ->
-            val key = "catalog_size_${category.name.lowercase()}"
+        catalog.forEach { category ->
+            val key = "catalog_size_${category.id}"
             val prefs = FakePreferences(mapOf(key to 1))
-            SettingsRepository(prefs).updateItemCount(category, 10)
+            SettingsRepository(prefs, catalog).updateItemCount(category, 10)
             // With 10 items or fewer that is everything, which is saved as no number.
-            val expected = if (CritterCatalog.of(category).size > 10) mapOf<String, Any>(key to 10) else emptyMap()
+            val expected = if (category.items.size > 10) mapOf<String, Any>(key to 10) else emptyMap()
             assertEquals("$category", expected, prefs.values)
         }
     }
@@ -72,16 +73,16 @@ class SettingsRepositoryTest {
     @Test
     fun `choosing everything saves no number, so items added later play too`() {
         val prefs = FakePreferences(mapOf("catalog_size_animals" to 40))
-        val settings = SettingsRepository(prefs)
-        settings.updateItemCount(Category.Animals, allAnimals)
-        assertEquals(allAnimals, settings.itemCounts[Category.Animals])
+        val settings = SettingsRepository(prefs, catalog)
+        settings.updateItemCount(animals, allAnimals)
+        assertEquals(allAnimals, settings.itemCounts[animals])
         assertTrue(prefs.values.isEmpty())
     }
 
     @Test
     fun `a saved number above what exists is brought down`() {
-        val settings = SettingsRepository(FakePreferences(mapOf("catalog_size_animals" to 999)))
-        assertEquals(allAnimals, settings.itemCounts[Category.Animals])
+        val settings = SettingsRepository(FakePreferences(mapOf("catalog_size_animals" to 999)), catalog)
+        assertEquals(allAnimals, settings.itemCounts[animals])
     }
 
     @Test

@@ -8,13 +8,12 @@ import androidx.compose.ui.test.click
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.example.crittertap.data.Category
+import androidx.test.platform.app.InstrumentationRegistry
 import com.example.crittertap.data.Critter
-import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.CritterText
-import com.example.crittertap.data.CritterTexts
 import com.example.crittertap.data.Language
 import com.example.crittertap.data.UiText
+import com.example.crittertap.data.loadCatalog
 import com.example.crittertap.settings.ShufflingMode
 import com.example.crittertap.ui.theme.CritterTapTheme
 import org.junit.Assert.assertEquals
@@ -34,6 +33,9 @@ class PlayScreenTest {
     @get:Rule
     val rule = createComposeRule()
 
+    private val animals =
+        loadCatalog(InstrumentationRegistry.getInstrumentation().targetContext).first { it.id == "animals" }.items
+
     private val shown = mutableListOf<Pair<String, CritterText>>()
     private val poked = mutableListOf<Pair<String, CritterText>>()
 
@@ -42,7 +44,7 @@ class PlayScreenTest {
         poked.clear()
         rule.setContent {
             val playViewModel: PlayViewModel = viewModel(
-                factory = PlayViewModel.factory(CritterCatalog.of(Category.Animals), ShufflingMode.Random)
+                factory = PlayViewModel.factory(animals, ShufflingMode.Random)
             )
             CritterTapTheme {
                 PlayScreen(
@@ -116,7 +118,7 @@ class PlayScreenTest {
     @Test
     fun oneRoundOfDoubleTapsShowsEveryCritterExactlyOnce() {
         start()
-        val catalog = CritterCatalog.of(Category.Animals).map { it.id }
+        val catalog = animals.map { it.id }
         // the screen arrives showing one already, so a round is size - 1 more
         repeat(catalog.size - 1) { tapTwice() }
 
@@ -131,7 +133,7 @@ class PlayScreenTest {
         tapTwice()
         tapTwice()
         shown.forEach { (id, text) ->
-            assertEquals(CritterTexts.of(id, Language.ENGLISH), text)
+            assertEquals(animals.first { it.id == id }.texts.getValue(Language.ENGLISH), text)
         }
     }
 
@@ -139,7 +141,7 @@ class PlayScreenTest {
     fun spanishIsUsedWhenSpanishIsChosen() {
         start(Language.SPANISH)
         val (id, text) = shown.single()
-        assertEquals(CritterTexts.of(id, Language.SPANISH), text)
-        assertNotEquals(CritterTexts.of(id, Language.ENGLISH).label, text.label)
+        assertEquals(animals.first { it.id == id }.texts.getValue(Language.SPANISH), text)
+        assertNotEquals(animals.first { it.id == id }.texts.getValue(Language.ENGLISH).label, text.label)
     }
 }

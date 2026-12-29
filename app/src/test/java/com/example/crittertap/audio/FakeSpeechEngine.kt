@@ -76,14 +76,14 @@ class FakeSpeechEngine(
 
 /** Records playback requests for bundled recordings. */
 class FakeSoundPlayer : SoundPlayer {
-    val played = mutableListOf<Pair<Int, Float>>()
+    val played = mutableListOf<Pair<String, Float>>()
     var stops = 0
         private set
     var volume = 1f
         private set
 
-    override fun play(resId: Int, volume: Float) {
-        played += resId to volume
+    override fun play(asset: String, volume: Float) {
+        played += asset to volume
     }
 
     override fun setVolume(volume: Float) {

@@ -1,9 +1,8 @@
 package com.example.crittertap.ui
 
 import androidx.lifecycle.SavedStateHandle
-import com.example.crittertap.data.Category
-import com.example.crittertap.data.CritterCatalog
 import com.example.crittertap.data.Language
+import com.example.crittertap.data.category
 import com.example.crittertap.settings.ShufflingMode
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
@@ -12,7 +11,7 @@ import org.junit.Test
 
 class PlayViewModelTest {
 
-    private val critters = CritterCatalog.of(Category.Animals)
+    private val critters = category("animals").items
 
     @Test
     fun `initial state shows the first critter from the shuffler`() {
@@ -112,7 +111,7 @@ class PlayViewModelTest {
 
     @Test
     fun `sequential play and the bezel follow the given order`() {
-        val deck = CritterCatalog.deck(Category.Things, 5, Language.SPANISH, critters.take(5))
+        val deck = category("things").deck(5, Language.SPANISH)
         val viewModel = PlayViewModel(SavedStateHandle(), deck, ShufflingMode.Sequential)
         assertEquals(deck[0], viewModel.uiState.value.critter)
         viewModel.onNextCritterTriggered { _, _ -> }
@@ -131,6 +130,6 @@ class PlayViewModelTest {
 
     @Test
     fun `the play route carries the category`() {
-        assertEquals(Routes.PLAY.replace("{category}", "Feelings"), Routes.play(Category.Feelings))
+        assertEquals(Routes.PLAY.replace("{category}", "feelings"), Routes.play(category("feelings")))
     }
 }

@@ -9,7 +9,6 @@ import androidx.lifecycle.viewmodel.viewModelFactory
 import com.example.crittertap.data.Critter
 import com.example.crittertap.data.CritterShuffler
 import com.example.crittertap.data.CritterText
-import com.example.crittertap.data.CritterTexts
 import com.example.crittertap.data.Language
 import com.example.crittertap.settings.ShufflingMode
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -58,7 +57,7 @@ class PlayViewModel(
     private val _uiState = MutableStateFlow(
         PlayUiState(
             critter = critters[shuffler.current.takeIf { it >= 0 } ?: shuffler.next().also { saveShuffler() }],
-            text = CritterTexts.of(critters[shuffler.current].id, Language.ENGLISH), // Initial, will be updated by Screen
+            text = critters[shuffler.current].texts.getValue(Language.ENGLISH), // Initial, will be updated by Screen
             index = shuffler.current,
             interactions = savedStateHandle[KEY_INTERACTIONS] ?: 0
         )
@@ -72,7 +71,7 @@ class PlayViewModel(
     /** Updates the state with the current [Language] and its associated text. */
     fun onLanguageChanged(newLanguage: Language) {
         currentLanguage = newLanguage
-        _uiState.update { it.copy(text = CritterTexts.of(it.critter.id, newLanguage)) }
+        _uiState.update { it.copy(text = it.critter.texts.getValue(newLanguage)) }
     }
 
     /** Triggers the voice for the current critter and increments interactions. */
@@ -102,7 +101,7 @@ class PlayViewModel(
 
     private fun updateCritter(index: Int, onIntroduce: (Critter, CritterText) -> Unit) {
         val critter = critters[index]
-        val text = CritterTexts.of(critter.id, currentLanguage)
+        val text = critter.texts.getValue(currentLanguage)
         val newInteractions = _uiState.value.interactions + 1
         savedStateHandle[KEY_INTERACTIONS] = newInteractions
         _uiState.update {

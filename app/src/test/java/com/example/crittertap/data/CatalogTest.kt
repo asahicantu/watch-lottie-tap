@@ -1,74 +1,62 @@
 package com.example.crittertap.data
 
+import androidx.compose.ui.graphics.Color
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.File
 import kotlin.random.Random
 
-class CritterCatalogTest {
+class CatalogTest {
 
     @Test
-    fun `every critter points at a distinct animation asset`() {
-        val assets = CritterCatalog.all.map { it.assetPath }
-        assertEquals(assets.size, assets.toSet().size)
-        Category.entries.forEach { category ->
-            val folder = "animations/${category.name.lowercase()}/"
-            assertTrue(CritterCatalog.of(category).all {
-                it.assetPath.startsWith(folder) && it.assetPath.endsWith(".json")
-            })
-        }
-    }
-
-    @Test
-    fun `ids are unique`() {
-        val ids = CritterCatalog.all.map { it.id }
-        assertEquals(ids.size, ids.toSet().size)
+    fun `ids and animations are unique`() {
+        assertEquals(allItems.size, allItems.map { it.id }.toSet().size)
+        assertEquals(allItems.size, allItems.map { it.assetPath }.toSet().size)
     }
 
     @Test
     fun `the catalog hands out a working deck`() {
-        val items = CritterCatalog.deck(
-            Category.Animals, CritterCatalog.of(Category.Animals).size, Language.ENGLISH,
-        )
+        val items = category("animals").deck(Int.MAX_VALUE, Language.ENGLISH)
         val shuffler = CritterShuffler(items.size, Random(4))
         val round = items.indices.map { items[shuffler.next()] }
         assertEquals(items.toSet(), round.toSet())
     }
 
-    private val sample = listOf("zebra", "squirrel", "eagle", "ant", "spider").map { CritterCatalog[it] }
-
     @Test
-    fun `every item belongs to exactly one category`() {
-        assertEquals(CritterCatalog.all, Category.entries.flatMap { CritterCatalog.of(it) })
-        assertTrue("the first 120 animals stay", CritterCatalog.of(Category.Animals).size >= 120)
-    }
-
-    @Test
-    fun `ids outside animals carry their category`() {
-        (Category.entries - Category.Animals).forEach { category ->
-            val prefix = "${category.name.lowercase()}/"
-            assertTrue(CritterCatalog.of(category).all { it.id.startsWith(prefix) })
+    fun `every animation is in the folder of its category, under 300 kB`() {
+        catalog.forEach { category ->
+            category.items.forEach { item ->
+                assertTrue(item.assetPath, item.assetPath.startsWith("animations/${category.id}/"))
+                val file = File("src/main/assets/${item.assetPath}")
+                assertTrue("missing $file", file.isFile)
+                assertTrue("$file is ${file.length()} bytes", file.length() <= 300_000)
+            }
         }
     }
 
     @Test
-    fun `only categories with items are available`() {
-        assertTrue(Category.Animals in CritterCatalog.available)
-        Category.entries.forEach {
-            assertEquals("$it", CritterCatalog.of(it).isNotEmpty(), it in CritterCatalog.available)
-        }
+    fun `an entry is read as written`() {
+        val cat = item("animals/cat")
+        assertEquals("animations/animals/cat.json", cat.assetPath)
+        assertEquals("sounds/animals/cat.ogg", cat.sound)
+        assertEquals(Color(0xFFF0A04B), cat.accent)
+        assertEquals("¡Miau! ¡Miau!", cat.text(Language.SPANISH).noise)
+        assertEquals(null, item("animals/bee").sound)
+        assertEquals("Følelser", category("feelings").names[Language.NORWEGIAN])
     }
 
     @Test
-    fun `every item has its animation file, under 300 kB`() {
-        CritterCatalog.all.forEach { item ->
-            val file = File("src/main/assets/${item.assetPath}")
-            assertTrue("missing $file", file.isFile)
-            assertTrue("$file is ${file.length()} bytes", file.length() <= 300_000)
-        }
+    fun `only animals are drawn between whole frames`() {
+        assertEquals(category("animals").items, allItems.filter { it.smooth })
     }
+
+    private val sample = listOf("zebra", "squirrel", "eagle", "ant", "spider").map { item("animals/$it") }
+
+    /** The [sample] as a category of its own. */
+    private fun sampleIds(sortByName: Boolean, count: Int, language: Language) =
+        Category("sample", Color.Red, "", emptyMap(), sortByName, sample)
+            .deck(count, language).map { it.id.substringAfter('/') }
 
     /** All animations on disk, so the menu's pictures too; manifest.json only lists names. */
     private val files = File("src/main/assets/animations").walk()
@@ -95,7 +83,7 @@ class CritterCatalogTest {
         assertEquals("last keyframes the watch drops:\n${dropped.joinToString("\n")}\n", 0, dropped.size)
     }
 
-    /** Objects as maps, lists as lists, everything else as text: the unit tests have no JSON library. */
+    /** Objects as maps, lists as lists, everything else as text. */
     private fun readJson(text: String): Any {
         val tokens = Regex("""[\[\]{}]|"(?:[^"\\]|\\.)*"|[^\s\[\]{}:,"]+""").findAll(text).map { it.value }.iterator()
         fun read(token: String): Any = when (token) {
@@ -122,19 +110,16 @@ class CritterCatalogTest {
 
     @Test
     fun `things run A to Z by the name in the chosen language, ignoring accents`() {
-        fun ids(language: Language) =
-            CritterCatalog.deck(Category.Things, 5, language, sample).map { it.id }
+        assertEquals(listOf("things"), catalog.filter { it.sortByName }.map { it.id })
         // Águila, Araña, Ardilla, Cebra, Hormiga
-        assertEquals(listOf("eagle", "spider", "squirrel", "zebra", "ant"), ids(Language.SPANISH))
-        assertEquals(listOf("ant", "eagle", "spider", "squirrel", "zebra"), ids(Language.ENGLISH))
+        assertEquals(listOf("eagle", "spider", "squirrel", "zebra", "ant"), sampleIds(true, 5, Language.SPANISH))
+        assertEquals(listOf("ant", "eagle", "spider", "squirrel", "zebra"), sampleIds(true, 5, Language.ENGLISH))
     }
 
     @Test
-    fun `a smaller number keeps the first items, then sorts things`() {
-        fun ids(category: Category) =
-            CritterCatalog.deck(category, 3, Language.SPANISH, sample).map { it.id }
-        assertEquals(listOf("eagle", "squirrel", "zebra"), ids(Category.Things))
+    fun `a smaller number keeps the first items, then sorts`() {
+        assertEquals(listOf("eagle", "squirrel", "zebra"), sampleIds(true, 3, Language.SPANISH))
         assertEquals("other categories keep catalog order",
-            listOf("zebra", "squirrel", "eagle"), ids(Category.Animals))
+            listOf("zebra", "squirrel", "eagle"), sampleIds(false, 3, Language.SPANISH))
     }
 }

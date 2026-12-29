@@ -16,6 +16,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
@@ -37,7 +38,7 @@ import com.example.crittertap.data.Category
 import com.example.crittertap.data.Language
 import com.example.crittertap.data.UiStrings
 import com.example.crittertap.data.UiText
-import com.example.crittertap.data.nameOf
+import com.example.crittertap.data.loadCatalog
 import com.example.crittertap.ui.theme.CritterColors
 import com.example.crittertap.ui.theme.CritterTapTheme
 
@@ -52,6 +53,7 @@ import com.example.crittertap.ui.theme.CritterTapTheme
 @Composable
 fun MenuScreen(
     strings: UiStrings,
+    language: Language,
     categories: List<Category>,
     onPlay: (Category) -> Unit,
     onSettings: () -> Unit,
@@ -75,8 +77,8 @@ fun MenuScreen(
         items(categories.size) { index ->
             val category = categories[index]
             MenuButton(
-                label = strings.nameOf(category),
-                picture = category.name.lowercase(),
+                label = category.names.getValue(language),
+                picture = category.icon,
                 height = categoryHeight,
                 container = category.color,
                 content = Color.White,
@@ -87,7 +89,7 @@ fun MenuScreen(
         item {
             MenuButton(
                 label = strings.settings,
-                picture = "settings",
+                picture = "animations/menu/settings.json",
                 height = 48.dp,
                 container = CritterColors.Container,
                 content = CritterColors.UnselectedContent,
@@ -98,15 +100,7 @@ fun MenuScreen(
     }
 }
 
-private val Category.color: Color
-    get() = when (this) {
-        Category.Animals -> CritterColors.SelectedContainer
-        Category.Feelings -> Color(0xFFA8325A)
-        Category.Things -> Color(0xFF1F5FA8)
-        Category.Actions -> Color(0xFF6A3FB0)
-    }
-
-/** The [picture] is a file in `animations/menu`; without it the name stands alone. */
+/** The [picture] is a file inside `src/main/assets`; without it the name stands alone. */
 @Composable
 private fun MenuButton(
     label: String,
@@ -118,7 +112,7 @@ private fun MenuButton(
     modifier: Modifier = Modifier,
 ) {
     val loaded = rememberLottieComposition(
-        LottieCompositionSpec.Asset("animations/menu/$picture.json"),
+        LottieCompositionSpec.Asset(picture),
     )
     Button(
         onClick = onClick,
@@ -162,6 +156,6 @@ private fun MenuPicture(composition: LottieComposition?, modifier: Modifier) {
 @Composable
 private fun MenuScreenPreview() {
     CritterTapTheme {
-        MenuScreen(UiText.of(Language.ENGLISH), Category.entries, onPlay = {}, onSettings = {})
+        MenuScreen(UiText.of(Language.ENGLISH), Language.ENGLISH, loadCatalog(LocalContext.current), onPlay = {}, onSettings = {})
     }
 }
