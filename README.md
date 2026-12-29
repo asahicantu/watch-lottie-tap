@@ -320,6 +320,9 @@ To use a real recording for another item, put it in
 "sound": "sounds/animals/cat.ogg",
 ```
 
+Pebble's effects are not recordings: `python tools/gen_pebble_sounds.py` builds them
+with numpy and saves them with ffmpeg. Edit a function there and run it to change one.
+
 The description is still spoken first; the recording starts when it finishes,
 in place of the spoken noise. Volume from the settings screen applies to both.
 
