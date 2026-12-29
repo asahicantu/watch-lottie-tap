@@ -1,5 +1,6 @@
 import groovy.json.JsonGenerator
 import groovy.json.JsonSlurper
+import java.util.Properties
 
 plugins {
     alias(libs.plugins.android.application)
@@ -7,12 +8,17 @@ plugins {
 }
 
 android {
-    signingConfigs {
-        create("release") {
-            storeFile = file("C:\\Users\\asahi\\.secrets\\android_keystore\\critters_keystore")
-            storePassword = "critters"
-            keyAlias = "critters"
-            keyPassword = "critters"
+    // Private, not in Git: storeFile, storePassword, keyAlias, keyPassword. Builds work without it.
+    val keystoreFile = rootProject.file("keystore.properties")
+    if (keystoreFile.exists()) {
+        val keystore = Properties().apply { keystoreFile.inputStream().use { load(it) } }
+        signingConfigs {
+            create("release") {
+                storeFile = file(keystore.getProperty("storeFile"))
+                storePassword = keystore.getProperty("storePassword")
+                keyAlias = keystore.getProperty("keyAlias")
+                keyPassword = keystore.getProperty("keyPassword")
+            }
         }
     }
     namespace = "com.example.crittertap"
