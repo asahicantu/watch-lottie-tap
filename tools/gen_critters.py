@@ -1,7 +1,7 @@
 """Generates the bundled Lottie animations for Tap a Critter.
 
 Run:  python tools/gen_critters.py
-Out:  app/src/main/assets/animations/<critter>.json
+Out:  app/src/main/assets/animations/animals/<critter>.json
 
 Every animation is 300x300, 30 fps, 3 seconds, built from plain shape layers so
 it renders identically on a watch as it does in lottie-web.
@@ -25,7 +25,7 @@ from lottie_kit import write  # noqa: E402
 
 OUT_DIR = os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-    "app", "src", "main", "assets", "animations",
+    "app", "src", "main", "assets", "animations", "animals",
 )
 
 CRITTERS = critters.names()

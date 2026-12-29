@@ -13,7 +13,12 @@ class CritterCatalogTest {
     fun `every critter points at a distinct animation asset`() {
         val assets = CritterCatalog.all.map { it.assetPath }
         assertEquals(assets.size, assets.toSet().size)
-        assertTrue(assets.all { it.startsWith("animations/") && it.endsWith(".json") })
+        Category.entries.forEach { category ->
+            val folder = "animations/${category.name.lowercase()}/"
+            assertTrue(CritterCatalog.of(category).all {
+                it.assetPath.startsWith(folder) && it.assetPath.endsWith(".json")
+            })
+        }
     }
 
     @Test

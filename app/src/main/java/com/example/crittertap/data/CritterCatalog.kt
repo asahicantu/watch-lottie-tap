@@ -8,10 +8,10 @@ import java.text.Collator
 /**
  * The items the play screen picks from, one list per [Category].
  *
- * To add one: drop `<id>.json` into `app/src/main/assets/animations/`, add a
- * line to its category here, and add the wording to [CritterTexts] for every
- * language. Outside animals the id carries the category (`feelings/happy`), so
- * the file is `animations/<id>.json`.
+ * To add one: drop its file into `app/src/main/assets/animations/<category>/`,
+ * add a line to its category here, and add the wording to [CritterTexts] for
+ * every language. Outside animals the id carries the category
+ * (`feelings/happy`); an animal's id is the bare name (`cat`).
  */
 object CritterCatalog {
 
@@ -503,7 +503,9 @@ object CritterCatalog {
 
     operator fun get(id: String): Critter = byId.getValue(id)
 
-    private fun critter(id: String, accent: Long, @RawRes soundRes: Int? = null) =
-        Critter(id = id, assetPath = "animations/$id.json", accent = Color(accent),
-                soundRes = soundRes)
+    private fun critter(id: String, accent: Long, @RawRes soundRes: Int? = null): Critter {
+        val file = if ('/' in id) id else "animals/$id"
+        return Critter(id = id, assetPath = "animations/$file.json", accent = Color(accent),
+                       soundRes = soundRes)
+    }
 }

@@ -214,7 +214,7 @@ tasks:
   gen:
     desc: Write every animation into the app
     summary: |
-      Rebuild app/src/main/assets/animations/*.json and the gallery data from the
+      Rebuild app/src/main/assets/animations/animals/*.json and the gallery data from the
       drawings in tools/. Takes about 25 seconds.
 
       A redraw in tools/anicraft_art_*.py wins over tools/critters/<name>.py.

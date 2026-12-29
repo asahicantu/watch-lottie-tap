@@ -36,7 +36,7 @@ names.forEach(n => {
   try {
     const anim = lottie.loadAnimation({
       container: host, renderer: "svg", loop: true, autoplay: true,
-      path: "../../app/src/main/assets/animations/" + n + ".json"
+      path: "../../app/src/main/assets/animations/animals/" + n + ".json"
     });
     anim.addEventListener("data_failed", () => {
       window.__errors.push(n + ": data_failed");

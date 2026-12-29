@@ -138,7 +138,7 @@ on its charger and on the same Wi-Fi as the PC.
 This is for an animal. For the other categories read *Categories and the
 children* too.
 
-1. Drop `<id>.json` into `app/src/main/assets/animations/` (or add
+1. Drop `<id>.json` into `app/src/main/assets/animations/animals/` (or add
    `tools/critters/<id>.py` defining a function of the same name, and
    regenerate — see *Where the animations come from*).
 2. Add one line to `CritterCatalog` with the id and an accent colour:
@@ -274,7 +274,7 @@ python -m http.server 8099
 then open `http://127.0.0.1:8099/tools/preview/index.html`.
 
 **Using files from lottiefiles.com instead** works the same way: download the
-`.json`, drop it in `assets/animations/`, add the catalog line. Prefer
+`.json`, drop it in `assets/animations/animals/`, add the catalog line. Prefer
 shape-only animations — image assets, masks and mattes are heavier on a watch —
 and check each file's licence before shipping it.
 
@@ -305,7 +305,7 @@ in place of the spoken noise. Volume from the settings screen applies to both.
 
 ```
 app/src/main/
-  assets/animations/*.json           the animals; other categories and menu in subfolders
+  assets/animations/                 one folder per category, plus menu
   java/com/example/crittertap/
     MainActivity.kt                  keeps the screen awake, sets the content
     ui/CritterApp.kt                 the three destinations and swipe-back
