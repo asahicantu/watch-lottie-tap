@@ -52,6 +52,9 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
+    // Android allows no subfolders in res/raw, so the sounds are a resource folder of their own.
+    sourceSets.getByName("main").res.directories.add("src/main/sounds/animals")
+
     buildFeatures {
         compose = true
     }

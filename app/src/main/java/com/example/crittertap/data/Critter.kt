@@ -10,7 +10,7 @@ import androidx.compose.ui.graphics.Color
  * @param id         stable key, also the asset file name and the text lookup key
  * @param assetPath  path inside `src/main/assets`
  * @param accent     colour used for the name on screen
- * @param soundRes   optional recording in `res/raw`; when set it is played in
+ * @param soundRes   optional recording in `sounds/animals/raw`; when set it is played in
  *                   place of speaking the noise
  */
 data class Critter(

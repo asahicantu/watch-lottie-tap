@@ -275,7 +275,7 @@ tasks:
   sounds-wire:
     desc: Copy the chosen sounds into the app
     summary: |
-      Copy sounds/<name>.<ext> into app/src/main/res/raw/ and add it to
+      Copy sounds/<name>.<ext> into app/src/main/sounds/animals/raw/ and add it to
       CritterCatalog.kt.
 
         task sounds-wire -- --dry-run         show the changes only

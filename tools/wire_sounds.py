@@ -8,7 +8,7 @@ Picks up `sounds/<id>.<ext>` — the single file you have already chosen by ear
 as the winner (when `fetch_sounds.py` ran with `--candidates N > 1`, the
 candidates land in `sounds/<id>/` for audition; save the one you pick as
 `sounds/<id>.<ext>` before running this). Copies it into
-`app/src/main/res/raw/<id>.<ext>` and adds `soundRes = R.raw.<id>` to that
+`app/src/main/sounds/animals/raw/<id>.<ext>` and adds `soundRes = R.raw.<id>` to that
 critter's entry in CritterCatalog.kt.
 
 A `sounds/<id>/` directory of un-auditioned candidates is left alone — this
@@ -22,7 +22,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOUNDS_DIR = os.path.join(ROOT, "sounds")
-RAW_DIR = os.path.join(ROOT, "app", "src", "main", "res", "raw")
+RAW_DIR = os.path.join(ROOT, "app", "src", "main", "sounds",
+                       "animals", "raw")
 CATALOG = os.path.join(ROOT, "app", "src", "main", "java", "com", "example",
                         "crittertap", "data", "CritterCatalog.kt")
 

@@ -17,5 +17,5 @@ release/
 app/release/**
 ./**/release/**
 ./**/release/
-# Auditioned by hand before anything moves into app/src/main/res/raw/
-sounds/
+# Auditioned by hand before anything moves into app/src/main/sounds/animals/raw/
+/sounds/

@@ -281,7 +281,8 @@ and check each file's licence before shipping it.
 ## Sound
 
 `CritterVoice` speaks in two parts: the description, a 280 ms silence, then the
-noise. 22 animals have a recording in `app/src/main/res/raw/`, which plays in
+noise. 22 animals have a recording in
+`app/src/main/sounds/animals/raw/`, which plays in
 place of the spoken noise. Everything else is spoken, so the words always match
 the catalog and the chosen language.
 
@@ -291,8 +292,8 @@ all**, so the order of the two parts, the volume, the language switch and the
 recording hand-off cannot be confirmed by listening — `CritterVoiceTest` drives
 a fake engine and asserts them instead.
 
-To use a real recording for another item, put it in `app/src/main/res/raw/` and point
-the catalog entry at it:
+To use a real recording for another item, put it in
+`app/src/main/sounds/animals/raw/` and point the catalog entry at it:
 
 ```kotlin
 Critter(id = "cat", …, soundRes = R.raw.cat)
